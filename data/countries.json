@@ -1,0 +1,6533 @@
+[
+ {
+  "iso3": "AFG",
+  "num": "004",
+  "name": {
+   "ru": "Афганистан",
+   "en": "Afghanistan"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 18.2,
+   "ge": 11.9
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/AFG/1",
+   "compilation": "A/HRC/WG.6/46/AFG/2",
+   "stakeholders": "A/HRC/WG.6/46/AFG/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 2064,
+   "approx": false,
+   "year": "08.2024",
+   "what": {
+    "ru": "действующие местные НПО в Министерстве экономики власти де-факто (плюс 275 международных НПО)",
+    "en": "active local NGOs registered with the Ministry of Economy of the de facto authorities (plus 275 international NGOs)"
+   },
+   "src": "Ministry of Economy (de facto authorities), via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/afghanistan",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "ALB",
+  "num": "008",
+  "name": {
+   "ru": "Албания",
+   "en": "Albania"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 59.1,
+   "ge": 59.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/ALB/1",
+   "compilation": "A/HRC/WG.6/47/ALB/2",
+   "stakeholders": "A/HRC/WG.6/47/ALB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "DZA",
+  "num": "012",
+  "name": {
+   "ru": "Алжир",
+   "en": "Algeria"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 38.0,
+   "ge": 48.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/DZA/1",
+   "compilation": "A/HRC/WG.6/41/DZA/2",
+   "stakeholders": "A/HRC/WG.6/41/DZA/3"
+  },
+  "srVisit": "Sept 2023 (Voule) — A/HRC/56/50/Add.2",
+  "cso": {
+   "n": 108940,
+   "approx": false,
+   "year": null,
+   "what": {
+    "ru": "объединения, зарегистрированные по закону 12-06 (дата цифры не указана)",
+    "en": "associations registered under Law 12-06 (the figure is undated)"
+   },
+   "src": "Ministry of Interior of Algeria, via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/algeria",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "AND",
+  "num": "020",
+  "name": {
+   "ru": "Андорра",
+   "en": "Andorra"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 72.1,
+   "ge": 75.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/AND/1",
+   "compilation": "A/HRC/WG.6/50/AND/2",
+   "stakeholders": "A/HRC/WG.6/50/AND/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 779,
+   "approx": false,
+   "year": "31.12.2024",
+   "what": {
+    "ru": "действующие ассоциации в реестре ассоциаций (фонды отдельно: 35)",
+    "en": "active associations in the Register of Associations (foundations separately: 35)"
+   },
+   "src": "Govern d'Andorra, Departament d'Estadística (press release, copy hosted by Altaveu)",
+   "url": "https://www.altaveu.com/uploads/s1/20/25/27/5/estadi-stica-sobre-les-associacions-i-fundacions-any-2024.pdf",
+   "via": "official",
+   "series": [
+    {
+     "y": 2014,
+     "n": 666
+    },
+    {
+     "y": 2015,
+     "n": 689
+    },
+    {
+     "y": 2016,
+     "n": 650
+    },
+    {
+     "y": 2017,
+     "n": 661
+    },
+    {
+     "y": 2018,
+     "n": 682
+    },
+    {
+     "y": 2019,
+     "n": 705
+    },
+    {
+     "y": 2020,
+     "n": 713
+    },
+    {
+     "y": 2021,
+     "n": 742
+    },
+    {
+     "y": 2022,
+     "n": 757
+    },
+    {
+     "y": 2023,
+     "n": 769
+    },
+    {
+     "y": 2024,
+     "n": 779
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "AGO",
+  "num": "024",
+  "name": {
+   "ru": "Ангола",
+   "en": "Angola"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 39.8,
+   "ge": 36.2
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/AGO/1",
+   "compilation": "A/HRC/WG.6/48/AGO/2",
+   "stakeholders": "A/HRC/WG.6/48/AGO/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ATG",
+  "num": "028",
+  "name": {
+   "ru": "Антигуа и Барбуда",
+   "en": "Antigua and Barbuda"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.9,
+   "ge": 61.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/ATG/1",
+   "compilation": "A/HRC/WG.6/53/ATG/2",
+   "stakeholders": "A/HRC/WG.6/53/ATG/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ARG",
+  "num": "032",
+  "name": {
+   "ru": "Аргентина",
+   "en": "Argentina"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 65.6,
+   "ge": 56.3
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/ARG/1",
+   "compilation": "A/HRC/WG.6/42/ARG/2",
+   "stakeholders": "A/HRC/WG.6/42/ARG/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ARM",
+  "num": "051",
+  "name": {
+   "ru": "Армения",
+   "en": "Armenia"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.8,
+   "ge": 46.0
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/ARM/1",
+   "compilation": "A/HRC/WG.6/49/ARM/2",
+   "stakeholders": "A/HRC/WG.6/49/ARM/3"
+  },
+  "srVisit": "2018–19 (Voule)",
+  "cso": {
+   "n": 9002,
+   "approx": false,
+   "year": "31.08.2025",
+   "what": {
+    "ru": "юрлица в государственном реестре Минюста: 7 148 общественных организаций и 1 854 фонда",
+    "en": "legal persons in the Ministry of Justice register: 7,148 public organisations and 1,854 foundations"
+   },
+   "src": "State Register of Legal Persons (Ministry of Justice), via CSO Meter Armenia 2025 report",
+   "url": "https://csometer.info/sites/default/files/2026-03/Armenia%202025%20Country%20Report%20ENG.pdf",
+   "via": "quoted",
+   "note": {
+    "ru": "Данные реестра предоставлены Минюстом по запросу Transparency International Anti-Corruption Center 9 сентября 2025 года. Деление на действующие и недействующие не приводится; объединения юрлиц не включены.",
+    "en": "Register data provided by the Ministry of Justice on request of Transparency International Anti-Corruption Center on 9 September 2025. No active/inactive split; unions of legal entities not included."
+   }
+  }
+ },
+ {
+  "iso3": "AUS",
+  "num": "036",
+  "name": {
+   "ru": "Австралия",
+   "en": "Australia"
+  },
+  "bloc": "nao",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 83.7,
+   "ge": 87.4
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/AUS/1",
+   "compilation": "A/HRC/WG.6/51/AUS/2",
+   "stakeholders": "A/HRC/WG.6/51/AUS/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 63667,
+   "approx": false,
+   "year": "30.06.2025",
+   "what": {
+    "ru": "благотворительные организации, зарегистрированные в ACNC",
+    "en": "charities registered with the ACNC"
+   },
+   "src": "Australian Charities and Not-for-profits Commission, Annual Report 2024–25",
+   "url": "https://www.acnc.gov.au/tools/reports/acnc-annual-report-2024-25",
+   "via": "official",
+   "note": {
+    "ru": "В 2024–25 году — 4 621 новая регистрация, больше, чем в любой год с 2012-го, и 2 224 исключения.",
+    "en": "2024–25 saw 4,621 new registrations, the most in any year since 2012, and 2,224 revocations."
+   }
+  }
+ },
+ {
+  "iso3": "AUT",
+  "num": "040",
+  "name": {
+   "ru": "Австрия",
+   "en": "Austria"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 83.3,
+   "ge": 83.1
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/AUT/1",
+   "compilation": "A/HRC/WG.6/51/AUT/2",
+   "stakeholders": "A/HRC/WG.6/51/AUT/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 130162,
+   "approx": false,
+   "year": "01.09.2022",
+   "what": {
+    "ru": "объединения (Vereine) в Центральном реестре объединений",
+    "en": "associations (Vereine) in the Central Register of Associations"
+   },
+   "src": "Austrian Parliament, government answer 11734/AB (XXVII. GP)",
+   "url": "https://www.parlament.gv.at/dokument/XXVII/AB/11734/imfname_1478048.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "AZE",
+  "num": "031",
+  "name": {
+   "ru": "Азербайджан",
+   "en": "Azerbaijan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 29.1,
+   "ge": 51.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/AZE/1",
+   "compilation": "A/HRC/WG.6/44/AZE/2",
+   "stakeholders": "A/HRC/WG.6/44/AZE/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BHS",
+  "num": "044",
+  "name": {
+   "ru": "Багамы",
+   "en": "Bahamas"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 69.5,
+   "ge": 65.6
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/BHS/1",
+   "compilation": "A/HRC/WG.6/43/BHS/2",
+   "stakeholders": "A/HRC/WG.6/43/BHS/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BHR",
+  "num": "048",
+  "name": {
+   "ru": "Бахрейн",
+   "en": "Bahrain"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 30.7,
+   "ge": 60.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/BHR/1",
+   "compilation": "A/HRC/WG.6/41/BHR/2",
+   "stakeholders": "A/HRC/WG.6/41/BHR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 661,
+   "approx": false,
+   "year": "11.2025",
+   "what": {
+    "ru": "лицензированные неправительственные организации (Министерство социального развития)",
+    "en": "licensed non-governmental organisations (Ministry of Social Development)"
+   },
+   "src": "Minister of Social Development Osama Al Alawi, written reply to parliament, via Gulf Daily News",
+   "url": "https://www.gdnonline.com/Details/1373180/Bahrain%E2%80%99s-civil-society-sector-grows-to-661-licensed-NGOs",
+   "via": "quoted",
+   "note": {
+    "ru": "Замминистра в июле 2026 года назвал другую цифру — 343 «ассоциации» на 30 мая; вероятно, это более узкая категория.",
+    "en": "In July 2026 the undersecretary gave a different figure, 343 “associations” as of 30 May; probably a narrower category."
+   }
+  }
+ },
+ {
+  "iso3": "BGD",
+  "num": "050",
+  "name": {
+   "ru": "Бангладеш",
+   "en": "Bangladesh"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 39.4,
+   "ge": 40.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/BGD/1",
+   "compilation": "A/HRC/WG.6/44/BGD/2",
+   "stakeholders": "A/HRC/WG.6/44/BGD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "03.2024",
+   "what": {
+    "ru": "общей цифры по местным НПО не найдено",
+    "en": "no total for local NGOs found"
+   },
+   "src": "NGO Affairs Bureau",
+   "url": "https://ngoab.portal.gov.bd/sites/default/files/files/ngoab.portal.gov.bd/page/56c73679_86d0_425e_b60b_4576f1b0e75e/2024-04-04-06-33-b7544e2d00887aa54191ba1acf34b9db.pdf",
+   "via": "official",
+   "partial": [
+    {
+     "n": 269,
+     "what": {
+      "ru": "иностранные НПО, зарегистрированные в Бюро по делам НПО",
+      "en": "foreign NGOs registered with the NGO Affairs Bureau"
+     },
+     "year": "03.2024",
+     "src": "NGO Affairs Bureau, Foreign NGO List",
+     "url": "https://ngoab.portal.gov.bd/sites/default/files/files/ngoab.portal.gov.bd/page/56c73679_86d0_425e_b60b_4576f1b0e75e/2024-04-04-06-33-b7544e2d00887aa54191ba1acf34b9db.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "BRB",
+  "num": "052",
+  "name": {
+   "ru": "Барбадос",
+   "en": "Barbados"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 77.4,
+   "ge": 62.2
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/BRB/1",
+   "compilation": "A/HRC/WG.6/43/BRB/2",
+   "stakeholders": "A/HRC/WG.6/43/BRB/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 839,
+   "approx": true,
+   "year": "31.01.2019",
+   "what": {
+    "ru": "зарегистрированные благотворительные организации (плюс около 1 332 некоммерческих компаний)",
+    "en": "registered charities (plus about 1,332 non-profit companies)"
+   },
+   "src": "Government of Barbados, National Risk Assessment Report (2019)",
+   "url": "https://fsc.gov.bb/viewPDF/documents/2022-11-16-08-54-09-Barbados-National-Risk-Assessment-Report---December-2019.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Позже в 2019 году часть организаций исключена из реестра, так что нынешняя цифра, вероятно, ниже.",
+    "en": "Some organizations were removed from the register later in 2019, so the current figure is probably lower."
+   }
+  }
+ },
+ {
+  "iso3": "BLR",
+  "num": "112",
+  "name": {
+   "ru": "Беларусь",
+   "en": "Belarus"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 25.7,
+   "ge": 35.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/BLR/1",
+   "compilation": "A/HRC/WG.6/50/BLR/2",
+   "stakeholders": "A/HRC/WG.6/50/BLR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BEL",
+  "num": "056",
+  "name": {
+   "ru": "Бельгия",
+   "en": "Belgium"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 83.8,
+   "ge": 78.6
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/BEL/1",
+   "compilation": "A/HRC/WG.6/52/BEL/2",
+   "stakeholders": "A/HRC/WG.6/52/BEL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2024",
+   "what": {
+    "ru": "общей цифры по всем ASBL/VZW нет",
+    "en": "no total for all ASBL/VZW"
+   },
+   "src": "Statbel",
+   "url": "https://bestat.statbel.fgov.be/bestat/api/views/e2db1b50-24b8-4eea-965a-85f14c30513d/result/PDF",
+   "via": "official",
+   "partial": [
+    {
+     "n": 30028,
+     "what": {
+      "ru": "ASBL, зарегистрированные как плательщики НДС (только эта часть сектора)",
+      "en": "ASBLs registered for VAT (only this part of the sector)"
+     },
+     "year": "2024",
+     "src": "Statbel",
+     "url": "https://bestat.statbel.fgov.be/bestat/api/views/e2db1b50-24b8-4eea-965a-85f14c30513d/result/PDF"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "BLZ",
+  "num": "084",
+  "name": {
+   "ru": "Белиз",
+   "en": "Belize"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 62.0,
+   "ge": 47.5
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/BLZ/1",
+   "compilation": "A/HRC/WG.6/45/BLZ/2",
+   "stakeholders": "A/HRC/WG.6/45/BLZ/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BEN",
+  "num": "204",
+  "name": {
+   "ru": "Бенин",
+   "en": "Benin"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 51.8,
+   "ge": 48.1
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/BEN/1",
+   "compilation": "A/HRC/WG.6/42/BEN/2",
+   "stakeholders": "A/HRC/WG.6/42/BEN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BTN",
+  "num": "064",
+  "name": {
+   "ru": "Бутан",
+   "en": "Bhutan"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.6,
+   "ge": 64.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/BTN/1",
+   "compilation": "A/HRC/WG.6/47/BTN/2",
+   "stakeholders": "A/HRC/WG.6/47/BTN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 54,
+   "approx": false,
+   "year": "2023",
+   "what": {
+    "ru": "организации гражданского общества в реестре Управления по ОГО (42 общественно полезные и 12 взаимной выгоды)",
+    "en": "CSOs registered with the Civil Society Organizations Authority (42 public benefit and 12 mutual benefit)"
+   },
+   "src": "Civil Society Organizations Authority, via ADB Civil Society Brief: Bhutan",
+   "url": "https://www.adb.org/sites/default/files/publication/922176/civil-society-brief-bhutan.pdf",
+   "via": "intergov"
+  }
+ },
+ {
+  "iso3": "BOL",
+  "num": "068",
+  "name": {
+   "ru": "Боливия",
+   "en": "Bolivia"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 52.8,
+   "ge": 41.0
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/BOL/1",
+   "compilation": "A/HRC/WG.6/48/BOL/2",
+   "stakeholders": "A/HRC/WG.6/48/BOL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "общей цифры нет",
+    "en": "no total"
+   },
+   "src": "VIPFE",
+   "url": "https://eju.tv/?p=4623862",
+   "via": "quoted",
+   "partial": [
+    {
+     "n": 206,
+     "what": {
+      "ru": "НПО в реестре Вице-министерства государственных инвестиций и внешнего финансирования (в 2015 году — 1 980)",
+      "en": "NGOs in the register of the Vice-Ministry of Public Investment and External Financing (1,980 in 2015)"
+     },
+     "year": "2025",
+     "src": "VIPFE register, via UNITAS report and eju.tv",
+     "url": "https://eju.tv/?p=4623862"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "BIH",
+  "num": "070",
+  "name": {
+   "ru": "Босния и Герцеговина",
+   "en": "Bosnia and Herzegovina"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 52.8,
+   "ge": 42.0
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/BIH/1",
+   "compilation": "A/HRC/WG.6/48/BIH/2",
+   "stakeholders": "A/HRC/WG.6/48/BIH/3"
+  },
+  "srVisit": "Apr 2024 (Voule) — A/HRC/59/44/Add.1",
+  "cso": null
+ },
+ {
+  "iso3": "BWA",
+  "num": "072",
+  "name": {
+   "ru": "Ботсвана",
+   "en": "Botswana"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 64.8,
+   "ge": 62.9
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/BWA/1",
+   "compilation": "A/HRC/WG.6/43/BWA/2",
+   "stakeholders": "A/HRC/WG.6/43/BWA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 2240,
+   "approx": false,
+   "year": "05.2026",
+   "what": {
+    "ru": "общества, прошедшие перерегистрацию по Закону об обществах (могут включать клубы и церкви)",
+    "en": "societies registered after re-registration under the Societies Act (may include clubs and churches)"
+   },
+   "src": "Registrar of Societies, Government Gazette notice, via The Gazette (Botswana)",
+   "url": "https://www.thegazette.news/?p=52475",
+   "via": "quoted",
+   "note": {
+    "ru": "Перед перерегистрацией 2023–24 годов в бумажных записях было около 10 000 обществ; 5 796 исключены.",
+    "en": "Before the 2023–24 re-registration there were about 10,000 societies in manual records; 5,796 were struck off."
+   }
+  }
+ },
+ {
+  "iso3": "BRA",
+  "num": "076",
+  "name": {
+   "ru": "Бразилия",
+   "en": "Brazil"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 65.1,
+   "ge": 48.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/BRA/1",
+   "compilation": "A/HRC/WG.6/41/BRA/2",
+   "stakeholders": "A/HRC/WG.6/41/BRA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 917647,
+   "approx": false,
+   "year": "2024",
+   "what": {
+    "ru": "действующие организации гражданского общества (ассоциации, фонды, религиозные организации, социальные организации)",
+    "en": "active civil society organizations (private associations, foundations, religious organizations, social organizations)"
+   },
+   "src": "IPEA (Institute for Applied Economic Research), Mapa das OSCs",
+   "url": "https://bookdown.org/mosc_ipea/relatorio-estatistico-MOSC-2025/cap-evolucaoquanti.html",
+   "via": "official",
+   "series": [
+    {
+     "y": 2016,
+     "n": 748873
+    },
+    {
+     "y": 2017,
+     "n": 769153
+    },
+    {
+     "y": 2018,
+     "n": 789404
+    },
+    {
+     "y": 2019,
+     "n": 808694
+    },
+    {
+     "y": 2020,
+     "n": 824544
+    },
+    {
+     "y": 2021,
+     "n": 844846
+    },
+    {
+     "y": 2022,
+     "n": 867172
+    },
+    {
+     "y": 2023,
+     "n": 891222
+    },
+    {
+     "y": 2024,
+     "n": 917647
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "BRN",
+  "num": "096",
+  "name": {
+   "ru": "Бруней",
+   "en": "Brunei"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 40.3,
+   "ge": 68.8
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/BRN/1",
+   "compilation": "A/HRC/WG.6/47/BRN/2",
+   "stakeholders": "A/HRC/WG.6/47/BRN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BGR",
+  "num": "100",
+  "name": {
+   "ru": "Болгария",
+   "en": "Bulgaria"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 63.1,
+   "ge": 54.8
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/BGR/1",
+   "compilation": "A/HRC/WG.6/50/BGR/2",
+   "stakeholders": "A/HRC/WG.6/50/BGR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 11189,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "ассоциации и фонды, сдавшие годовой отчёт в статистику (не все зарегистрированные); предварительно",
+    "en": "associations and foundations that filed an annual report with the statistics institute (not all registered ones); preliminary"
+   },
+   "src": "National Statistical Institute of Bulgaria",
+   "url": "https://www.nsi.bg/file/37608/deinost_na_finansovite_predpriyatiya_i_na_sdrujeniyata_i_fondaciite.pdf",
+   "via": "official",
+   "series": [
+    {
+     "y": 2021,
+     "n": 10045
+    },
+    {
+     "y": 2022,
+     "n": 10137
+    },
+    {
+     "y": 2023,
+     "n": 10479
+    },
+    {
+     "y": 2024,
+     "n": 10663
+    },
+    {
+     "y": 2025,
+     "n": 11189
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "BFA",
+  "num": "854",
+  "name": {
+   "ru": "Буркина-Фасо",
+   "en": "Burkina Faso"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 39.6,
+   "ge": 34.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/BFA/1",
+   "compilation": "A/HRC/WG.6/44/BFA/2",
+   "stakeholders": "A/HRC/WG.6/44/BFA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "BDI",
+  "num": "108",
+  "name": {
+   "ru": "Бурунди",
+   "en": "Burundi"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 28.9,
+   "ge": 29.0
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/BDI/1",
+   "compilation": "A/HRC/WG.6/43/BDI/2",
+   "stakeholders": "A/HRC/WG.6/43/BDI/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 8000,
+   "approx": true,
+   "year": "06.2022",
+   "what": {
+    "ru": "одобренные некоммерческие ассоциации (ASBL); действует, по данным статьи, менее четверти",
+    "en": "approved non-profit associations (ASBL); fewer than a quarter active, per the article"
+   },
+   "src": "Ministry of the Interior of Burundi, via Le Renouveau",
+   "url": "https://lerenouveau.bi/?p=12208",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "CPV",
+  "num": "132",
+  "name": {
+   "ru": "Кабо-Верде",
+   "en": "Cape Verde"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 74.2,
+   "ge": 62.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/CPV/1",
+   "compilation": "A/HRC/WG.6/44/CPV/2",
+   "stakeholders": "A/HRC/WG.6/44/CPV/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "KHM",
+  "num": "116",
+  "name": {
+   "ru": "Камбоджа",
+   "en": "Cambodia"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 27.9,
+   "ge": 44.2
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/KHM/1",
+   "compilation": "A/HRC/WG.6/46/KHM/2",
+   "stakeholders": "A/HRC/WG.6/46/KHM/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 6649,
+   "approx": false,
+   "year": "10.2025",
+   "what": {
+    "ru": "ассоциации и НПО, зарегистрированные МВД (2 923 ассоциации, 3 570 НПО, 156 общин коренных народов)",
+    "en": "associations and NGOs registered with the Ministry of Interior (2,923 associations, 3,570 NGOs, 156 indigenous communities)"
+   },
+   "src": "Ministry of Interior of Cambodia, via Construction & Property (28 Oct 2025)",
+   "url": "https://construction-property.com/?p=57847",
+   "via": "quoted",
+   "note": {
+    "ru": "Иностранные НПО регистрируются отдельно в МИД.",
+    "en": "Foreign NGOs are registered separately with the Ministry of Foreign Affairs."
+   }
+  }
+ },
+ {
+  "iso3": "CMR",
+  "num": "120",
+  "name": {
+   "ru": "Камерун",
+   "en": "Cameroon"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 35.1,
+   "ge": 35.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/CMR/1",
+   "compilation": "A/HRC/WG.6/44/CMR/2",
+   "stakeholders": "A/HRC/WG.6/44/CMR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "06.2018",
+   "what": {
+    "ru": "общего числа объявленных ассоциаций нет",
+    "en": "no total of declared associations"
+   },
+   "src": "Republic of Cameroon, report to the ACHPR",
+   "url": "https://achpr.au.int/sites/default/files/files/2023-06/cameroon-4th-6th-2015-2019-fre.pdf",
+   "via": "intergov",
+   "partial": [
+    {
+     "n": 99,
+     "what": {
+      "ru": "НПО со статусом «agrément» (плюс 488 иностранных ассоциаций)",
+      "en": "NGOs holding “agrément” (plus 488 foreign associations)"
+     },
+     "year": "06.2018",
+     "src": "Republic of Cameroon, combined periodic report to the ACHPR, §105",
+     "url": "https://achpr.au.int/sites/default/files/files/2023-06/cameroon-4th-6th-2015-2019-fre.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "CAN",
+  "num": "124",
+  "name": {
+   "ru": "Канада",
+   "en": "Canada"
+  },
+  "bloc": "nao",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 84.6,
+   "ge": 87.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/CAN/1",
+   "compilation": "A/HRC/WG.6/44/CAN/2",
+   "stakeholders": "A/HRC/WG.6/44/CAN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 85348,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "благотворительные организации, зарегистрированные по Закону о подоходном налоге (без небла­готворительных НКО)",
+    "en": "charities registered under the Income Tax Act (non-charitable non-profits excluded)"
+   },
+   "src": "Canada Revenue Agency, Report on the Charities Program 2025–2026",
+   "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/about-charities-directorate/report-on-charities-program/report-on-charities-program-2025-2026.html",
+   "via": "official",
+   "note": {
+    "ru": "73 563 благотворительные организации, 7 132 частных и 4 653 публичных фонда.",
+    "en": "73,563 charitable organizations, 7,132 private foundations and 4,653 public foundations."
+   }
+  }
+ },
+ {
+  "iso3": "CAF",
+  "num": "140",
+  "name": {
+   "ru": "ЦАР",
+   "en": "Central African Republic"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 34.6,
+   "ge": 19.3
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/CAF/1",
+   "compilation": "A/HRC/WG.6/45/CAF/2",
+   "stakeholders": "A/HRC/WG.6/45/CAF/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TCD",
+  "num": "148",
+  "name": {
+   "ru": "Чад",
+   "en": "Chad"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 31.1,
+   "ge": 29.4
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/TCD/1",
+   "compilation": "A/HRC/WG.6/45/TCD/2",
+   "stakeholders": "A/HRC/WG.6/45/TCD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 4678,
+   "approx": false,
+   "year": "12.2023",
+   "what": {
+    "ru": "зарегистрированные ассоциации",
+    "en": "registered associations"
+   },
+   "src": "Ministry of Territorial Administration of Chad, via Tchadinfos",
+   "url": "https://tchadinfos.com/2023/12/24/plus-de-4600-associations-de-la-societe-civile-reconnues-au-tchad-quel-role-jouent-elles/",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "CHL",
+  "num": "152",
+  "name": {
+   "ru": "Чили",
+   "en": "Chile"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.4,
+   "ge": 73.1
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/CHL/1",
+   "compilation": "A/HRC/WG.6/46/CHL/2",
+   "stakeholders": "A/HRC/WG.6/46/CHL/3"
+  },
+  "srVisit": "2015 (Kiai)",
+  "cso": {
+   "n": 348271,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "организации в Национальном реестре некоммерческих юридических лиц",
+    "en": "organizations in the National Register of Non-Profit Legal Persons"
+   },
+   "src": "Civil Registry Service, via Centro de Políticas Públicas UC (Oct 2025)",
+   "url": "https://politicaspublicas.uc.cl/web/content/uploads/2025/11/Informe_Registro-Unico_161025-VF.pdf",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "CHN",
+  "num": "156",
+  "name": {
+   "ru": "КНР (Китайская Народная Республика)",
+   "en": "People's Republic of China"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 25.8,
+   "ge": 66.8
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/CHN/1",
+   "compilation": "A/HRC/WG.6/45/CHN/2",
+   "stakeholders": "A/HRC/WG.6/45/CHN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 860000,
+   "approx": true,
+   "year": "10.2025",
+   "what": {
+    "ru": "социальные организации, зарегистрированные органами гражданской администрации",
+    "en": "social organizations registered with civil-affairs departments"
+   },
+   "src": "Minister of Civil Affairs Lu Zhiyuan, State Council Information Office press conference, 10 Oct 2025",
+   "url": "https://www.news.cn/zt/gxbsswfbh/mzb/wzsl.html",
+   "via": "official",
+   "note": {
+    "ru": "Министр назвал «86 万» (860 тысяч); дата, на которую дана цифра, не указана.",
+    "en": "The minister said “86 万” (860,000); the reference date of the figure was not given."
+   }
+  }
+ },
+ {
+  "iso3": "COL",
+  "num": "170",
+  "name": {
+   "ru": "Колумбия",
+   "en": "Colombia"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 60.0,
+   "ge": 51.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/COL/1",
+   "compilation": "A/HRC/WG.6/44/COL/2",
+   "stakeholders": "A/HRC/WG.6/44/COL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "06.2025",
+   "what": {
+    "ru": "общей цифры по некоммерческим организациям нет",
+    "en": "no total for non-profit entities"
+   },
+   "src": "DIAN",
+   "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-059-2025.aspx",
+   "via": "official",
+   "partial": [
+    {
+     "n": 20000,
+     "what": {
+      "ru": "около 20 000 некоммерческих организаций в специальном налоговом режиме",
+      "en": "about 20,000 non-profit entities in the special tax regime"
+     },
+     "year": "06.2025",
+     "src": "DIAN, press release 059/2025",
+     "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-059-2025.aspx"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "COM",
+  "num": "174",
+  "name": {
+   "ru": "Коморы",
+   "en": "Comoros"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 35.9,
+   "ge": 29.5
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/COM/1",
+   "compilation": "A/HRC/WG.6/46/COM/2",
+   "stakeholders": "A/HRC/WG.6/46/COM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "COG",
+  "num": "178",
+  "name": {
+   "ru": "Республика Конго",
+   "en": "Republic of the Congo"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 34.7,
+   "ge": 28.7
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/COG/1",
+   "compilation": "A/HRC/WG.6/45/COG/2",
+   "stakeholders": "A/HRC/WG.6/45/COG/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 4782,
+   "approx": false,
+   "year": "12.2026",
+   "what": {
+    "ru": "ассоциации, чьи уведомления опубликованы в Официальном журнале (накопительно, не только действующие)",
+    "en": "associations whose declaration receipts were published in the Official Journal (cumulative, not only active ones)"
+   },
+   "src": "Secrétariat Général du Gouvernement, Journal officiel database",
+   "url": "https://www.sgg.cg/fr/m-journal-officiel/associations.html?page=217&row=4682",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "CRI",
+  "num": "188",
+  "name": {
+   "ru": "Коста-Рика",
+   "en": "Costa Rica"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.2,
+   "ge": 60.4
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/CRI/1",
+   "compilation": "A/HRC/WG.6/47/CRI/2",
+   "stakeholders": "A/HRC/WG.6/47/CRI/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "HRV",
+  "num": "191",
+  "name": {
+   "ru": "Хорватия",
+   "en": "Croatia"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 71.5,
+   "ge": 67.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/HRV/1",
+   "compilation": "A/HRC/WG.6/50/HRV/2",
+   "stakeholders": "A/HRC/WG.6/50/HRV/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 46372,
+   "approx": false,
+   "year": "31.12.2025",
+   "what": {
+    "ru": "объединения в Реестре объединений (фонды отдельно: 352)",
+    "en": "associations in the Register of Associations (foundations separately: 352)"
+   },
+   "src": "Ministry of Justice, Public Administration and Digital Transformation of Croatia",
+   "url": "https://mpudt.gov.hr/UserDocsImages/dokumenti/Statisti%C4%8Dki%20prikaz/statisticki%20prikaz%20broj%2038_ozujak%202026.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Реестр чистят: к концу 2025 года из него исключено 23 900 объединений (нарастающим итогом).",
+    "en": "The register is being cleaned: 23,900 associations had been deleted by the end of 2025 (cumulative)."
+   },
+   "series": [
+    {
+     "y": 2023,
+     "n": 49228
+    },
+    {
+     "y": 2024,
+     "n": 47171
+    },
+    {
+     "y": 2025,
+     "n": 46372
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "CUB",
+  "num": "192",
+  "name": {
+   "ru": "Куба",
+   "en": "Cuba"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 31.8,
+   "ge": 44.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/CUB/1",
+   "compilation": "A/HRC/WG.6/44/CUB/2",
+   "stakeholders": "A/HRC/WG.6/44/CUB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "CYP",
+  "num": "196",
+  "name": {
+   "ru": "Кипр",
+   "en": "Cyprus"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 74.4,
+   "ge": 68.8
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/CYP/1",
+   "compilation": "A/HRC/WG.6/46/CYP/2",
+   "stakeholders": "A/HRC/WG.6/46/CYP/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "CZE",
+  "num": "203",
+  "name": {
+   "ru": "Чехия",
+   "en": "Czech Republic"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 80.0,
+   "ge": 75.6
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/CZE/1",
+   "compilation": "A/HRC/WG.6/42/CZE/2",
+   "stakeholders": "A/HRC/WG.6/42/CZE/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 151000,
+   "approx": true,
+   "year": "2024",
+   "what": {
+    "ru": "зарегистрированные некоммерческие институты всех форм (из них почти 120 000 активных)",
+    "en": "registered non-profit institutions of all legal forms (almost 120,000 of them active)"
+   },
+   "src": "Czech Statistical Office (ČSÚ)",
+   "url": "https://csu.gov.cz/produkty/hodnota-sluzeb-poskytovanych-neziskovymi-institucemi-vzrostla",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "CIV",
+  "num": "384",
+  "name": {
+   "ru": "Кот-д’Ивуар",
+   "en": "Cote d'Ivoire"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 48.2,
+   "ge": 45.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/CIV/1",
+   "compilation": "A/HRC/WG.6/47/CIV/2",
+   "stakeholders": "A/HRC/WG.6/47/CIV/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "11.2022",
+   "what": {
+    "ru": "общей цифры нет",
+    "en": "no total"
+   },
+   "src": "Ministry of Foreign Affairs of Côte d'Ivoire",
+   "url": "https://www.koaci.com/index.php/article/2022/11/04/cote-divoire/societe/cote-divoire-bilan-des-activites-des-ong-etrangeres-agissant-dans-le-pays-le-ministre-houaja-leon-adom-annonce-la-mise-en-place-dun-cadre-permanent-de-concertation_164431.html",
+   "via": "quoted",
+   "partial": [
+    {
+     "n": 156,
+     "what": {
+      "ru": "иностранные НПО (по данным МИД, в пересказе СМИ)",
+      "en": "foreign NGOs (Ministry of Foreign Affairs, as quoted by the media)"
+     },
+     "year": "11.2022",
+     "src": "Ministry of Foreign Affairs, via KOACI",
+     "url": "https://www.koaci.com/index.php/article/2022/11/04/cote-divoire/societe/cote-divoire-bilan-des-activites-des-ong-etrangeres-agissant-dans-le-pays-le-ministre-houaja-leon-adom-annonce-la-mise-en-place-dun-cadre-permanent-de-concertation_164431.html"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "PRK",
+  "num": "408",
+  "name": {
+   "ru": "КНДР",
+   "en": "North Korea"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 18.7,
+   "ge": 25.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/PRK/1",
+   "compilation": "A/HRC/WG.6/47/PRK/2",
+   "stakeholders": "A/HRC/WG.6/47/PRK/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "COD",
+  "num": "180",
+  "name": {
+   "ru": "ДР Конго",
+   "en": "DR Congo"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 36.0,
+   "ge": 17.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/COD/1",
+   "compilation": "A/HRC/WG.6/47/COD/2",
+   "stakeholders": "A/HRC/WG.6/47/COD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "05.2026",
+   "what": {
+    "ru": "общей цифры нет",
+    "en": "no total"
+   },
+   "src": "Ministry of Justice of the DRC",
+   "url": "https://acp.cd/nation/rdc-19-000-associations-confessionnelles-officiellement-operationnelles-et-plus-de-30-000-requetes-sous-traitement-ministre-de-la-justice-au-senat/",
+   "via": "quoted",
+   "partial": [
+    {
+     "n": 19000,
+     "what": {
+      "ru": "около 19 000 религиозных ассоциаций со статусом юрлица (ещё более 30 000 заявок на рассмотрении)",
+      "en": "about 19,000 faith-based associations with legal personality (30,000+ applications pending)"
+     },
+     "year": "05.2026",
+     "src": "Minister of Justice Guillaume Ngefa in the Senate, via Agence Congolaise de Presse",
+     "url": "https://acp.cd/nation/rdc-19-000-associations-confessionnelles-officiellement-operationnelles-et-plus-de-30-000-requetes-sous-traitement-ministre-de-la-justice-au-senat/"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "DNK",
+  "num": "208",
+  "name": {
+   "ru": "Дания",
+   "en": "Denmark"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 90.3,
+   "ge": 91.0
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/DNK/1",
+   "compilation": "A/HRC/WG.6/52/DNK/2",
+   "stakeholders": "A/HRC/WG.6/52/DNK/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "DJI",
+  "num": "262",
+  "name": {
+   "ru": "Джибути",
+   "en": "Djibouti"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 33.4,
+   "ge": 41.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/DJI/1",
+   "compilation": "A/HRC/WG.6/44/DJI/2",
+   "stakeholders": "A/HRC/WG.6/44/DJI/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "DMA",
+  "num": "212",
+  "name": {
+   "ru": "Доминика",
+   "en": "Dominica"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 66.9,
+   "ge": 55.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/DMA/1",
+   "compilation": "A/HRC/WG.6/47/DMA/2",
+   "stakeholders": "A/HRC/WG.6/47/DMA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "DOM",
+  "num": "214",
+  "name": {
+   "ru": "Доминиканская Республика",
+   "en": "Dominican Republic"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 63.9,
+   "ge": 53.9
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/DOM/1",
+   "compilation": "A/HRC/WG.6/46/DOM/2",
+   "stakeholders": "A/HRC/WG.6/46/DOM/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 8614,
+   "approx": true,
+   "year": "01.2023",
+   "what": {
+    "ru": "некоммерческие ассоциации, зарегистрированные в информационной системе SIGASFL (около)",
+    "en": "non-profit associations registered in the SIGASFL system (about)"
+   },
+   "src": "Ministry of Economy, Planning and Development / CASFL, annual report 2022",
+   "url": "https://mepyd.gob.do/download/20539/2023/367163/informe-anual-rendicion-cuentas-casfl-2022.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "ECU",
+  "num": "218",
+  "name": {
+   "ru": "Эквадор",
+   "en": "Ecuador"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 57.5,
+   "ge": 49.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/ECU/1",
+   "compilation": "A/HRC/WG.6/41/ECU/2",
+   "stakeholders": "A/HRC/WG.6/41/ECU/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "EGY",
+  "num": "818",
+  "name": {
+   "ru": "Египет",
+   "en": "Egypt"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 27.9,
+   "ge": 48.8
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/EGY/1",
+   "compilation": "A/HRC/WG.6/48/EGY/2",
+   "stakeholders": "A/HRC/WG.6/48/EGY/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 35000,
+   "approx": true,
+   "year": "01.2025",
+   "what": {
+    "ru": "гражданские ассоциации и фонды, зарегистрированные Министерством социальной солидарности (по словам министра, «более 35 000»)",
+    "en": "civil associations and foundations registered with the Ministry of Social Solidarity (“more than 35,000”, per the minister)"
+   },
+   "src": "Minister of Social Solidarity Maya Morsy, via Egypt Telegraph (21 May 2025)",
+   "url": "https://www.egypttelegraph.com/147114",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "SLV",
+  "num": "222",
+  "name": {
+   "ru": "Сальвадор",
+   "en": "El Salvador"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 45.0,
+   "ge": 46.9
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/SLV/1",
+   "compilation": "A/HRC/WG.6/48/SLV/2",
+   "stakeholders": "A/HRC/WG.6/48/SLV/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GNQ",
+  "num": "226",
+  "name": {
+   "ru": "Экваториальная Гвинея",
+   "en": "Equatorial Guinea"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 24.8,
+   "ge": 27.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/GNQ/1",
+   "compilation": "A/HRC/WG.6/47/GNQ/2",
+   "stakeholders": "A/HRC/WG.6/47/GNQ/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ERI",
+  "num": "232",
+  "name": {
+   "ru": "Эритрея",
+   "en": "Eritrea"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 14.4,
+   "ge": 21.5
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/ERI/1",
+   "compilation": "A/HRC/WG.6/46/ERI/2",
+   "stakeholders": "A/HRC/WG.6/46/ERI/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "EST",
+  "num": "233",
+  "name": {
+   "ru": "Эстония",
+   "en": "Estonia"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 82.4,
+   "ge": 79.5
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/EST/1",
+   "compilation": "A/HRC/WG.6/52/EST/2",
+   "stakeholders": "A/HRC/WG.6/52/EST/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SWZ",
+  "num": "748",
+  "name": {
+   "ru": "Эсватини",
+   "en": "Eswatini"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 31.5,
+   "ge": 33.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/SWZ/1",
+   "compilation": "A/HRC/WG.6/53/SWZ/2",
+   "stakeholders": "A/HRC/WG.6/53/SWZ/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ETH",
+  "num": "231",
+  "name": {
+   "ru": "Эфиопия",
+   "en": "Ethiopia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 34.9,
+   "ge": 38.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/ETH/1",
+   "compilation": "A/HRC/WG.6/47/ETH/2",
+   "stakeholders": "A/HRC/WG.6/47/ETH/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 4000,
+   "approx": true,
+   "year": "02.2024",
+   "what": {
+    "ru": "организации гражданского общества, зарегистрированные Управлением по ОГО (из них чуть больше 600 иностранных)",
+    "en": "CSOs registered with the Authority for Civil Society Organizations (a little over 600 of them foreign)"
+   },
+   "src": "Authority for Civil Society Organizations, via Addis Fortune",
+   "url": "https://addisfortune.news/?p=32779",
+   "via": "quoted",
+   "note": {
+    "ru": "В феврале 2024 года 477 организаций распущены; в июле 2024-го Управление объявило об отзыве более 1 500 лицензий.",
+    "en": "In February 2024, 477 CSOs were dissolved; in July 2024 the Authority announced it would revoke more than 1,500 licences."
+   }
+  }
+ },
+ {
+  "iso3": "FJI",
+  "num": "242",
+  "name": {
+   "ru": "Фиджи",
+   "en": "Fiji"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.7,
+   "ge": 62.7
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/FJI/1",
+   "compilation": "A/HRC/WG.6/48/FJI/2",
+   "stakeholders": "A/HRC/WG.6/48/FJI/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "FIN",
+  "num": "246",
+  "name": {
+   "ru": "Финляндия",
+   "en": "Finland"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 89.1,
+   "ge": 89.4
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/FIN/1",
+   "compilation": "A/HRC/WG.6/41/FIN/2",
+   "stakeholders": "A/HRC/WG.6/41/FIN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 109469,
+   "approx": false,
+   "year": "30.09.2026",
+   "what": {
+    "ru": "объединения в Реестре объединений (религиозные общины отдельно)",
+    "en": "associations in the Register of Associations (religious communities separately)"
+   },
+   "src": "Finnish Patent and Registration Office (PRH)",
+   "url": "https://prh.fi/en/companiesandorganisations/yhdistysrekisteri/statistics/numberofassociationsandreligiouscommunities.html",
+   "via": "official",
+   "series": [
+    {
+     "y": 2022,
+     "n": 108032
+    },
+    {
+     "y": 2023,
+     "n": 108292
+    },
+    {
+     "y": 2024,
+     "n": 108593
+    },
+    {
+     "y": 2025,
+     "n": 108948
+    },
+    {
+     "y": 2026,
+     "n": 109469
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "FRA",
+  "num": "250",
+  "name": {
+   "ru": "Франция",
+   "en": "France"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 78.8,
+   "ge": 77.0
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/FRA/1",
+   "compilation": "A/HRC/WG.6/43/FRA/2",
+   "stakeholders": "A/HRC/WG.6/43/FRA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GAB",
+  "num": "266",
+  "name": {
+   "ru": "Габон",
+   "en": "Gabon"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 40.5,
+   "ge": 39.3
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/GAB/1",
+   "compilation": "A/HRC/WG.6/42/GAB/2",
+   "stakeholders": "A/HRC/WG.6/42/GAB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GMB",
+  "num": "270",
+  "name": {
+   "ru": "Гамбия",
+   "en": "Republic of The Gambia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 54.7,
+   "ge": 43.4
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/GMB/1",
+   "compilation": "A/HRC/WG.6/48/GMB/2",
+   "stakeholders": "A/HRC/WG.6/48/GMB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GEO",
+  "num": "268",
+  "name": {
+   "ru": "Грузия",
+   "en": "Georgia"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": "postsoviet",
+  "civicusL14": [
+   34,
+   "repressed"
+  ],
+  "wgi": {
+   "va": 52.6,
+   "ge": 58.7
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/GEO/1",
+   "compilation": "A/HRC/WG.6/51/GEO/2",
+   "stakeholders": "A/HRC/WG.6/51/GEO/3"
+  },
+  "srVisit": "2012 (Kiai)",
+  "cso": {
+   "n": 34599,
+   "approx": false,
+   "year": "01.11.2026",
+   "what": {
+    "ru": "зарегистрированные некоммерческие юридические лица (из них 3 760 активных)",
+    "en": "registered non-commercial legal persons (3,760 of them active)"
+   },
+   "src": "National Statistics Office of Georgia (Geostat)",
+   "url": "https://www.geostat.ge/en/modules/categories/67/by-legal-status",
+   "via": "official",
+   "note": {
+    "ru": "Активными Geostat считает около 11% зарегистрированных — по признакам экономической деятельности.",
+    "en": "Geostat counts only about 11% of registered entities as active, based on economic activity."
+   }
+  }
+ },
+ {
+  "iso3": "DEU",
+  "num": "276",
+  "name": {
+   "ru": "Германия",
+   "en": "Germany"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": "corporatist",
+  "civicusL14": [
+   60,
+   "obstructed"
+  ],
+  "wgi": {
+   "va": 85.9,
+   "ge": 83.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/DEU/1",
+   "compilation": "A/HRC/WG.6/44/DEU/2",
+   "stakeholders": "A/HRC/WG.6/44/DEU/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 625684,
+   "approx": false,
+   "year": "2024",
+   "what": {
+    "ru": "зарегистрированные объединения (eingetragene Vereine) в реестрах участковых судов; без фондов",
+    "en": "registered associations (eingetragene Vereine) in local-court registers; foundations not included"
+   },
+   "src": "Federal Office of Justice court statistics, via ZiviZ im Stifterverband (2026)",
+   "url": "https://www.ziviz.de/sites/ziv/files/2026-09/vereinssterben_oder_neue_gruendungsdynamik.pdf",
+   "via": "quoted",
+   "note": {
+    "ru": "В 2024 году зарегистрировано 13 534 новых объединения — впервые за много лет число регистраций выросло.",
+    "en": "13,534 new associations were registered in 2024, the first rise in registrations in many years."
+   }
+  }
+ },
+ {
+  "iso3": "GHA",
+  "num": "288",
+  "name": {
+   "ru": "Гана",
+   "en": "Ghana"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 63.9,
+   "ge": 54.1
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/GHA/1",
+   "compilation": "A/HRC/WG.6/42/GHA/2",
+   "stakeholders": "A/HRC/WG.6/42/GHA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 12074,
+   "approx": false,
+   "year": "06.2023",
+   "what": {
+    "ru": "некоммерческие организации, зарегистрированные в Секретариате НКО",
+    "en": "non-profit organisations registered with the NPO Secretariat"
+   },
+   "src": "NPO Secretariat, Ministry of Gender, Children and Social Protection, via Graphic Online",
+   "url": "https://www.graphic.com.gh/news/general-news/12-074-npos-registered-as-of-june-2023-boosts-local-and-international-confidence-in-the-sector.html",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "GRC",
+  "num": "300",
+  "name": {
+   "ru": "Греция",
+   "en": "Greece"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 74.0,
+   "ge": 57.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/GRC/1",
+   "compilation": "A/HRC/WG.6/53/GRC/2",
+   "stakeholders": "A/HRC/WG.6/53/GRC/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GRD",
+  "num": "308",
+  "name": {
+   "ru": "Гренада",
+   "en": "Grenada"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 66.7,
+   "ge": 52.5
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/GRD/1",
+   "compilation": "A/HRC/WG.6/49/GRD/2",
+   "stakeholders": "A/HRC/WG.6/49/GRD/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GTM",
+  "num": "320",
+  "name": {
+   "ru": "Гватемала",
+   "en": "Guatemala"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 51.2,
+   "ge": 37.0
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/GTM/1",
+   "compilation": "A/HRC/WG.6/42/GTM/2",
+   "stakeholders": "A/HRC/WG.6/42/GTM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GIN",
+  "num": "324",
+  "name": {
+   "ru": "Гвинея",
+   "en": "Guinea"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 35.3,
+   "ge": 33.6
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/GIN/1",
+   "compilation": "A/HRC/WG.6/49/GIN/2",
+   "stakeholders": "A/HRC/WG.6/49/GIN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GNB",
+  "num": "624",
+  "name": {
+   "ru": "Гвинея-Бисау",
+   "en": "Guinea-Bissau"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 42.8,
+   "ge": 22.2
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/GNB/1",
+   "compilation": "A/HRC/WG.6/49/GNB/2",
+   "stakeholders": "A/HRC/WG.6/49/GNB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "GUY",
+  "num": "328",
+  "name": {
+   "ru": "Гайана",
+   "en": "Guyana"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 58.0,
+   "ge": 52.6
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/GUY/1",
+   "compilation": "A/HRC/WG.6/49/GUY/2",
+   "stakeholders": "A/HRC/WG.6/49/GUY/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1894,
+   "approx": false,
+   "year": "11.2022",
+   "what": {
+    "ru": "некоммерческие организации в трёх реестрах: 331 действующее общество взаимопомощи, 487 некоммерческих компаний, 1 076 трастов (2000–2019)",
+    "en": "non-profits across three registers: 331 active friendly societies, 487 not-for-profit companies, 1,076 trust deeds (2000–2019)"
+   },
+   "src": "Financial Intelligence Unit of Guyana, NPO Terrorist Financing Risk Assessment 2022",
+   "url": "https://fiu.gov.gy/wp-content/uploads/2023/03/Non-Profit-Organisations-Terrorist-Financing-Risk-Assessment-Report-2022.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Действуют ли ещё трасты, не проверялось.",
+    "en": "Whether the trust deeds are still active was not checked."
+   }
+  }
+ },
+ {
+  "iso3": "HTI",
+  "num": "332",
+  "name": {
+   "ru": "Гаити",
+   "en": "Haiti"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 34.6,
+   "ge": 10.8
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/HTI/1",
+   "compilation": "A/HRC/WG.6/40/HTI/2",
+   "stakeholders": "A/HRC/WG.6/40/HTI/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 621,
+   "approx": false,
+   "year": "08.2016",
+   "what": {
+    "ru": "НПО, признанные и зарегистрированные Министерством планирования (56% гаитянские, 44% иностранные)",
+    "en": "NGOs recognized and registered by the Ministry of Planning (56% Haitian, 44% foreign)"
+   },
+   "src": "Minister of Planning Aviol Fleurant, via IciHaiti",
+   "url": "https://www.icihaiti.com/en/news-18384-icihaiti-humanitarian-56-of-llegal-ngos-in-haiti-would-be-haitian.html",
+   "via": "quoted",
+   "note": {
+    "ru": "Старая цифра; публикации министерства не найдено.",
+    "en": "An old figure; no ministry publication was found."
+   }
+  }
+ },
+ {
+  "iso3": "HND",
+  "num": "340",
+  "name": {
+   "ru": "Гондурас",
+   "en": "Honduras"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 47.7,
+   "ge": 40.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/HND/1",
+   "compilation": "A/HRC/WG.6/50/HND/2",
+   "stakeholders": "A/HRC/WG.6/50/HND/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "HUN",
+  "num": "348",
+  "name": {
+   "ru": "Венгрия",
+   "en": "Hungary"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 58.0,
+   "ge": 62.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/HUN/1",
+   "compilation": "A/HRC/WG.6/53/HUN/2",
+   "stakeholders": "A/HRC/WG.6/53/HUN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 61076,
+   "approx": false,
+   "year": "2023",
+   "what": {
+    "ru": "некоммерческие организации (статистическая совокупность KSH)",
+    "en": "non-profit organisations (KSH statistical population)"
+   },
+   "src": "Hungarian Central Statistical Office (KSH), Statistical Yearbook 2024",
+   "url": "https://www.ksh.hu/evkonyvek/2024/magyar-statisztikai-evkonyv-2024/pdf/statevk2024_4_2.pdf",
+   "via": "official",
+   "note": {
+    "ru": "В том же ежегоднике есть более широкий реестровый итог: 133 707 некоммерческих единиц в 2024 году, включая не имеющие статуса юрлица.",
+    "en": "The same yearbook gives a broader register total: 133,707 non-profit units in 2024, including those without legal personality."
+   },
+   "series": [
+    {
+     "y": 2010,
+     "n": 64987
+    },
+    {
+     "y": 2015,
+     "n": 62152
+    },
+    {
+     "y": 2020,
+     "n": 60673
+    },
+    {
+     "y": 2021,
+     "n": 61034
+    },
+    {
+     "y": 2022,
+     "n": 60878
+    },
+    {
+     "y": 2023,
+     "n": 61076
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "ISL",
+  "num": "352",
+  "name": {
+   "ru": "Исландия",
+   "en": "Iceland"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 82.6,
+   "ge": 84.6
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/ISL/1",
+   "compilation": "A/HRC/WG.6/40/ISL/2",
+   "stakeholders": "A/HRC/WG.6/40/ISL/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "IND",
+  "num": "356",
+  "name": {
+   "ru": "Индия",
+   "en": "India"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 56.7,
+   "ge": 62.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/IND/1",
+   "compilation": "A/HRC/WG.6/41/IND/2",
+   "stakeholders": "A/HRC/WG.6/41/IND/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2024-25",
+   "what": {
+    "ru": "общей официальной цифры нет",
+    "en": "no official total"
+   },
+   "src": "Press Information Bureau",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026722928801.pdf",
+   "via": "official",
+   "partial": [
+    {
+     "n": 16200,
+     "what": {
+      "ru": "около 16 200 объединений с регистрацией FCRA для получения иностранных средств (по оценке документа — менее 1% всех НПО)",
+      "en": "about 16,200 associations registered under the FCRA to receive foreign funds (under 1% of all NGOs, per the document)"
+     },
+     "year": "2024-25",
+     "src": "Press Information Bureau, FAQ on the FCRA",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026722928801.pdf"
+    },
+    {
+     "n": 81624,
+     "what": {
+      "ru": "агентства, зарегистрированные для реализации проектов корпоративной социальной ответственности (трасты, общества, компании по ст. 8)",
+      "en": "agencies registered to implement corporate social responsibility projects (trusts, societies, Section 8 companies)"
+     },
+     "year": "25.11.2024",
+     "src": "Ministry of Corporate Affairs, Lok Sabha answer USQ 936",
+     "url": "https://eparlib.sansad.in/bitstream/123456789/2983745/1/AU936_dWNTmg.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "IDN",
+  "num": "360",
+  "name": {
+   "ru": "Индонезия",
+   "en": "Indonesia"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 55.3,
+   "ge": 57.8
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/IDN/1",
+   "compilation": "A/HRC/WG.6/41/IDN/2",
+   "stakeholders": "A/HRC/WG.6/41/IDN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 344039,
+   "approx": false,
+   "year": "10.2017",
+   "what": {
+    "ru": "массовые организации (ormas): юрлица в Минюсте и зарегистрированные в МВД и регионах",
+    "en": "mass organizations (ormas): legal entities at the Ministry of Law plus those registered with the Home Ministry and regions"
+   },
+   "src": "Cabinet Secretariat of Indonesia, quoting the Ministry of Home Affairs",
+   "url": "https://setkab.go.id/kemendagri-jumlah-ormas-di-indonesia-ada-344-039/",
+   "via": "official",
+   "note": {
+    "ru": "321 482 юрлица в Минюсте, 370 в МВД, 7 226 на уровне провинций, 14 890 на уровне районов, 71 с иностранными учредителями. Данные 2017 года.",
+    "en": "321,482 legal entities at the Ministry of Law, 370 at the Home Ministry, 7,226 provincial, 14,890 district-level, 71 foreign-founded. 2017 data."
+   }
+  }
+ },
+ {
+  "iso3": "IRN",
+  "num": "364",
+  "name": {
+   "ru": "Иран",
+   "en": "Iran"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 28.3,
+   "ge": 37.5
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/IRN/1",
+   "compilation": "A/HRC/WG.6/48/IRN/2",
+   "stakeholders": "A/HRC/WG.6/48/IRN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "IRQ",
+  "num": "368",
+  "name": {
+   "ru": "Ирак",
+   "en": "Iraq"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 41.6,
+   "ge": 29.2
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/IRQ/1",
+   "compilation": "A/HRC/WG.6/48/IRQ/2",
+   "stakeholders": "A/HRC/WG.6/48/IRQ/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 6699,
+   "approx": false,
+   "year": "03.2026",
+   "what": {
+    "ru": "НПО, зарегистрированные федеральным Директоратом НПО (без Курдистана)",
+    "en": "NGOs registered with the federal NGO Directorate (Kurdistan Region excluded)"
+   },
+   "src": "Federal NGO Directorate of Iraq, via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/iraq",
+   "via": "quoted",
+   "note": {
+    "ru": "В Курдистане отдельный реестр: около 5 786 НПО на февраль 2026 года. Реестры могут пересекаться, поэтому не суммируются.",
+    "en": "Kurdistan keeps a separate register: about 5,786 NGOs as of February 2026. The registers may overlap, so they are not added together."
+   }
+  }
+ },
+ {
+  "iso3": "IRL",
+  "num": "372",
+  "name": {
+   "ru": "Ирландия",
+   "en": "Ireland"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 86.8,
+   "ge": 85.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/IRL/1",
+   "compilation": "A/HRC/WG.6/53/IRL/2",
+   "stakeholders": "A/HRC/WG.6/53/IRL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 11466,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "благотворительные организации в Реестре благотворительных организаций",
+    "en": "charities on the Register of Charities"
+   },
+   "src": "Charities Regulator annual report 2025, via Law Society Gazette",
+   "url": "https://www.lawsociety.ie/gazette/top-stories/2026/july/governance-issues-linger-at-some-charities/",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "ISR",
+  "num": "376",
+  "name": {
+   "ru": "Израиль",
+   "en": "Israel"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 65.9,
+   "ge": 78.6
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/ISR/1",
+   "compilation": "A/HRC/WG.6/43/ISR/2",
+   "stakeholders": "A/HRC/WG.6/43/ISR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ITA",
+  "num": "380",
+  "name": {
+   "ru": "Италия",
+   "en": "Italy"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 78.0,
+   "ge": 69.4
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/ITA/1",
+   "compilation": "A/HRC/WG.6/48/ITA/2",
+   "stakeholders": "A/HRC/WG.6/48/ITA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 368367,
+   "approx": false,
+   "year": "31.12.2023",
+   "what": {
+    "ru": "действующие некоммерческие институты (314 342 ассоциации, 14 343 социальных кооператива, 8 713 фондов, 30 969 других)",
+    "en": "active non-profit institutions (314,342 associations, 14,343 social cooperatives, 8,713 foundations, 30,969 other)"
+   },
+   "src": "ISTAT",
+   "url": "https://www.istat.it/comunicato-stampa/struttura-e-profili-del-settore-non-profit-anno-2023/",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "JAM",
+  "num": "388",
+  "name": {
+   "ru": "Ямайка",
+   "en": "Jamaica"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.7,
+   "ge": 56.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/JAM/1",
+   "compilation": "A/HRC/WG.6/50/JAM/2",
+   "stakeholders": "A/HRC/WG.6/50/JAM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "JPN",
+  "num": "392",
+  "name": {
+   "ru": "Япония",
+   "en": "Japan"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": "community",
+  "civicusL14": [
+   88,
+   "open"
+  ],
+  "wgi": {
+   "va": 77.4,
+   "ge": 94.7
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/JPN/1",
+   "compilation": "A/HRC/WG.6/42/JPN/2",
+   "stakeholders": "A/HRC/WG.6/42/JPN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 48662,
+   "approx": false,
+   "year": "10.2026",
+   "what": {
+    "ru": "NPO-корпорации, получившие статус по закону о некоммерческой деятельности (из них 1 313 сертифицированы)",
+    "en": "NPO corporations authorised under the Act on Promotion of Specified Non-profit Activities (1,313 of them certified)"
+   },
+   "src": "Cabinet Office of Japan, NPO Homepage",
+   "url": "https://www.npo-homepage.go.jp/about/toukei-info/ninshou-seni",
+   "via": "official",
+   "note": {
+    "ru": "Пик — 51 866 в 2017 финансовом году. Сертифицированные NPO дают право на вычет пожертвований.",
+    "en": "The peak was 51,866 in FY2017. Certified NPOs can receive tax-deductible donations."
+   },
+   "series": [
+    {
+     "y": 1998,
+     "n": 23
+    },
+    {
+     "y": 1999,
+     "n": 1724
+    },
+    {
+     "y": 2000,
+     "n": 3800
+    },
+    {
+     "y": 2001,
+     "n": 6596
+    },
+    {
+     "y": 2002,
+     "n": 10664
+    },
+    {
+     "y": 2003,
+     "n": 16160
+    },
+    {
+     "y": 2004,
+     "n": 21280
+    },
+    {
+     "y": 2005,
+     "n": 26394
+    },
+    {
+     "y": 2006,
+     "n": 31115
+    },
+    {
+     "y": 2007,
+     "n": 34369
+    },
+    {
+     "y": 2008,
+     "n": 37192
+    },
+    {
+     "y": 2009,
+     "n": 39732
+    },
+    {
+     "y": 2010,
+     "n": 42385
+    },
+    {
+     "y": 2011,
+     "n": 45138
+    },
+    {
+     "y": 2012,
+     "n": 47540
+    },
+    {
+     "y": 2013,
+     "n": 48980
+    },
+    {
+     "y": 2014,
+     "n": 50086
+    },
+    {
+     "y": 2015,
+     "n": 50865
+    },
+    {
+     "y": 2016,
+     "n": 51513
+    },
+    {
+     "y": 2017,
+     "n": 51866
+    },
+    {
+     "y": 2018,
+     "n": 51602
+    },
+    {
+     "y": 2019,
+     "n": 51255
+    },
+    {
+     "y": 2020,
+     "n": 50888
+    },
+    {
+     "y": 2021,
+     "n": 50780
+    },
+    {
+     "y": 2022,
+     "n": 50351
+    },
+    {
+     "y": 2023,
+     "n": 49942
+    },
+    {
+     "y": 2024,
+     "n": 49478
+    },
+    {
+     "y": 2025,
+     "n": 49071
+    },
+    {
+     "y": 2026,
+     "n": 48662
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "JOR",
+  "num": "400",
+  "name": {
+   "ru": "Иордания",
+   "en": "Jordan"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 44.0,
+   "ge": 54.3
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/JOR/1",
+   "compilation": "A/HRC/WG.6/45/JOR/2",
+   "stakeholders": "A/HRC/WG.6/45/JOR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 5108,
+   "approx": false,
+   "year": "2016",
+   "what": {
+    "ru": "общества, зарегистрированные в Национальном реестре обществ",
+    "en": "societies registered in the National Registry of Societies"
+   },
+   "src": "Ministry of Social Development of Jordan, via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/jordan",
+   "via": "quoted",
+   "note": {
+    "ru": "Цифре около десяти лет.",
+    "en": "The figure is about ten years old."
+   }
+  }
+ },
+ {
+  "iso3": "KAZ",
+  "num": "398",
+  "name": {
+   "ru": "Казахстан",
+   "en": "Kazakhstan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": "stateled",
+  "civicusL14": [
+   30,
+   "repressed"
+  ],
+  "wgi": {
+   "va": 40.9,
+   "ge": 53.8
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/KAZ/1",
+   "compilation": "A/HRC/WG.6/48/KAZ/2",
+   "stakeholders": "A/HRC/WG.6/48/KAZ/3"
+  },
+  "srVisit": "2015 (Kiai)",
+  "cso": {
+   "n": 23335,
+   "approx": false,
+   "year": "04.2023",
+   "what": {
+    "ru": "зарегистрированные НПО (из них 18 204 активных)",
+    "en": "registered NGOs (18,204 of them active)"
+   },
+   "src": "Ministry of Culture and Information of Kazakhstan",
+   "url": "https://www.gov.kz/memleket/entities/inf/activities/142?lang=ru",
+   "via": "official",
+   "note": {
+    "ru": "Из 23 335: 18 204 действующих, 1 742 без БИН, 1 103 приостановлены, 2 217 признаны бездействующими, 1 в ликвидации, 68 ликвидированы. В 2025 году министерство сообщало о «более 23 тысячах» зарегистрированных и около 18 тысячах действующих НПО.",
+    "en": "Of the 23,335: 18,204 active, 1,742 without a BIN, 1,103 suspended, 2,217 recognised inactive, 1 in liquidation, 68 liquidated. In 2025 the ministry spoke of “over 23,000” registered and about 18,000 active NGOs."
+   }
+  }
+ },
+ {
+  "iso3": "KEN",
+  "num": "404",
+  "name": {
+   "ru": "Кения",
+   "en": "Kenya"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 51.6,
+   "ge": 48.6
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/KEN/1",
+   "compilation": "A/HRC/WG.6/49/KEN/2",
+   "stakeholders": "A/HRC/WG.6/49/KEN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 12643,
+   "approx": false,
+   "year": "30.06.2023",
+   "what": {
+    "ru": "НПО, зарегистрированные с 1990 года (накопительно; из них 10 279 действующих)",
+    "en": "NGOs registered since 1990 (cumulative; 10,279 of them active)"
+   },
+   "src": "NGOs Co-ordination Board, Annual NGO Sector Report 2022/23",
+   "url": "https://www.cihebkenya.org/wp-content/uploads/2024/09/Annual-NGO-Sector-Report-2022-23.pdf",
+   "via": "official",
+   "note": {
+    "ru": "За всё время 2 468 НПО исключены из реестра. Отчёт противоречив: в резюме указано 10 007 действующих.",
+    "en": "2,468 NGOs have been deregistered over time. The report is inconsistent: its summary gives 10,007 active."
+   },
+   "series": [
+    {
+     "y": 2014,
+     "n": 9728
+    },
+    {
+     "y": 2015,
+     "n": 10194
+    },
+    {
+     "y": 2016,
+     "n": 10520
+    },
+    {
+     "y": 2017,
+     "n": 10867
+    },
+    {
+     "y": 2018,
+     "n": 11164
+    },
+    {
+     "y": 2019,
+     "n": 11262
+    },
+    {
+     "y": 2020,
+     "n": 11624
+    },
+    {
+     "y": 2021,
+     "n": 11890
+    },
+    {
+     "y": 2022,
+     "n": 12162
+    },
+    {
+     "y": 2023,
+     "n": 12643
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "KIR",
+  "num": "296",
+  "name": {
+   "ru": "Кирибати",
+   "en": "Kiribati"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.7,
+   "ge": 41.7
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/KIR/1",
+   "compilation": "A/HRC/WG.6/49/KIR/2",
+   "stakeholders": "A/HRC/WG.6/49/KIR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "KWT",
+  "num": "414",
+  "name": {
+   "ru": "Кувейт",
+   "en": "Kuwait"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 43.5,
+   "ge": 55.7
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/KWT/1",
+   "compilation": "A/HRC/WG.6/49/KWT/2",
+   "stakeholders": "A/HRC/WG.6/49/KWT/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "KGZ",
+  "num": "417",
+  "name": {
+   "ru": "Киргизия",
+   "en": "Kyrgyzstan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 43.4,
+   "ge": 33.6
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/KGZ/1",
+   "compilation": "A/HRC/WG.6/49/KGZ/2",
+   "stakeholders": "A/HRC/WG.6/49/KGZ/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 23293,
+   "approx": false,
+   "year": "01.2026",
+   "what": {
+    "ru": "зарегистрированные общественные объединения и организации (некоммерческие)",
+    "en": "registered public associations and organizations (non-commercial)"
+   },
+   "src": "National Statistical Committee of the Kyrgyz Republic, via economist.kg (6 May 2026)",
+   "url": "https://economist.kg/society/2026/05/06/s-14-do-23-tysiach-kak-vyroslo-kolichestvo-obshchestvennykh-organizatsii-v-kr-za-15-let/",
+   "via": "quoted",
+   "note": {
+    "ru": "Действующие и недействующие не разделяются. Пик — 23 593 в 2025 году; затем первое за много лет снижение.",
+    "en": "Active and inactive are not distinguished. Peak of 23,593 in 2025, then the first decline in years."
+   },
+   "series": [
+    {
+     "y": 2010,
+     "n": 14366
+    },
+    {
+     "y": 2025,
+     "n": 23593
+    },
+    {
+     "y": 2026,
+     "n": 23293
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "LAO",
+  "num": "418",
+  "name": {
+   "ru": "Лаос",
+   "en": "Laos"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 27.6,
+   "ge": 39.2
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/LAO/1",
+   "compilation": "A/HRC/WG.6/49/LAO/2",
+   "stakeholders": "A/HRC/WG.6/49/LAO/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 358,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "действующие некоммерческие ассоциации (277) и фонды (81); без международных НПО",
+    "en": "operating non-profit associations (277) and foundations (81); international NGOs not included"
+   },
+   "src": "Department of Public Administration Development, via Lao News Agency (6 Mar 2026)",
+   "url": "https://kpl.gov.la/En/detail.aspx?id=97280",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "LVA",
+  "num": "428",
+  "name": {
+   "ru": "Латвия",
+   "en": "Latvia"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 78.2,
+   "ge": 68.6
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/LVA/1",
+   "compilation": "A/HRC/WG.6/52/LVA/2",
+   "stakeholders": "A/HRC/WG.6/52/LVA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 27385,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "действующие объединения и фонды в реестре",
+    "en": "active associations and foundations in the register"
+   },
+   "src": "Register of Enterprises of the Republic of Latvia, annual report 2025",
+   "url": "https://www.ur.gov.lv/lv/media/713/download",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "LBN",
+  "num": "422",
+  "name": {
+   "ru": "Ливан",
+   "en": "Lebanon"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 45.5,
+   "ge": 28.7
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/LBN/1",
+   "compilation": "A/HRC/WG.6/51/LBN/2",
+   "stakeholders": "A/HRC/WG.6/51/LBN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 11676,
+   "approx": false,
+   "year": "2022",
+   "what": {
+    "ru": "объединения, уведомившие МВД по закону 1909 года (не менее)",
+    "en": "associations notified to the Ministry of Interior under the 1909 law (at least)"
+   },
+   "src": "Ministry of Interior of Lebanon, via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/lebanon",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "LSO",
+  "num": "426",
+  "name": {
+   "ru": "Лесото",
+   "en": "Lesotho"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 59.0,
+   "ge": 40.3
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/LSO/1",
+   "compilation": "A/HRC/WG.6/49/LSO/2",
+   "stakeholders": "A/HRC/WG.6/49/LSO/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LBR",
+  "num": "430",
+  "name": {
+   "ru": "Либерия",
+   "en": "Liberia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 58.0,
+   "ge": 28.8
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/LBR/1",
+   "compilation": "A/HRC/WG.6/50/LBR/2",
+   "stakeholders": "A/HRC/WG.6/50/LBR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 919,
+   "approx": false,
+   "year": "2023",
+   "what": {
+    "ru": "НПО, аккредитованные за 2023 год (новые и продлившие): 789 национальных и 130 международных",
+    "en": "NGOs accredited during 2023 (new and renewed): 789 national and 130 international"
+   },
+   "src": "Ministry of Finance and Development Planning, NGO Coordination Unit",
+   "url": "https://mfdp.gov.lr/index.php/main-menu-reports/mm-em/mm-em-amc/1st-quarter-ngo-coordination-unit-report/download",
+   "via": "official",
+   "note": {
+    "ru": "Это годовая аккредитация, а не общее число в реестре. В 2022 году — 833.",
+    "en": "This is an annual accreditation count, not a register stock. 2022: 833."
+   }
+  }
+ },
+ {
+  "iso3": "LBY",
+  "num": "434",
+  "name": {
+   "ru": "Ливия",
+   "en": "Libya"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 32.5,
+   "ge": 21.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/LBY/1",
+   "compilation": "A/HRC/WG.6/50/LBY/2",
+   "stakeholders": "A/HRC/WG.6/50/LBY/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LIE",
+  "num": "438",
+  "name": {
+   "ru": "Лихтенштейн",
+   "en": "Liechtenstein"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 82.4,
+   "ge": 85.7
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/LIE/1",
+   "compilation": "A/HRC/WG.6/43/LIE/2",
+   "stakeholders": "A/HRC/WG.6/43/LIE/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LTU",
+  "num": "440",
+  "name": {
+   "ru": "Литва",
+   "en": "Lithuania"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 79.5,
+   "ge": 74.1
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/LTU/1",
+   "compilation": "A/HRC/WG.6/40/LTU/2",
+   "stakeholders": "A/HRC/WG.6/40/LTU/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LUX",
+  "num": "442",
+  "name": {
+   "ru": "Люксембург",
+   "en": "Luxembourg"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 87.0,
+   "ge": 92.2
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/LUX/1",
+   "compilation": "A/HRC/WG.6/43/LUX/2",
+   "stakeholders": "A/HRC/WG.6/43/LUX/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 9087,
+   "approx": false,
+   "year": "01.03.2025",
+   "what": {
+    "ru": "ASBL в торговом реестре RCS, включая 125 общественно полезных (фонды отдельно: 191)",
+    "en": "ASBLs in the RCS register, including 125 of public utility (foundations separately: 191)"
+   },
+   "src": "Minister of Justice, answer to parliamentary question no. 2100",
+   "url": "https://wdocs-pub.chd.lu/docs/exped/2025/04/QP_58450_1744016471658.pdf",
+   "via": "official",
+   "note": {
+    "ru": "К 31 марта 2026 года 4 730 ASBL исключены из реестра в административном порядке, так что сейчас их заметно меньше.",
+    "en": "By 31 March 2026, 4,730 ASBLs had been struck off administratively, so the current number is markedly lower."
+   }
+  }
+ },
+ {
+  "iso3": "MDG",
+  "num": "450",
+  "name": {
+   "ru": "Мадагаскар",
+   "en": "Madagascar"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 46.7,
+   "ge": 35.2
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/MDG/1",
+   "compilation": "A/HRC/WG.6/48/MDG/2",
+   "stakeholders": "A/HRC/WG.6/48/MDG/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MWI",
+  "num": "454",
+  "name": {
+   "ru": "Малави",
+   "en": "Malawi"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 57.4,
+   "ge": 39.4
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/MWI/1",
+   "compilation": "A/HRC/WG.6/50/MWI/2",
+   "stakeholders": "A/HRC/WG.6/50/MWI/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1248,
+   "approx": false,
+   "year": "01.09.2025",
+   "what": {
+    "ru": "НПО, зарегистрированные в Регуляторном органе НПО",
+    "en": "NGOs registered with the NGO Regulatory Authority"
+   },
+   "src": "NGO Regulatory Authority, via The Nation (Malawi)",
+   "url": "https://mwnation.com/321-unlicensed-ngos-risk-deregistration/",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "MYS",
+  "num": "458",
+  "name": {
+   "ru": "Малайзия",
+   "en": "Malaysia"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 56.3,
+   "ge": 70.2
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/MYS/1",
+   "compilation": "A/HRC/WG.6/45/MYS/2",
+   "stakeholders": "A/HRC/WG.6/45/MYS/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MDV",
+  "num": "462",
+  "name": {
+   "ru": "Мальдивы",
+   "en": "Maldives"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 50.9,
+   "ge": 47.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/MDV/1",
+   "compilation": "A/HRC/WG.6/50/MDV/2",
+   "stakeholders": "A/HRC/WG.6/50/MDV/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MLI",
+  "num": "466",
+  "name": {
+   "ru": "Мали",
+   "en": "Mali"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 36.1,
+   "ge": 24.5
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/MLI/1",
+   "compilation": "A/HRC/WG.6/43/MLI/2",
+   "stakeholders": "A/HRC/WG.6/43/MLI/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1454,
+   "approx": false,
+   "year": "2019",
+   "what": {
+    "ru": "некоммерческие организации — ассоциации и НПО (данные правительства для оценки GIABA)",
+    "en": "non-profit organisations — associations and NGOs (government data for the GIABA evaluation)"
+   },
+   "src": "GIABA, Mutual Evaluation Report of Mali (2019)",
+   "url": "https://fatf-gafi.org/media/fatf/documents/reports/mer-fsrb/French-GIABA-Mutual-Evaluation-Mali-2019.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "Дата и орган, предоставивший цифру, в отчёте не указаны.",
+    "en": "The report gives neither the reference date nor the authority that supplied the figure."
+   }
+  }
+ },
+ {
+  "iso3": "MLT",
+  "num": "470",
+  "name": {
+   "ru": "Мальта",
+   "en": "Malta"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 75.7,
+   "ge": 66.7
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/MLT/1",
+   "compilation": "A/HRC/WG.6/45/MLT/2",
+   "stakeholders": "A/HRC/WG.6/45/MLT/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1329,
+   "approx": false,
+   "year": "08.2018",
+   "what": {
+    "ru": "добровольческие организации, внесённые в реестр Уполномоченного по добровольческим организациям",
+    "en": "voluntary organisations enrolled with the Commissioner for Voluntary Organisations"
+   },
+   "src": "National Audit Office Malta",
+   "url": "https://nao.gov.mt/wp-content/uploads/2018/11/Voluntary2018.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Устаревшая цифра: более новой официальной не найдено.",
+    "en": "An old figure: no newer official one was found."
+   }
+  }
+ },
+ {
+  "iso3": "MHL",
+  "num": "584",
+  "name": {
+   "ru": "Маршалловы Острова",
+   "en": "Marshall Islands"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.1,
+   "ge": 45.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/MHL/1",
+   "compilation": "A/HRC/WG.6/50/MHL/2",
+   "stakeholders": "A/HRC/WG.6/50/MHL/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MRT",
+  "num": "478",
+  "name": {
+   "ru": "Мавритания",
+   "en": "Mauritania"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 41.5,
+   "ge": 34.4
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/MRT/1",
+   "compilation": "A/HRC/WG.6/51/MRT/2",
+   "stakeholders": "A/HRC/WG.6/51/MRT/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MUS",
+  "num": "480",
+  "name": {
+   "ru": "Маврикий",
+   "en": "Mauritius"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.7,
+   "ge": 71.0
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/MUS/1",
+   "compilation": "A/HRC/WG.6/45/MUS/2",
+   "stakeholders": "A/HRC/WG.6/45/MUS/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MEX",
+  "num": "484",
+  "name": {
+   "ru": "Мексика",
+   "en": "Mexico"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 53.3,
+   "ge": 48.5
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/MEX/1",
+   "compilation": "A/HRC/WG.6/45/MEX/2",
+   "stakeholders": "A/HRC/WG.6/45/MEX/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 45269,
+   "approx": false,
+   "year": "01.2025",
+   "what": {
+    "ru": "организации с регистрационным номером CLUNI в Федеральном реестре ОГО (регистрация добровольная)",
+    "en": "organizations holding a CLUNI in the Federal Register of CSOs (registration is voluntary)"
+   },
+   "src": "Federal Register of Civil Society Organizations, via Cemefi (Feb 2025)",
+   "url": "https://www.cemefi.org/wp-content/uploads/2025/02/Informacion-Tercer-Sector-Cemefi.pdf",
+   "via": "quoted",
+   "note": {
+    "ru": "Реестр накопительный и может включать неактивные организации. Отдельно: 10 469 организаций с правом принимать пожертвования с налоговым вычетом (2025).",
+    "en": "The register is cumulative and may include inactive organizations. Separately: 10,469 organizations authorized to receive tax-deductible donations (2025)."
+   },
+   "series": [
+    {
+     "y": 2015,
+     "n": 29466
+    },
+    {
+     "y": 2019,
+     "n": 41611
+    },
+    {
+     "y": 2020,
+     "n": 42546
+    },
+    {
+     "y": 2021,
+     "n": 42965
+    },
+    {
+     "y": 2022,
+     "n": 43772
+    },
+    {
+     "y": 2023,
+     "n": 44412
+    },
+    {
+     "y": 2024,
+     "n": 44551
+    },
+    {
+     "y": 2025,
+     "n": 45269
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "FSM",
+  "num": "583",
+  "name": {
+   "ru": "Микронезия",
+   "en": "Micronesia"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.3,
+   "ge": 46.8
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/FSM/1",
+   "compilation": "A/HRC/WG.6/51/FSM/2",
+   "stakeholders": "A/HRC/WG.6/51/FSM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MCO",
+  "num": "492",
+  "name": {
+   "ru": "Монако",
+   "en": "Monaco"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 75.0,
+   "ge": 87.5
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/MCO/1",
+   "compilation": "A/HRC/WG.6/45/MCO/2",
+   "stakeholders": "A/HRC/WG.6/45/MCO/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MNG",
+  "num": "496",
+  "name": {
+   "ru": "Монголия",
+   "en": "Mongolia"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.5,
+   "ge": 46.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/MNG/1",
+   "compilation": "A/HRC/WG.6/50/MNG/2",
+   "stakeholders": "A/HRC/WG.6/50/MNG/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 33107,
+   "approx": false,
+   "year": "2024",
+   "what": {
+    "ru": "НПО, зарегистрированные в Главном управлении государственной регистрации",
+    "en": "NGOs registered with the General Authority for State Registration"
+   },
+   "src": "General Authority for State Registration, via JICA Mongolia NGO Handbook (2026)",
+   "url": "https://www.jica.go.jp/overseas/mongolia/sjp04ove1698/__icsFiles/afieldfile/2026/03/17/NGOhandbookthelatest.pdf",
+   "via": "quoted",
+   "note": {
+    "ru": "Среди зарегистрированных много фактически не работающих; число активных не приводится. В 1998 году было 1 075.",
+    "en": "Many registered organisations are not actually active; no active count is given. There were 1,075 in 1998."
+   }
+  }
+ },
+ {
+  "iso3": "MNE",
+  "num": "499",
+  "name": {
+   "ru": "Черногория",
+   "en": "Montenegro"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 66.0,
+   "ge": 62.6
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/MNE/1",
+   "compilation": "A/HRC/WG.6/43/MNE/2",
+   "stakeholders": "A/HRC/WG.6/43/MNE/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 7008,
+   "approx": false,
+   "year": "06.2025",
+   "what": {
+    "ru": "действующие неправительственные объединения (открытые данные реестра)",
+    "en": "active non-governmental associations (open register data)"
+   },
+   "src": "Montenegro open data portal (data.gov.me)",
+   "url": "https://data.gov.me/en/dataset/spisak-aktivnih-nevladinih-udruzenja-januar-2025/resource/2f1dee5e-0735-40f3-9108-1951f3817749",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "MAR",
+  "num": "504",
+  "name": {
+   "ru": "Марокко",
+   "en": "Morocco"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 45.1,
+   "ge": 56.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/MAR/1",
+   "compilation": "A/HRC/WG.6/41/MAR/2",
+   "stakeholders": "A/HRC/WG.6/41/MAR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "MOZ",
+  "num": "508",
+  "name": {
+   "ru": "Мозамбик",
+   "en": "Mozambique"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 41.2,
+   "ge": 37.2
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/MOZ/1",
+   "compilation": "A/HRC/WG.6/52/MOZ/2",
+   "stakeholders": "A/HRC/WG.6/52/MOZ/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 12178,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "некоммерческие институты в статистике (71% — религиозные общины, 28% — ассоциации, 1% — фонды)",
+    "en": "non-profit institutions in official statistics (71% religious denominations, 28% associations, 1% foundations)"
+   },
+   "src": "National Statistics Institute (INE), via Lusa / Club of Mozambique",
+   "url": "https://clubofmozambique.com/news/mozambique-12178-non-profits-employed-nearly-107000-in-2025/",
+   "via": "quoted",
+   "note": {
+    "ru": "В 2024 году — 12 246.",
+    "en": "2024: 12,246."
+   }
+  }
+ },
+ {
+  "iso3": "MMR",
+  "num": "104",
+  "name": {
+   "ru": "Мьянма",
+   "en": "Myanmar"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 18.4,
+   "ge": 18.8
+  },
+  "upr": {
+   "status": "Postponed by the HRC (June 2025) to session 54, Jan–Feb 2027; last review Jan 2021",
+   "national": "A/HRC/WG.6/37/MMR/1",
+   "compilation": "A/HRC/WG.6/37/MMR/2",
+   "stakeholders": "A/HRC/WG.6/37/MMR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "NAM",
+  "num": "516",
+  "name": {
+   "ru": "Намибия",
+   "en": "Namibia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 64.5,
+   "ge": 56.0
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/NAM/1",
+   "compilation": "A/HRC/WG.6/52/NAM/2",
+   "stakeholders": "A/HRC/WG.6/52/NAM/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1942,
+   "approx": false,
+   "year": "31.08.2016",
+   "what": {
+    "ru": "зарегистрированные некоммерческие организации без благотворительных трастов (в том числе 628 церквей)",
+    "en": "registered NPOs excluding charitable trusts (including 628 churches)"
+   },
+   "src": "ESAAMLG, Mutual Evaluation Report of Namibia (2022)",
+   "url": "https://www.esaamlg.org/reports/MER%20of%20Namibia-September%202022.pdf",
+   "via": "intergov"
+  }
+ },
+ {
+  "iso3": "NRU",
+  "num": "520",
+  "name": {
+   "ru": "Науру",
+   "en": "Nauru"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.7,
+   "ge": 50.8
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/NRU/1",
+   "compilation": "A/HRC/WG.6/51/NRU/2",
+   "stakeholders": "A/HRC/WG.6/51/NRU/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "NPL",
+  "num": "524",
+  "name": {
+   "ru": "Непал",
+   "en": "Nepal"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 57.5,
+   "ge": 38.1
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/NPL/1",
+   "compilation": "A/HRC/WG.6/51/NPL/2",
+   "stakeholders": "A/HRC/WG.6/51/NPL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 56994,
+   "approx": false,
+   "year": "2080 BS (2023/24)",
+   "what": {
+    "ru": "НПО, зарегистрированные в Совете социального обеспечения (накопительно, не только действующие)",
+    "en": "NGOs on the Social Welfare Council record (cumulative, not only active ones)"
+   },
+   "src": "Social Welfare Council of Nepal",
+   "url": "https://www.swc.org.np/sites/default/files/downloads/PROVINCE%20WISE%20NGOs%202080.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "NLD",
+  "num": "528",
+  "name": {
+   "ru": "Нидерланды",
+   "en": "Netherlands"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 86.7,
+   "ge": 88.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/NLD/1",
+   "compilation": "A/HRC/WG.6/41/NLD/2",
+   "stakeholders": "A/HRC/WG.6/41/NLD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2026",
+   "what": {
+    "ru": "общей цифры по фондам и ассоциациям нет",
+    "en": "no total for foundations and associations"
+   },
+   "src": "CBS",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86281NED",
+   "via": "official",
+   "partial": [
+    {
+     "n": 44725,
+     "what": {
+      "ru": "ассоциации и фонды, учтённые CBS как экономически активные предприятия (предварительно)",
+      "en": "associations and foundations counted by CBS as economically active businesses (preliminary)"
+     },
+     "year": "Q4 2026",
+     "src": "Statistics Netherlands (CBS), StatLine 86281NED",
+     "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86281NED"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "NZL",
+  "num": "554",
+  "name": {
+   "ru": "Новая Зеландия",
+   "en": "New Zealand"
+  },
+  "bloc": "nao",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 87.8,
+   "ge": 90.1
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/NZL/1",
+   "compilation": "A/HRC/WG.6/46/NZL/2",
+   "stakeholders": "A/HRC/WG.6/46/NZL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 29208,
+   "approx": false,
+   "year": "2024/25",
+   "what": {
+    "ru": "благотворительные организации в Реестре благотворительных организаций (инкорпорированные общества — отдельный реестр)",
+    "en": "charities on the Charities Register (incorporated societies are on a separate register)"
+   },
+   "src": "Charities Services, Department of Internal Affairs",
+   "url": "https://www.charities.govt.nz/__data/assets/pdf_file/0017/102617/Charities-Sector-Snapshot-2024_2025.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "NIC",
+  "num": "558",
+  "name": {
+   "ru": "Никарагуа",
+   "en": "Nicaragua"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 25.9,
+   "ge": 31.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/NIC/1",
+   "compilation": "A/HRC/WG.6/47/NIC/2",
+   "stakeholders": "A/HRC/WG.6/47/NIC/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "NER",
+  "num": "562",
+  "name": {
+   "ru": "Нигер",
+   "en": "Niger"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 39.0,
+   "ge": 34.6
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/NER/1",
+   "compilation": "A/HRC/WG.6/52/NER/2",
+   "stakeholders": "A/HRC/WG.6/52/NER/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 3501,
+   "approx": false,
+   "year": "2020",
+   "what": {
+    "ru": "НПО и ассоциации развития, учтённые Министерством внутренних дел",
+    "en": "NGOs and development associations recorded by the Ministry of the Interior"
+   },
+   "src": "National Statistics Institute of Niger, MATDC Statistical Yearbook 2016–2020",
+   "url": "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/Annuaire_MATDC_2016_2020_edition_2021.pdf",
+   "via": "official",
+   "note": {
+    "ru": "В апреле 2026 года министр внутренних дел сказал, что зарегистрировано около 4 700 НПО и ассоциаций, около 2 900 приостановлены в 2025 году.",
+    "en": "In April 2026 the Interior Minister said about 4,700 NGOs and associations had been registered and about 2,900 suspended in 2025."
+   },
+   "series": [
+    {
+     "y": 2016,
+     "n": 2546
+    },
+    {
+     "y": 2017,
+     "n": 2735
+    },
+    {
+     "y": 2018,
+     "n": 2895
+    },
+    {
+     "y": 2019,
+     "n": 3041
+    },
+    {
+     "y": 2020,
+     "n": 3501
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "NGA",
+  "num": "566",
+  "name": {
+   "ru": "Нигерия",
+   "en": "Nigeria"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 45.4,
+   "ge": 32.7
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/NGA/1",
+   "compilation": "A/HRC/WG.6/45/NGA/2",
+   "stakeholders": "A/HRC/WG.6/45/NGA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 191278,
+   "approx": false,
+   "year": "11.2023",
+   "what": {
+    "ru": "зарегистрированные корпорации попечителей (форма для НПО, ассоциаций и религиозных организаций)",
+    "en": "registered incorporated trustees (the legal form for NGOs, associations and religious bodies)"
+   },
+   "src": "Corporate Affairs Commission figures, via The Guardian (Nigeria)",
+   "url": "https://guardian.ng/?p=2442095",
+   "via": "quoted",
+   "note": {
+    "ru": "Опубликованной статистики самой комиссии не найдено; цифры в статье противоречивы.",
+    "en": "No statistic published by the Commission itself was found; the article’s figures are inconsistent."
+   }
+  }
+ },
+ {
+  "iso3": "MKD",
+  "num": "807",
+  "name": {
+   "ru": "Северная Македония",
+   "en": "The Republic of North Macedonia"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.2,
+   "ge": 54.9
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/MKD/1",
+   "compilation": "A/HRC/WG.6/46/MKD/2",
+   "stakeholders": "A/HRC/WG.6/46/MKD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 17000,
+   "approx": true,
+   "year": "02.2023",
+   "what": {
+    "ru": "объединения, зарегистрированные в Центральном реестре",
+    "en": "associations registered with the Central Registry"
+   },
+   "src": "Central Registry, via MIA state news agency",
+   "url": "https://mia.mk/en/story/central-registry-requests-review-of-names-of-all-17000-registered-associations",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "NOR",
+  "num": "578",
+  "name": {
+   "ru": "Норвегия",
+   "en": "Norway"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 91.2,
+   "ge": 90.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/NOR/1",
+   "compilation": "A/HRC/WG.6/47/NOR/2",
+   "stakeholders": "A/HRC/WG.6/47/NOR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "OMN",
+  "num": "512",
+  "name": {
+   "ru": "Оман",
+   "en": "Oman"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 37.3,
+   "ge": 61.5
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/OMN/1",
+   "compilation": "A/HRC/WG.6/51/OMN/2",
+   "stakeholders": "A/HRC/WG.6/51/OMN/3"
+  },
+  "srVisit": "2014 (Kiai)",
+  "cso": {
+   "n": 261,
+   "approx": false,
+   "year": "Q1 2026",
+   "what": {
+    "ru": "институты гражданского общества: женские ассоциации, профессиональные и благотворительные ассоциации, клубы, фонды и 65 волонтёрских команд",
+    "en": "civil society institutions: women’s, professional and charity associations, clubs, foundations and 65 voluntary teams"
+   },
+   "src": "Ministry of Social Development of Oman, via Oman News Agency / Times of Oman",
+   "url": "https://timesofoman.com/article/173020-civil-society-institutions-law-marks-a-milestone-in-omans-social-work-development",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "PAK",
+  "num": "586",
+  "name": {
+   "ru": "Пакистан",
+   "en": "Pakistan"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 37.0,
+   "ge": 41.4
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/PAK/1",
+   "compilation": "A/HRC/WG.6/42/PAK/2",
+   "stakeholders": "A/HRC/WG.6/42/PAK/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "PLW",
+  "num": "585",
+  "name": {
+   "ru": "Палау",
+   "en": "Palau"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 76.4,
+   "ge": 51.4
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/PLW/1",
+   "compilation": "A/HRC/WG.6/52/PLW/2",
+   "stakeholders": "A/HRC/WG.6/52/PLW/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "PAN",
+  "num": "591",
+  "name": {
+   "ru": "Панама",
+   "en": "Panama"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.0,
+   "ge": 57.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2025 (session 50)",
+   "national": "A/HRC/WG.6/50/PAN/1",
+   "compilation": "A/HRC/WG.6/50/PAN/2",
+   "stakeholders": "A/HRC/WG.6/50/PAN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 3074,
+   "approx": false,
+   "year": "08.2023",
+   "what": {
+    "ru": "некоммерческие организации под надзором Министерства управления (без спортивных, аграрных и трудовых)",
+    "en": "non-profit organizations supervised by the Ministry of Government (sports, agricultural and labour bodies excluded)"
+   },
+   "src": "Superintendencia del Mercado de Valores, citing the Ministry of Government register",
+   "url": "https://supervalores.gob.pa/files/blanqueo/guias/Guia-sobre-la-Evaluacion-Sectorial-Sin-Fines-de-Lucro-OSFL-1.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "PNG",
+  "num": "598",
+  "name": {
+   "ru": "Папуа — Новая Гвинея",
+   "en": "Papua New Guinea"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 53.5,
+   "ge": 36.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/PNG/1",
+   "compilation": "A/HRC/WG.6/53/PNG/2",
+   "stakeholders": "A/HRC/WG.6/53/PNG/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "PRY",
+  "num": "600",
+  "name": {
+   "ru": "Парагвай",
+   "en": "Paraguay"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 56.9,
+   "ge": 47.6
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/PRY/1",
+   "compilation": "A/HRC/WG.6/52/PRY/2",
+   "stakeholders": "A/HRC/WG.6/52/PRY/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "PER",
+  "num": "604",
+  "name": {
+   "ru": "Перу",
+   "en": "Peru"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 58.0,
+   "ge": 49.3
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/PER/1",
+   "compilation": "A/HRC/WG.6/42/PER/2",
+   "stakeholders": "A/HRC/WG.6/42/PER/3"
+  },
+  "srVisit": "May 2023 (Voule) — A/HRC/56/50/Add.1",
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "30.04.2024",
+   "what": {
+    "ru": "общей цифры по ассоциациям и фондам нет",
+    "en": "no total for associations and foundations"
+   },
+   "src": "APCI",
+   "url": "https://www.congreso.gob.pe/Docs/comisiones2023/RREE/files/ppt_apci.pdf",
+   "via": "official",
+   "partial": [
+    {
+     "n": 1873,
+     "what": {
+      "ru": "перуанские НПО развития в реестре агентства международного сотрудничества (плюс 176 иностранных НПО и 1 009 получателей пожертвований)",
+      "en": "Peruvian development NGOs in the international cooperation agency’s register (plus 176 foreign NGOs and 1,009 donation recipients)"
+     },
+     "year": "30.04.2024",
+     "src": "Peruvian Agency for International Cooperation (APCI), presentation to Congress",
+     "url": "https://www.congreso.gob.pe/Docs/comisiones2023/RREE/files/ppt_apci.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "PHL",
+  "num": "608",
+  "name": {
+   "ru": "Филиппины",
+   "en": "Philippines"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 53.9,
+   "ge": 54.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/PHL/1",
+   "compilation": "A/HRC/WG.6/41/PHL/2",
+   "stakeholders": "A/HRC/WG.6/41/PHL/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "POL",
+  "num": "616",
+  "name": {
+   "ru": "Польша",
+   "en": "Poland"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 71.9,
+   "ge": 67.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/POL/1",
+   "compilation": "A/HRC/WG.6/41/POL/2",
+   "stakeholders": "A/HRC/WG.6/41/POL/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 113100,
+   "approx": true,
+   "year": "2024",
+   "what": {
+    "ru": "действующие неправительственные организации (обследование статистики; не число в реестре)",
+    "en": "active non-governmental organisations (statistical survey; not the register count)"
+   },
+   "src": "Statistics Poland (GUS)",
+   "url": "https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/dzialalnosc-organizacji-pozarzadowych-w-2024-r-,3,11.html?pdf=1",
+   "via": "official",
+   "note": {
+    "ru": "Опубликовано как «113,1 тыс.»; в том числе добровольные пожарные дружины и кружки сельских хозяек.",
+    "en": "Published as “113.1 thousand”; includes volunteer fire brigades and rural housewives’ circles."
+   }
+  }
+ },
+ {
+  "iso3": "PRT",
+  "num": "620",
+  "name": {
+   "ru": "Португалия",
+   "en": "Portugal"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 81.0,
+   "ge": 72.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/PRT/1",
+   "compilation": "A/HRC/WG.6/47/PRT/2",
+   "stakeholders": "A/HRC/WG.6/47/PRT/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 70613,
+   "approx": false,
+   "year": "2020",
+   "what": {
+    "ru": "ассоциации с альтруистическими целями и общинные структуры (сателлитный счёт социальной экономики; фонды отдельно: 618)",
+    "en": "associations with altruistic purposes plus community subsectors (social economy satellite account; foundations separately: 618)"
+   },
+   "src": "Statistics Portugal (INE) and CASES",
+   "url": "https://cases.pt/wp-content/uploads/2023/08/Conta-Satelite-2019-2020.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "QAT",
+  "num": "634",
+  "name": {
+   "ru": "Катар",
+   "en": "Qatar"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 35.9,
+   "ge": 72.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2024 (session 47)",
+   "national": "A/HRC/WG.6/47/QAT/1",
+   "compilation": "A/HRC/WG.6/47/QAT/2",
+   "stakeholders": "A/HRC/WG.6/47/QAT/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "KOR",
+  "num": "410",
+  "name": {
+   "ru": "Республика Корея",
+   "en": "South Korea"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": "mobilization",
+  "civicusL14": [
+   73,
+   "narrowed"
+  ],
+  "wgi": {
+   "va": 71.6,
+   "ge": 81.0
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/KOR/1",
+   "compilation": "A/HRC/WG.6/42/KOR/2",
+   "stakeholders": "A/HRC/WG.6/42/KOR/3"
+  },
+  "srVisit": "2016 (Kiai)",
+  "cso": null
+ },
+ {
+  "iso3": "MDA",
+  "num": "498",
+  "name": {
+   "ru": "Молдова",
+   "en": "Moldova"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 63.6,
+   "ge": 56.3
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/MDA/1",
+   "compilation": "A/HRC/WG.6/40/MDA/2",
+   "stakeholders": "A/HRC/WG.6/40/MDA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ROU",
+  "num": "642",
+  "name": {
+   "ru": "Румыния",
+   "en": "Romania"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 65.6,
+   "ge": 60.5
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/ROU/1",
+   "compilation": "A/HRC/WG.6/43/ROU/2",
+   "stakeholders": "A/HRC/WG.6/43/ROU/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "RUS",
+  "num": "643",
+  "name": {
+   "ru": "Россия",
+   "en": "Russia"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 30.9,
+   "ge": 44.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/RUS/1",
+   "compilation": "A/HRC/WG.6/44/RUS/2",
+   "stakeholders": "A/HRC/WG.6/44/RUS/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 216000,
+   "approx": true,
+   "year": "2024",
+   "what": {
+    "ru": "некоммерческие организации в реестре Минюста (все формы НКО), округлённо",
+    "en": "non-commercial organizations in the Ministry of Justice register (all NKO forms), rounded"
+   },
+   "src": "Ministry of Justice of Russia, via HSE / BRICS Expert Council report",
+   "url": "https://publications.hse.ru/pubs/share/direct/1166325240.pdf",
+   "via": "quoted",
+   "note": {
+    "ru": "В тексте доклада: «216 тыс.» НКО по данным Минюста за 2024 год.",
+    "en": "The report text gives “216 thousand” NKOs recorded by the Ministry of Justice in 2024."
+   },
+   "partial": [
+    {
+     "n": 133156,
+     "what": {
+      "ru": "социально ориентированные НКО (первая официальная статистика Росстата)",
+      "en": "socially oriented NKOs (Rosstat’s first official count)"
+     },
+     "year": "2025",
+     "src": "Rosstat, via InvestFuture citing TASS",
+     "url": "https://investfuture.ru/articles/rosstat-vpervye-opublikoval-statistiku-o-133-156-sonko-37573886"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "RWA",
+  "num": "646",
+  "name": {
+   "ru": "Руанда",
+   "en": "Rwanda"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 44.0,
+   "ge": 59.2
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/RWA/1",
+   "compilation": "A/HRC/WG.6/51/RWA/2",
+   "stakeholders": "A/HRC/WG.6/51/RWA/3"
+  },
+  "srVisit": "2014 (Kiai)",
+  "cso": null
+ },
+ {
+  "iso3": "KNA",
+  "num": "659",
+  "name": {
+   "ru": "Сент-Китс и Невис",
+   "en": "Saint Kitts and Nevis"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 68.4,
+   "ge": 66.5
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/KNA/1",
+   "compilation": "A/HRC/WG.6/51/KNA/2",
+   "stakeholders": "A/HRC/WG.6/51/KNA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LCA",
+  "num": "662",
+  "name": {
+   "ru": "Сент-Люсия",
+   "en": "Saint Lucia"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 71.2,
+   "ge": 58.0
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/LCA/1",
+   "compilation": "A/HRC/WG.6/51/LCA/2",
+   "stakeholders": "A/HRC/WG.6/51/LCA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "VCT",
+  "num": "670",
+  "name": {
+   "ru": "Сент-Винсент и Гренадины",
+   "en": "Saint Vincent and the Grenadines"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 69.2,
+   "ge": 58.0
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/VCT/1",
+   "compilation": "A/HRC/WG.6/53/VCT/2",
+   "stakeholders": "A/HRC/WG.6/53/VCT/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "WSM",
+  "num": "882",
+  "name": {
+   "ru": "Самоа",
+   "en": "Samoa"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 75.3,
+   "ge": 60.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/WSM/1",
+   "compilation": "A/HRC/WG.6/53/WSM/2",
+   "stakeholders": "A/HRC/WG.6/53/WSM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SMR",
+  "num": "674",
+  "name": {
+   "ru": "Сан-Марино",
+   "en": "San Marino"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 80.5,
+   "ge": 70.0
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/SMR/1",
+   "compilation": "A/HRC/WG.6/48/SMR/2",
+   "stakeholders": "A/HRC/WG.6/48/SMR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 403,
+   "approx": false,
+   "year": "2021",
+   "what": {
+    "ru": "некоммерческие организации (по данным властей для MONEYVAL)",
+    "en": "non-profit organisations (as reported by the authorities to MONEYVAL)"
+   },
+   "src": "MONEYVAL, Mutual Evaluation Report of San Marino (2021)",
+   "url": "https://rm.coe.int/moneyval-2021-3-mer-san-marino/1680a2ce2a",
+   "via": "intergov"
+  }
+ },
+ {
+  "iso3": "STP",
+  "num": "678",
+  "name": {
+   "ru": "Сан-Томе и Принсипи",
+   "en": "Sao Tome and Principe"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 63.0,
+   "ge": 37.3
+  },
+  "upr": {
+   "status": "Reviewed Jan 2026 (session 51)",
+   "national": "A/HRC/WG.6/51/STP/1",
+   "compilation": "A/HRC/WG.6/51/STP/2",
+   "stakeholders": "A/HRC/WG.6/51/STP/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SAU",
+  "num": "682",
+  "name": {
+   "ru": "Саудовская Аравия",
+   "en": "Saudi Arabia"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 26.4,
+   "ge": 65.6
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/SAU/1",
+   "compilation": "A/HRC/WG.6/45/SAU/2",
+   "stakeholders": "A/HRC/WG.6/45/SAU/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 8340,
+   "approx": false,
+   "year": "11.2026",
+   "what": {
+    "ru": "некоммерческие организации под надзором NCNP: 6 377 гражданских ассоциаций, 1 268 семейных фондов, 695 частных учреждений",
+    "en": "non-profit entities supervised by the NCNP: 6,377 civil associations, 1,268 family funds, 695 private institutions"
+   },
+   "src": "National Center for Non-Profit Sector Development (NCNP)",
+   "url": "https://ncnp.gov.sa/ar",
+   "via": "official",
+   "note": {
+    "ru": "Живая панель на сайте центра, цифра меняется.",
+    "en": "A live dashboard on the centre’s site; the figure changes."
+   }
+  }
+ },
+ {
+  "iso3": "SEN",
+  "num": "686",
+  "name": {
+   "ru": "Сенегал",
+   "en": "Senegal"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 59.6,
+   "ge": 57.2
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2024 (session 45)",
+   "national": "A/HRC/WG.6/45/SEN/1",
+   "compilation": "A/HRC/WG.6/45/SEN/2",
+   "stakeholders": "A/HRC/WG.6/45/SEN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 18985,
+   "approx": false,
+   "year": "2017",
+   "what": {
+    "ru": "объявленные ассоциации, учтённые МВД (НПО отдельно: 562)",
+    "en": "declared associations registered with the Ministry of the Interior (NGOs separately: 562)"
+   },
+   "src": "GIABA, Mutual Evaluation Report of Senegal (2018)",
+   "url": "https://www.fatf-gafi.org/media/fatf/documents/reports/mer-fsrb/GIABA-French-Mutual-Evaluation-Senegal-2018.pdf",
+   "via": "intergov"
+  }
+ },
+ {
+  "iso3": "SRB",
+  "num": "688",
+  "name": {
+   "ru": "Сербия",
+   "en": "Serbia"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 50.2,
+   "ge": 54.0
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/SRB/1",
+   "compilation": "A/HRC/WG.6/43/SRB/2",
+   "stakeholders": "A/HRC/WG.6/43/SRB/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 29454,
+   "approx": false,
+   "year": "2023",
+   "what": {
+    "ru": "объединения, сдавшие финансовую отчётность за 2023 год (не число в реестре)",
+    "en": "associations that filed 2023 financial statements (not the register count)"
+   },
+   "src": "Serbian Business Registers Agency (APR), via N1",
+   "url": "https://n1info.rs/biznis/neprofitne-institucije-poslovale-s-profitom-uvecale-dobit-25-puta-za-godinu-dana/",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "SYC",
+  "num": "690",
+  "name": {
+   "ru": "Сейшельские Острова",
+   "en": "Seychelles"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 69.9,
+   "ge": 65.6
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/SYC/1",
+   "compilation": "A/HRC/WG.6/52/SYC/2",
+   "stakeholders": "A/HRC/WG.6/52/SYC/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 486,
+   "approx": false,
+   "year": "27.02.2025",
+   "what": {
+    "ru": "ассоциации, зарегистрированные Регистратором ассоциаций",
+    "en": "associations registered with the Registrar of Associations"
+   },
+   "src": "Registrar of Associations, statement published by Seychelles Nation",
+   "url": "https://nation.sc/articles/25129/message-from-the-registrar-of-associations-wendy-zialor-on-the-occasion-of-the-world-ngo-day",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "SLE",
+  "num": "694",
+  "name": {
+   "ru": "Сьерра-Леоне",
+   "en": "Sierra Leone"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 48.9,
+   "ge": 32.2
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/SLE/1",
+   "compilation": "A/HRC/WG.6/52/SLE/2",
+   "stakeholders": "A/HRC/WG.6/52/SLE/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SGP",
+  "num": "702",
+  "name": {
+   "ru": "Сингапур",
+   "en": "Singapore"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": "developmental",
+  "civicusL14": [
+   null,
+   "repressed"
+  ],
+  "wgi": {
+   "va": 54.7,
+   "ge": 95.5
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/SGP/1",
+   "compilation": "A/HRC/WG.6/52/SGP/2",
+   "stakeholders": "A/HRC/WG.6/52/SGP/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 2406,
+   "approx": false,
+   "year": "31.12.2024",
+   "what": {
+    "ru": "зарегистрированные благотворительные организации (из них 692 со статусом IPC)",
+    "en": "registered charities (692 of them Institutions of a Public Character)"
+   },
+   "src": "Commissioner of Charities, Annual Report 2024",
+   "url": "https://www.charities.gov.sg/PublishingImages/Resource-and-Training/Publications/COC-Annual-Reports/Documents/Commissioner%20of%20Charities%20Annual%20Report%202024.pdf",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "SVK",
+  "num": "703",
+  "name": {
+   "ru": "Словакия",
+   "en": "Slovakia"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 74.4,
+   "ge": 65.3
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/SVK/1",
+   "compilation": "A/HRC/WG.6/46/SVK/2",
+   "stakeholders": "A/HRC/WG.6/46/SVK/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SVN",
+  "num": "705",
+  "name": {
+   "ru": "Словения",
+   "en": "Slovenia"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 77.9,
+   "ge": 75.1
+  },
+  "upr": {
+   "status": "Reviewed Jan 2025 (session 48)",
+   "national": "A/HRC/WG.6/48/SVN/1",
+   "compilation": "A/HRC/WG.6/48/SVN/2",
+   "stakeholders": "A/HRC/WG.6/48/SVN/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 22445,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "общества (društva), сдавшие годовой отчёт в AJPES (не число в реестре)",
+    "en": "societies (društva) that filed annual reports with AJPES (not the register count)"
+   },
+   "src": "AJPES",
+   "url": "https://www.ajpes.si/Doc/LP/Informacije/Informacija_LP_drustva_2025.pdf",
+   "via": "official",
+   "series": [
+    {
+     "y": 2019,
+     "n": 23213
+    },
+    {
+     "y": 2020,
+     "n": 23203
+    },
+    {
+     "y": 2021,
+     "n": 22793
+    },
+    {
+     "y": 2022,
+     "n": 22572
+    },
+    {
+     "y": 2023,
+     "n": 22502
+    },
+    {
+     "y": 2024,
+     "n": 22500
+    },
+    {
+     "y": 2025,
+     "n": 22445
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "SLB",
+  "num": "090",
+  "name": {
+   "ru": "Соломоновы Острова",
+   "en": "Solomon Islands"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 68.8,
+   "ge": 33.5
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/SLB/1",
+   "compilation": "A/HRC/WG.6/52/SLB/2",
+   "stakeholders": "A/HRC/WG.6/52/SLB/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SOM",
+  "num": "706",
+  "name": {
+   "ru": "Сомали",
+   "en": "Somalia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 28.3,
+   "ge": 12.0
+  },
+  "upr": {
+   "status": "Reviewed May 2026 (session 52)",
+   "national": "A/HRC/WG.6/52/SOM/1",
+   "compilation": "A/HRC/WG.6/52/SOM/2",
+   "stakeholders": "A/HRC/WG.6/52/SOM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ZAF",
+  "num": "710",
+  "name": {
+   "ru": "ЮАР",
+   "en": "South Africa"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 70.0,
+   "ge": 49.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/ZAF/1",
+   "compilation": "A/HRC/WG.6/41/ZAF/2",
+   "stakeholders": "A/HRC/WG.6/41/ZAF/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 270313,
+   "approx": false,
+   "year": "23.02.2023",
+   "what": {
+    "ru": "некоммерческие организации в реестре Департамента социального развития (ассоциации, трасты, некоммерческие компании)",
+    "en": "non-profit organisations on the Department of Social Development register (voluntary associations, trusts, non-profit companies)"
+   },
+   "src": "Department of Social Development, South Africa",
+   "url": "https://www.gov.za/news/media-statements/minister-lindiwe-zulu-applauds-critical-role-played-non-governmental",
+   "via": "official",
+   "note": {
+    "ru": "В ноябре 2024 года департамент сообщил парламенту о 295 052 НКО, из них 167 103 не сдавали отчётность (в пересказе The Citizen).",
+    "en": "In November 2024 the department told Parliament of 295,052 NPOs, 167,103 of them non-compliant (as reported by The Citizen)."
+   }
+  }
+ },
+ {
+  "iso3": "SSD",
+  "num": "728",
+  "name": {
+   "ru": "Южный Судан",
+   "en": "South Sudan"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 25.5,
+   "ge": 6.8
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/SSD/1",
+   "compilation": "A/HRC/WG.6/40/SSD/2",
+   "stakeholders": "A/HRC/WG.6/40/SSD/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1800,
+   "approx": true,
+   "year": "04.2023",
+   "what": {
+    "ru": "национальные НПО, общинные и религиозные организации в Комиссии по помощи и восстановлению (плюс около 150 международных НПО)",
+    "en": "national NGOs, community and faith-based organisations registered with the Relief and Rehabilitation Commission (plus about 150 international NGOs)"
+   },
+   "src": "Relief and Rehabilitation Commission, via InterAction report (April 2023)",
+   "url": "https://www.interaction.org/wp-content/uploads/2023/08/South-Sudan-InterAction-Report-April-2023.pdf",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "ESP",
+  "num": "724",
+  "name": {
+   "ru": "Испания",
+   "en": "Spain"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 78.5,
+   "ge": 76.2
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/ESP/1",
+   "compilation": "A/HRC/WG.6/49/ESP/2",
+   "stakeholders": "A/HRC/WG.6/49/ESP/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "LKA",
+  "num": "144",
+  "name": {
+   "ru": "Шри-Ланка",
+   "en": "Sri Lanka"
+  },
+  "bloc": "southasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 55.7,
+   "ge": 47.4
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/LKA/1",
+   "compilation": "A/HRC/WG.6/42/LKA/2",
+   "stakeholders": "A/HRC/WG.6/42/LKA/3"
+  },
+  "srVisit": "2019 (Voule)",
+  "cso": {
+   "n": 49765,
+   "approx": false,
+   "year": "30.09.2026",
+   "what": {
+    "ru": "НПО, зарегистрированные Национальным секретариатом по НПО на национальном, окружном и местном уровнях",
+    "en": "NGOs registered with the National Secretariat for NGOs at national, district and divisional level"
+   },
+   "src": "National Secretariat for Non-Governmental Organizations, via The Sunday Times (Sri Lanka)",
+   "url": "https://www.sundaytimes.lk/261115/news/ngo-secretariat-allays-fears-over-new-law-seeks-partnership-663886.html",
+   "via": "quoted",
+   "note": {
+    "ru": "Приведённая разбивка (1 948 + 1 067 + 47 152) даёт в сумме 50 167, а не 49 765.",
+    "en": "The quoted breakdown (1,948 + 1,067 + 47,152) adds up to 50,167, not 49,765."
+   }
+  }
+ },
+ {
+  "iso3": "SDN",
+  "num": "729",
+  "name": {
+   "ru": "Судан",
+   "en": "Sudan"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 22.3,
+   "ge": 13.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/SDN/1",
+   "compilation": "A/HRC/WG.6/53/SDN/2",
+   "stakeholders": "A/HRC/WG.6/53/SDN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SUR",
+  "num": "740",
+  "name": {
+   "ru": "Суринам",
+   "en": "Suriname"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 61.5,
+   "ge": 44.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/SUR/1",
+   "compilation": "A/HRC/WG.6/53/SUR/2",
+   "stakeholders": "A/HRC/WG.6/53/SUR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "SWE",
+  "num": "752",
+  "name": {
+   "ru": "Швеция",
+   "en": "Sweden"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 87.9,
+   "ge": 88.6
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/SWE/1",
+   "compilation": "A/HRC/WG.6/49/SWE/2",
+   "stakeholders": "A/HRC/WG.6/49/SWE/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 266400,
+   "approx": false,
+   "year": "2024",
+   "what": {
+    "ru": "действующие организации гражданского общества (из них 164 250 — некоммерческие ассоциации)",
+    "en": "active civil society organisations (164,250 of them non-profit associations)"
+   },
+   "src": "Statistics Sweden (SCB), Civila samhället 2024",
+   "url": "https://www.scb.se/publikation/60046",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "CHE",
+  "num": "756",
+  "name": {
+   "ru": "Швейцария",
+   "en": "Switzerland"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 86.0,
+   "ge": 90.8
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/CHE/1",
+   "compilation": "A/HRC/WG.6/42/CHE/2",
+   "stakeholders": "A/HRC/WG.6/42/CHE/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "общей цифры нет: объединения не обязаны регистрироваться",
+    "en": "no total: associations need not register"
+   },
+   "src": "Federal Foundation Supervisory Authority",
+   "url": "https://www.esa.admin.ch/dam/it/sd-web/3FQVayQpAIjS/Review%20FSAF%202025.pdf",
+   "via": "official",
+   "partial": [
+    {
+     "n": 5515,
+     "what": {
+      "ru": "фонды под федеральным надзором (без кантональных)",
+      "en": "foundations under federal supervision (cantonal ones excluded)"
+     },
+     "year": "2025",
+     "src": "Federal Foundation Supervisory Authority, Review FSAF 2025",
+     "url": "https://www.esa.admin.ch/dam/it/sd-web/3FQVayQpAIjS/Review%20FSAF%202025.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "SYR",
+  "num": "760",
+  "name": {
+   "ru": "Сирия",
+   "en": "Syria"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 23.6,
+   "ge": 16.9
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/SYR/1",
+   "compilation": "A/HRC/WG.6/40/SYR/2",
+   "stakeholders": "A/HRC/WG.6/40/SYR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TJK",
+  "num": "762",
+  "name": {
+   "ru": "Таджикистан",
+   "en": "Tajikistan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 26.2,
+   "ge": 38.5
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/TJK/1",
+   "compilation": "A/HRC/WG.6/53/TJK/2",
+   "stakeholders": "A/HRC/WG.6/53/TJK/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 1800,
+   "approx": true,
+   "year": "2026",
+   "what": {
+    "ru": "общественные объединения (по словам правительства, «более 1 800»)",
+    "en": "voluntary (public) associations (“more than 1,800”, per the Government)"
+   },
+   "src": "Government of Tajikistan, UPR national report A/HRC/WG.6/53/TJK/1, para. 106",
+   "url": "https://www.ecoi.net/en/file/local/2145374/g2612447.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "В докладе отмечено, что из-за финансовых трудностей часть объединений закрылась.",
+    "en": "The report notes that financial difficulties have led some associations to close."
+   }
+  }
+ },
+ {
+  "iso3": "THA",
+  "num": "764",
+  "name": {
+   "ru": "Таиланд",
+   "en": "Thailand"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 47.6,
+   "ge": 56.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/THA/1",
+   "compilation": "A/HRC/WG.6/53/THA/2",
+   "stakeholders": "A/HRC/WG.6/53/THA/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TLS",
+  "num": "626",
+  "name": {
+   "ru": "Восточный Тимор",
+   "en": "Timor-Leste"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 65.2,
+   "ge": 39.0
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/TLS/1",
+   "compilation": "A/HRC/WG.6/40/TLS/2",
+   "stakeholders": "A/HRC/WG.6/40/TLS/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TGO",
+  "num": "768",
+  "name": {
+   "ru": "Того",
+   "en": "Togo"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 40.2,
+   "ge": 35.7
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/TGO/1",
+   "compilation": "A/HRC/WG.6/40/TGO/2",
+   "stakeholders": "A/HRC/WG.6/40/TGO/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TON",
+  "num": "776",
+  "name": {
+   "ru": "Тонга",
+   "en": "Tonga"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 73.0,
+   "ge": 51.1
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/TON/1",
+   "compilation": "A/HRC/WG.6/43/TON/2",
+   "stakeholders": "A/HRC/WG.6/43/TON/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TTO",
+  "num": "780",
+  "name": {
+   "ru": "Тринидад и Тобаго",
+   "en": "Trinidad and Tobago"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 67.3,
+   "ge": 56.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/TTO/1",
+   "compilation": "A/HRC/WG.6/53/TTO/2",
+   "stakeholders": "A/HRC/WG.6/53/TTO/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TUN",
+  "num": "788",
+  "name": {
+   "ru": "Тунис",
+   "en": "Tunisia"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 46.8,
+   "ge": 47.1
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/TUN/1",
+   "compilation": "A/HRC/WG.6/41/TUN/2",
+   "stakeholders": "A/HRC/WG.6/41/TUN/3"
+  },
+  "srVisit": "2018 (Voule) — A/HRC/41/41/Add.3",
+  "cso": {
+   "n": 25080,
+   "approx": false,
+   "year": "20.09.2024",
+   "what": {
+    "ru": "действующие ассоциации по декрету-закону 2011-88",
+    "en": "active associations under Decree-Law 2011-88"
+   },
+   "src": "IFEDA, via TAP news agency and Webdo",
+   "url": "https://www.webdo.tn/fr/actualite/national/associations-en-tunisie-entre-fierte-civique-et-inquietudes-sur-le-financement/216506/",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "TKM",
+  "num": "795",
+  "name": {
+   "ru": "Туркмения",
+   "en": "Turkmenistan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 18.8,
+   "ge": 28.6
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/TKM/1",
+   "compilation": "A/HRC/WG.6/44/TKM/2",
+   "stakeholders": "A/HRC/WG.6/44/TKM/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TUV",
+  "num": "798",
+  "name": {
+   "ru": "Тувалу",
+   "en": "Tuvalu"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 80.8,
+   "ge": 37.3
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/TUV/1",
+   "compilation": "A/HRC/WG.6/44/TUV/2",
+   "stakeholders": "A/HRC/WG.6/44/TUV/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "TUR",
+  "num": "792",
+  "name": {
+   "ru": "Турция",
+   "en": "Türkiye"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 37.6,
+   "ge": 51.3
+  },
+  "upr": {
+   "status": "Reviewed May 2025 (session 49)",
+   "national": "A/HRC/WG.6/49/TUR/1",
+   "compilation": "A/HRC/WG.6/49/TUR/2",
+   "stakeholders": "A/HRC/WG.6/49/TUR/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 101823,
+   "approx": false,
+   "year": "01.2026",
+   "what": {
+    "ru": "действующие ассоциации (dernekler) в реестре МВД; фонды отдельно",
+    "en": "active associations (dernekler) in the Interior Ministry register; foundations separately"
+   },
+   "src": "Directorate General for Relations with Civil Society (Ministry of Interior), via Anadolu Agency / Daily Sabah",
+   "url": "https://www.dailysabah.com/turkiye/odd-names-stand-out-as-turkiye-counts-over-100000-associations/news",
+   "via": "quoted",
+   "note": {
+    "ru": "Годом ранее — 101 768.",
+    "en": "A year earlier: 101,768."
+   }
+  }
+ },
+ {
+  "iso3": "UGA",
+  "num": "800",
+  "name": {
+   "ru": "Уганда",
+   "en": "Uganda"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 39.7,
+   "ge": 45.0
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/UGA/1",
+   "compilation": "A/HRC/WG.6/40/UGA/2",
+   "stakeholders": "A/HRC/WG.6/40/UGA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 14207,
+   "approx": false,
+   "year": "31.07.2019",
+   "what": {
+    "ru": "записи в Национальном реестре НПО (действующее разрешение было только у 3 810)",
+    "en": "entries in the National NGO Register (only 3,810 had valid permits)"
+   },
+   "src": "Ministry of Internal Affairs of Uganda, Uganda Media Centre",
+   "url": "https://mediacentre.go.ug/node/321",
+   "via": "official",
+   "note": {
+    "ru": "В августе 2023 года глава Бюро НПО называл 5 021 зарегистрированную НПО (в пересказе AFP).",
+    "en": "In August 2023 the head of the NGO Bureau gave 5,021 registered NGOs (as reported by AFP)."
+   }
+  }
+ },
+ {
+  "iso3": "UKR",
+  "num": "804",
+  "name": {
+   "ru": "Украина",
+   "en": "Ukraine"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": "postsoviet",
+  "civicusL14": [
+   52,
+   "obstructed"
+  ],
+  "wgi": {
+   "va": 56.7,
+   "ge": 40.7
+  },
+  "upr": {
+   "status": "Postponed in 2022 at Ukraine's request; due Jan–Feb 2027 (session 54); last review Nov 2017",
+   "national": "A/HRC/WG.6/28/UKR/1",
+   "compilation": "A/HRC/WG.6/28/UKR/2",
+   "stakeholders": "A/HRC/WG.6/28/UKR/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "ARE",
+  "num": "784",
+  "name": {
+   "ru": "ОАЭ",
+   "en": "United Arab Emirates"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 37.9,
+   "ge": 75.6
+  },
+  "upr": {
+   "status": "Reviewed May 2023 (session 43)",
+   "national": "A/HRC/WG.6/43/ARE/1",
+   "compilation": "A/HRC/WG.6/43/ARE/2",
+   "stakeholders": "A/HRC/WG.6/43/ARE/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 800,
+   "approx": true,
+   "year": "10.2025",
+   "what": {
+    "ru": "некоммерческие организации, лицензированные федеральным министерством (без лицензий отдельных эмиратов)",
+    "en": "non-profit organizations licensed by the federal ministry (emirate-level licences excluded)"
+   },
+   "src": "Ministry of Community Empowerment of the UAE",
+   "url": "https://www.moce.gov.ae/en/w/ministry-of-community-empowerment-showcases-its-efforts-in-empowering-non-profit-organizations",
+   "via": "official"
+  }
+ },
+ {
+  "iso3": "GBR",
+  "num": "826",
+  "name": {
+   "ru": "Великобритания",
+   "en": "United Kingdom"
+  },
+  "bloc": "europe",
+  "postSoviet": false,
+  "l14": "voluntary",
+  "civicusL14": [
+   60,
+   "obstructed"
+  ],
+  "wgi": {
+   "va": 81.3,
+   "ge": 76.9
+  },
+  "upr": {
+   "status": "Reviewed Nov 2022 (session 41)",
+   "national": "A/HRC/WG.6/41/GBR/1",
+   "compilation": "A/HRC/WG.6/41/GBR/2",
+   "stakeholders": "A/HRC/WG.6/41/GBR/3"
+  },
+  "srVisit": "2013 and 2016 (Kiai)",
+  "cso": {
+   "n": 171885,
+   "approx": false,
+   "year": "30.09.2026",
+   "what": {
+    "ru": "благотворительные организации в реестре Англии и Уэльса (Шотландия и Северная Ирландия — отдельные реестры, не включены)",
+    "en": "charities on the register for England and Wales (Scotland and Northern Ireland keep separate registers, not included)"
+   },
+   "src": "Charity Commission for England and Wales",
+   "url": "https://www.gov.uk/government/publications/charity-commission-casework-and-registrations-data-2026-to-2027/casework-and-registrations-data-july-to-september-2026",
+   "via": "official",
+   "series": [
+    {
+     "y": 2024,
+     "n": 170056
+    },
+    {
+     "y": 2025,
+     "n": 170862
+    },
+    {
+     "y": 2026,
+     "n": 171112
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "TZA",
+  "num": "834",
+  "name": {
+   "ru": "Танзания",
+   "en": "Tanzania"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 45.0,
+   "ge": 46.7
+  },
+  "upr": {
+   "status": "Reviewed Nov 2026 (session 53)",
+   "national": "A/HRC/WG.6/53/TZA/1",
+   "compilation": "A/HRC/WG.6/53/TZA/2",
+   "stakeholders": "A/HRC/WG.6/53/TZA/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 8062,
+   "approx": false,
+   "year": "2022",
+   "what": {
+    "ru": "действующие НПО на материковой части (плюс 443 на Занзибаре)",
+    "en": "active NGOs on the Mainland (plus 443 in Zanzibar)"
+   },
+   "src": "Ministry of Community Development, Gender, Women and Special Groups, National Strategy for NGOs Sustainability 2022/23–2026/27",
+   "url": "https://www.jamii.go.tz/uploads/publications/en1678109219-National%20Strategy%20for%20NGOs%20Sustainability%20Final%202022%20to%202027-1.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Общества (societies) учитываются другим регистратором и сюда не входят.",
+    "en": "Societies are kept by a different registrar and are not included."
+   }
+  }
+ },
+ {
+  "iso3": "USA",
+  "num": "840",
+  "name": {
+   "ru": "США",
+   "en": "United States"
+  },
+  "bloc": "nao",
+  "postSoviet": false,
+  "l14": "pluralism",
+  "civicusL14": [
+   56,
+   "obstructed"
+  ],
+  "wgi": {
+   "va": 74.4,
+   "ge": 79.0
+  },
+  "upr": {
+   "status": "No national report filed; skipped reviews in Nov 2025 and Nov 2026; rescheduled to Jan 2027",
+   "national": "A/HRC/WG.6/36/USA/1",
+   "compilation": "A/HRC/WG.6/50/USA/2",
+   "stakeholders": "A/HRC/WG.6/50/USA/3"
+  },
+  "srVisit": "2016 (Kiai)",
+  "cso": {
+   "n": 1916367,
+   "approx": false,
+   "year": "FY2025",
+   "what": {
+    "ru": "организации со статусом налогового освобождения по разделу 501(c) (из них 1 596 231 — благотворительные и подобные, 501(c)(3))",
+    "en": "organizations recognized as tax-exempt under section 501(c) (1,596,231 of them charitable and similar, 501(c)(3))"
+   },
+   "src": "Internal Revenue Service, Data Book 2025, Table 2-6",
+   "url": "https://www.irs.gov/pub/irs-pdf/p55b.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Церкви не обязаны подавать заявление о признании, поэтому многие из них сюда не входят.",
+    "en": "Churches need not apply for recognition, so many of them are not counted."
+   }
+  }
+ },
+ {
+  "iso3": "URY",
+  "num": "858",
+  "name": {
+   "ru": "Уругвай",
+   "en": "Uruguay"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 79.8,
+   "ge": 70.0
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/URY/1",
+   "compilation": "A/HRC/WG.6/46/URY/2",
+   "stakeholders": "A/HRC/WG.6/46/URY/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "UZB",
+  "num": "860",
+  "name": {
+   "ru": "Узбекистан",
+   "en": "Uzbekistan"
+  },
+  "bloc": "postsoviet",
+  "postSoviet": true,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 36.6,
+   "ge": 48.2
+  },
+  "upr": {
+   "status": "Reviewed Nov 2023 (session 44)",
+   "national": "A/HRC/WG.6/44/UZB/1",
+   "compilation": "A/HRC/WG.6/44/UZB/2",
+   "stakeholders": "A/HRC/WG.6/44/UZB/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 9161,
+   "approx": false,
+   "year": "2020",
+   "what": {
+    "ru": "негосударственные некоммерческие организации, прошедшие государственную или учётную регистрацию (без религиозных)",
+    "en": "non-governmental non-profit organizations with state or accounting registration (religious organizations listed separately)"
+   },
+   "src": "Ministry of Justice of the Republic of Uzbekistan",
+   "url": "https://gov.uz/ru/adliya/pages/nnt-va-diniy-tashkilotlar-sohasida",
+   "via": "official",
+   "note": {
+    "ru": "Внутреннее расхождение: за 2020 год составляющие на той же странице дают в сумме 10 384, а не 9 161.",
+    "en": "Internal inconsistency: for 2020 the components on the same page add up to 10,384, not 9,161."
+   },
+   "series": [
+    {
+     "y": 2016,
+     "n": 8700
+    },
+    {
+     "y": 2017,
+     "n": 9235
+    },
+    {
+     "y": 2018,
+     "n": 9860
+    },
+    {
+     "y": 2019,
+     "n": 10502
+    },
+    {
+     "y": 2020,
+     "n": 9161
+    }
+   ]
+  }
+ },
+ {
+  "iso3": "VUT",
+  "num": "548",
+  "name": {
+   "ru": "Вануату",
+   "en": "Vanuatu"
+  },
+  "bloc": "pacific",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 69.5,
+   "ge": 34.8
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/VUT/1",
+   "compilation": "A/HRC/WG.6/46/VUT/2",
+   "stakeholders": "A/HRC/WG.6/46/VUT/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "VEN",
+  "num": "862",
+  "name": {
+   "ru": "Венесуэла",
+   "en": "Venezuela"
+  },
+  "bloc": "latam",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 25.7,
+   "ge": 22.2
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/VEN/1",
+   "compilation": "A/HRC/WG.6/40/VEN/2",
+   "stakeholders": "A/HRC/WG.6/40/VEN/3"
+  },
+  "srVisit": null,
+  "cso": null
+ },
+ {
+  "iso3": "VNM",
+  "num": "704",
+  "name": {
+   "ru": "Вьетнам",
+   "en": "Vietnam"
+  },
+  "bloc": "eastasia",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 33.9,
+   "ge": 49.8
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/VNM/1",
+   "compilation": "A/HRC/WG.6/46/VNM/2",
+   "stakeholders": "A/HRC/WG.6/46/VNM/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 72000,
+   "approx": false,
+   "year": "12.2022",
+   "what": {
+    "ru": "ассоциации (по заявлению правительства; плюс 125 000 низовых профсоюзов, которые сюда не входят)",
+    "en": "associations (per the Government; 125,000 grass-roots trade unions are counted separately)"
+   },
+   "src": "UN Human Rights Council, UPR Working Group report on Viet Nam, A/HRC/57/7",
+   "url": "https://documents.un.org/doc/undoc/gen/g24/091/59/pdf/g2409159.pdf",
+   "via": "intergov"
+  }
+ },
+ {
+  "iso3": "YEM",
+  "num": "887",
+  "name": {
+   "ru": "Йемен",
+   "en": "Yemen"
+  },
+  "bloc": "mena",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 26.5,
+   "ge": 13.6
+  },
+  "upr": {
+   "status": "Reviewed May 2024 (session 46)",
+   "national": "A/HRC/WG.6/46/YEM/1",
+   "compilation": "A/HRC/WG.6/46/YEM/2",
+   "stakeholders": "A/HRC/WG.6/46/YEM/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 13000,
+   "approx": true,
+   "year": "2018",
+   "what": {
+    "ru": "организации, зарегистрированные Министерством социальных дел и труда (до раскола властей Саны и Адена)",
+    "en": "organizations registered with the Ministry of Social Affairs and Labour (before the Sana’a–Aden split)"
+   },
+   "src": "Ministry of Social Affairs and Labour of Yemen, via ICNL Civic Freedom Monitor",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/yemen",
+   "via": "quoted"
+  }
+ },
+ {
+  "iso3": "ZMB",
+  "num": "894",
+  "name": {
+   "ru": "Замбия",
+   "en": "Zambia"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 52.7,
+   "ge": 43.5
+  },
+  "upr": {
+   "status": "Reviewed Jan–Feb 2023 (session 42)",
+   "national": "A/HRC/WG.6/42/ZMB/1",
+   "compilation": "A/HRC/WG.6/42/ZMB/2",
+   "stakeholders": "A/HRC/WG.6/42/ZMB/3"
+  },
+  "srVisit": null,
+  "cso": {
+   "n": 503,
+   "approx": false,
+   "year": "30.09.2015",
+   "what": {
+    "ru": "НПО, зарегистрированные по Закону о НПО 2009 года (387 местных, 115 международных)",
+    "en": "NGOs registered under the 2009 NGO Act (387 local, 115 international)"
+   },
+   "src": "Minister of Community Development Emerine Kabanshi, via QFM Zambia",
+   "url": "https://www.qfmzambia.com/2015/11/02/503-ngos-registered-under-ngo-act-as-of-september-2015/",
+   "via": "quoted",
+   "note": {
+    "ru": "Устаревшая цифра; многие организации регистрируются и по Закону об обществах.",
+    "en": "An old figure; many organisations also register under the Societies Act."
+   }
+  }
+ },
+ {
+  "iso3": "ZWE",
+  "num": "716",
+  "name": {
+   "ru": "Зимбабве",
+   "en": "Zimbabwe"
+  },
+  "bloc": "ssa",
+  "postSoviet": false,
+  "l14": null,
+  "civicusL14": null,
+  "wgi": {
+   "va": 34.8,
+   "ge": 32.8
+  },
+  "upr": {
+   "status": "Due Jan–Feb 2027 (session 54); last review Jan 2022",
+   "national": "A/HRC/WG.6/40/ZWE/1",
+   "compilation": "A/HRC/WG.6/40/ZWE/2",
+   "stakeholders": "A/HRC/WG.6/40/ZWE/3"
+  },
+  "srVisit": "2019 (Voule)",
+  "cso": {
+   "n": 2500,
+   "approx": true,
+   "year": null,
+   "what": {
+    "ru": "действующие НПО (по словам министра, «чуть больше 2 500»)",
+    "en": "NGOs operating (“slightly over 2,500”, per the minister)"
+   },
+   "src": "Minister Paul Mavima, via The Herald",
+   "url": "https://www.herald.co.zw/?p=668229",
+   "via": "quoted",
+   "note": {
+    "ru": "Дата высказывания не указана, вероятно 2021–2022 годы.",
+    "en": "The date of the statement is not given; probably 2021–22."
+   }
+  }
+ }
+]

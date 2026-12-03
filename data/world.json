@@ -1,0 +1,1609 @@
+{
+ "highlights": [
+  {
+   "value": {
+    "ru": "6 468",
+    "en": "6,468"
+   },
+   "label": {
+    "ru": "НПО с консультативным статусом при ЭКОСОС ООН на конец 2024 года (в 1946-м — 4)",
+    "en": "NGOs in consultative status with UN ECOSOC at the end of 2024 (4 in 1946)"
+   },
+   "src": {
+    "title": "UN DESA Voice, Feb 2025",
+    "url": "https://desapublications.un.org/un-desa-voice/more-from-undesa/february-2025/amplifying-voices-civil-society"
+   }
+  },
+  {
+   "value": {
+    "ru": "2,1 млрд",
+    "en": "2.1 billion"
+   },
+   "label": {
+    "ru": "человек в мире ежемесячно занимаются волонтёрством (МОТ, 2026)",
+    "en": "people worldwide volunteer each month (ILO, 2026)"
+   },
+   "src": {
+    "title": "ILOSTAT: 2.1 billion people volunteer monthly",
+    "url": "https://ilostat.ilo.org/blog/new-global-estimates-reveal-that-2-1-billion-people-volunteer-monthly/"
+   }
+  },
+  {
+   "value": {
+    "ru": "−23,1%",
+    "en": "−23.1%"
+   },
+   "label": {
+    "ru": "падение официальной помощи развитию в 2025 году — крупнейшее в истории (ОЭСР)",
+    "en": "fall in official development aid in 2025, the largest on record (OECD)"
+   },
+   "src": {
+    "title": "OECD: International aid fell sharply in 2025",
+    "url": "https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"
+   }
+  }
+ ],
+ "series": {
+  "ecosoc": {
+   "type": "line",
+   "title": {
+    "ru": "НПО с консультативным статусом при ЭКОСОС",
+    "en": "NGOs in consultative status with ECOSOC"
+   },
+   "note": {
+    "ru": "1946–2020 — ряд Питера Уиллеттса по документам ЭКОСОС, 2024 — ДЭСВ ООН. С 2009 года без приостановленных НПО; 2020 год занижен из-за COVID-19. Точки после 2024 года — наша механическая экстраполяция при темпе 2019–2024 годов (около 4,25% в год), а не прогноз.",
+    "en": "1946–2020: Peter Willetts’ series from ECOSOC documents; 2024: UN DESA. From 2009 suspended NGOs are excluded; 2020 is depressed by COVID-19. Points after 2024 are our mechanical extrapolation at the 2019–2024 pace (about 4.25% a year), not a forecast."
+   },
+   "src": [
+    {
+     "title": "Willetts, NGOs in consultative status with ECOSOC, 1945–2020",
+     "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/NGO-GRPH.HTM"
+    },
+    {
+     "title": "UN DESA Voice, Feb 2025",
+     "url": "https://desapublications.un.org/un-desa-voice/more-from-undesa/february-2025/amplifying-voices-civil-society"
+    }
+   ],
+   "projLabel": {
+    "ru": "наша экстраполяция",
+    "en": "our extrapolation"
+   },
+   "points": [
+    {
+     "x": 1946,
+     "y": 4
+    },
+    {
+     "x": 1947,
+     "y": 41
+    },
+    {
+     "x": 1948,
+     "y": 69
+    },
+    {
+     "x": 1950,
+     "y": 197
+    },
+    {
+     "x": 1955,
+     "y": 282
+    },
+    {
+     "x": 1960,
+     "y": 334
+    },
+    {
+     "x": 1965,
+     "y": 361
+    },
+    {
+     "x": 1968,
+     "y": 377
+    },
+    {
+     "x": 1969,
+     "y": 377
+    },
+    {
+     "x": 1970,
+     "y": 419
+    },
+    {
+     "x": 1972,
+     "y": 519
+    },
+    {
+     "x": 1975,
+     "y": 651
+    },
+    {
+     "x": 1978,
+     "y": 764
+    },
+    {
+     "x": 1979,
+     "y": 593
+    },
+    {
+     "x": 1980,
+     "y": 608
+    },
+    {
+     "x": 1983,
+     "y": 692
+    },
+    {
+     "x": 1985,
+     "y": 760
+    },
+    {
+     "x": 1987,
+     "y": 827
+    },
+    {
+     "x": 1989,
+     "y": 893
+    },
+    {
+     "x": 1990,
+     "y": 893
+    },
+    {
+     "x": 1992,
+     "y": 928
+    },
+    {
+     "x": 1994,
+     "y": 969
+    },
+    {
+     "x": 1995,
+     "y": 1068
+    },
+    {
+     "x": 1996,
+     "y": 1226
+    },
+    {
+     "x": 1997,
+     "y": 1356
+    },
+    {
+     "x": 1998,
+     "y": 1517
+    },
+    {
+     "x": 1999,
+     "y": 1701
+    },
+    {
+     "x": 2000,
+     "y": 1995
+    },
+    {
+     "x": 2002,
+     "y": 2234
+    },
+    {
+     "x": 2004,
+     "y": 2530
+    },
+    {
+     "x": 2005,
+     "y": 2719
+    },
+    {
+     "x": 2006,
+     "y": 2869
+    },
+    {
+     "x": 2007,
+     "y": 3051
+    },
+    {
+     "x": 2008,
+     "y": 3183
+    },
+    {
+     "x": 2009,
+     "y": 3192
+    },
+    {
+     "x": 2010,
+     "y": 3304
+    },
+    {
+     "x": 2012,
+     "y": 3533
+    },
+    {
+     "x": 2014,
+     "y": 3935
+    },
+    {
+     "x": 2015,
+     "y": 4076
+    },
+    {
+     "x": 2016,
+     "y": 4355
+    },
+    {
+     "x": 2017,
+     "y": 4711
+    },
+    {
+     "x": 2018,
+     "y": 5009
+    },
+    {
+     "x": 2019,
+     "y": 5252
+    },
+    {
+     "x": 2020,
+     "y": 5253
+    },
+    {
+     "x": 2024,
+     "y": 6468
+    },
+    {
+     "x": 2026,
+     "y": 7030,
+     "proj": true
+    },
+    {
+     "x": 2030,
+     "y": 8300,
+     "proj": true
+    },
+    {
+     "x": 2035,
+     "y": 10230,
+     "proj": true
+    }
+   ]
+  },
+  "civicus": {
+   "type": "bars",
+   "title": {
+    "ru": "Гражданское пространство в 2025 году: число стран по оценке CIVICUS",
+    "en": "Civic space in 2025: countries by CIVICUS rating"
+   },
+   "note": {
+    "ru": "Рейтинг НКО CIVICUS Monitor, а не официальные данные; 198 стран и территорий. От «открытого» к «закрытому». В «закрытых» и «подавленных» странах живёт 73% населения мира.",
+    "en": "An NGO rating (CIVICUS Monitor), not official data; 198 countries and territories. From Open to Closed. 73% of the world’s population lives in Closed or Repressed countries."
+   },
+   "src": [
+    {
+     "title": "CIVICUS Monitor Data Centre",
+     "url": "https://monitor.civicus.org/data/"
+    },
+    {
+     "title": "CIVICUS Monitor 2025: In Numbers",
+     "url": "https://monitor.civicus.org/globalfindings_2025/innumbers/"
+    }
+   ],
+   "bars": [
+    {
+     "label": {
+      "ru": "Открытое",
+      "en": "Open"
+     },
+     "value": 39,
+     "note": {
+      "ru": "около 3,4% населения мира",
+      "en": "about 3.4% of world population"
+     }
+    },
+    {
+     "label": {
+      "ru": "Суженное",
+      "en": "Narrowed"
+     },
+     "value": 37,
+     "note": {
+      "ru": "около 3,8% населения мира",
+      "en": "about 3.8% of world population"
+     }
+    },
+    {
+     "label": {
+      "ru": "С препятствиями",
+      "en": "Obstructed"
+     },
+     "value": 39,
+     "note": {
+      "ru": "около 19,9% населения мира; сюда в 2025 году понижены США, Франция, Германия и Италия",
+      "en": "about 19.9% of world population; the US, France, Germany and Italy were downgraded here in 2025"
+     }
+    },
+    {
+     "label": {
+      "ru": "Подавленное",
+      "en": "Repressed"
+     },
+     "value": 50,
+     "note": {
+      "ru": "около 42,3% населения мира",
+      "en": "about 42.3% of world population"
+     }
+    },
+    {
+     "label": {
+      "ru": "Закрытое",
+      "en": "Closed"
+     },
+     "value": 33,
+     "note": {
+      "ru": "около 30,7% населения мира",
+      "en": "about 30.7% of world population"
+     }
+    }
+   ]
+  },
+  "odacso": {
+   "type": "line",
+   "title": {
+    "ru": "Помощь развитию, направленная через НКО и самим НКО, млн долларов",
+    "en": "Aid to and through civil society organisations, USD million"
+   },
+   "note": {
+    "ru": "Страны — члены Комитета содействия развитию ОЭСР, постоянные цены 2023 года. Ряд заканчивается до сокращений 2025 года; ОЭСР прогнозирует падение помощи сектору «государство и гражданское общество» на 39,8% за 2024–2026 годы.",
+    "en": "OECD DAC members, constant 2023 prices. The series ends before the 2025 cuts; the OECD projects aid to “government and civil society” to fall 39.8% over 2024–2026."
+   },
+   "src": [
+    {
+     "title": "OECD: Aid for Civil Society Organisations, 2025",
+     "url": "https://one.oecd.org/document/DCD(2025)4/en/pdf"
+    },
+    {
+     "title": "OECD: ODA projections for 2026 and the near term",
+     "url": "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+    }
+   ],
+   "points": [
+    {
+     "x": 2014,
+     "y": 22335
+    },
+    {
+     "x": 2015,
+     "y": 23231
+    },
+    {
+     "x": 2016,
+     "y": 23625
+    },
+    {
+     "x": 2017,
+     "y": 23739
+    },
+    {
+     "x": 2018,
+     "y": 23001
+    },
+    {
+     "x": 2019,
+     "y": 23214
+    },
+    {
+     "x": 2020,
+     "y": 24017
+    },
+    {
+     "x": 2021,
+     "y": 24867
+    },
+    {
+     "x": 2022,
+     "y": 25804
+    },
+    {
+     "x": 2023,
+     "y": 27626
+    }
+   ]
+  }
+ },
+ "trends": [
+  {
+   "title": {
+    "ru": "Обвал финансирования",
+    "en": "A funding collapse"
+   },
+   "text": {
+    "ru": "В 2025 году официальная помощь развитию упала на 23,1% в реальном выражении — до 174,3 млрд долларов, крупнейшее падение в истории. Помощь США сократилась на 56,9%; все пять крупнейших доноров урезали помощь. USAID в июле 2025 года прекратил работу.",
+    "en": "In 2025 official development aid fell 23.1% in real terms to USD 174.3 billion, the largest drop on record. US aid fell 56.9%; all five top donors cut aid. USAID stopped implementing aid in July 2025."
+   },
+   "kind": "official",
+   "src": [
+    {
+     "title": "OECD: International aid fell sharply in 2025",
+     "url": "https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"
+    },
+    {
+     "title": "Kyiv Independent, 1 Jul 2025",
+     "url": "https://kyivindependent.com/usaid-officially-ends-operation-programs-moved-under-state-department/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Организации закрываются",
+    "en": "Organizations are closing"
+   },
+   "text": {
+    "ru": "Спецдокладчик ООН Джина Ромеро назвала свёртывание помощи «экзистенциальной угрозой»: с начала 2025 года «тысячи» объединений исчезают или резко сокращают работу, сильнее всего — низовые, женские и ЛГБТИК-группы. Комитет ОЭСР по содействию развитию в 2026 году подтвердил, что сокращения «существенно ослабили» НКО по всему миру.",
+    "en": "UN Special Rapporteur Gina Romero called the aid collapse an “existential threat”: since early 2025 “thousands” of associations have been disappearing or cutting back, grassroots, women-led and LGBTQI-led groups most of all. In 2026 the OECD DAC confirmed that cuts have “significantly weakened” CSOs globally."
+   },
+   "kind": "official",
+   "src": [
+    {
+     "title": "UN Special Rapporteur, Oct 2025 (UN release)",
+     "url": "https://www.scoop.co.nz/stories/WO2510/S00198/global-aid-dismantling-poses-existential-threat-to-collective-action-and-human-solidarity-un-expert.htm"
+    },
+    {
+     "title": "OECD DAC: Enabling Civil Society, 2026 report",
+     "url": "https://one.oecd.org/document/DCD/DAC(2026)12/FINAL/en/pdf"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Мир автократизируется",
+    "en": "The world is autocratizing"
+   },
+   "text": {
+    "ru": "По данным V-Dem на конец 2025 года, в мире 92 автократии и 87 демократий, в автократиях живут 74% людей. Репрессии против организаций гражданского общества усиливаются в 39 странах, контроль государства над их созданием и закрытием — в 37.",
+    "en": "According to V-Dem, at the end of 2025 there were 92 autocracies and 87 democracies, and 74% of people lived in autocracies. Repression of civil society organizations is worsening in 39 countries, and state control over their creation and closure in 37."
+   },
+   "kind": "academic",
+   "src": [
+    {
+     "title": "V-Dem Democracy Report 2026",
+     "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
+    },
+    {
+     "title": "V-Dem press release, 2026",
+     "url": "https://v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Пространство сужается и в старых демократиях",
+    "en": "Space is shrinking in old democracies too"
+   },
+   "text": {
+    "ru": "CIVICUS Monitor в 2025 году отнёс 83 страны к «закрытым» или «подавленным» (в 2020-м — 67). В «открытом» или «суженном» пространстве живут около 7% людей против почти 13% в 2020 году. США, Франция, Германия и Италия понижены до «препятствий».",
+    "en": "In 2025 CIVICUS Monitor rated 83 countries Closed or Repressed (67 in 2020). About 7% of people live in Open or Narrowed space, against nearly 13% in 2020. The US, France, Germany and Italy were downgraded to Obstructed."
+   },
+   "kind": "ngo",
+   "src": [
+    {
+     "title": "CIVICUS Monitor 2025 press release",
+     "url": "https://monitor.civicus.org/press_release/2025/global-press-realease/"
+    },
+    {
+     "title": "CIVICUS Monitor 2025: In Numbers",
+     "url": "https://monitor.civicus.org/globalfindings_2025/innumbers/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Законы об «иностранных агентах» распространяются",
+    "en": "“Foreign agent” laws are spreading"
+   },
+   "text": {
+    "ru": "Российский закон 2012 года стал шаблоном. В 2024 году похожие законы приняли Грузия и Кыргызстан, в 2025-м — Сальвадор. Ещё в 2012–2015 годах ICNL насчитал более 120 ограничительных мер в 60 странах; CIVICUS пишет, что принятие таких законов ускоряется.",
+    "en": "Russia’s 2012 law became the template. In 2024 Georgia and Kyrgyzstan adopted similar laws, and in 2025 El Salvador. Already in 2012–2015 ICNL counted over 120 restrictive measures in 60 countries; CIVICUS says the adoption of such laws is accelerating."
+   },
+   "kind": "ngo",
+   "src": [
+    {
+     "title": "ICNL: Foreign Influence Registration Laws and Civil Society",
+     "url": "https://www.icnl.org/wp-content/uploads/foreign-influence-report_Jan_2025_update.pdf"
+    },
+    {
+     "title": "CIVICUS: Cutting civil society’s lifeline",
+     "url": "https://publications.civicus.org/?p=8922"
+    },
+    {
+     "title": "Rutzen, The Global Assault on Nonprofits (2015)",
+     "url": "https://gijn.org/stories/the-global-assault-on-nonprofits/"
+    },
+    {
+     "title": "Just Security, 23 Oct 2025",
+     "url": "https://www.justsecurity.org/123043/foreign-agents-democracy-response/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Деньги на иностранное финансирование под подозрением",
+    "en": "Foreign funding under suspicion"
+   },
+   "text": {
+    "ru": "С 1993 по 2012 год 39 из 153 стран с низким и средним доходом (около четверти) приняли законы, ограничивающие иностранное финансирование НПО. Чем больше помощи получает страна, тем выше вероятность такого закона.",
+    "en": "Between 1993 and 2012, 39 of 153 low- and middle-income countries (about a quarter) adopted laws restricting foreign funding of NGOs. The more aid a country receives, the likelier such a law becomes."
+   },
+   "kind": "academic",
+   "src": [
+    {
+     "title": "Dupuy, Ron & Prakash, World Development (2016)",
+     "url": "https://ideas.repec.org/a/eee/wdevel/v84y2016icp299-311.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Волонтёров — миллиарды",
+    "en": "Volunteers number in billions"
+   },
+   "text": {
+    "ru": "Около 2,1 млрд человек (34,5% людей трудоспособного возраста) ежемесячно занимаются волонтёрством: 11,7% — через организации, 25% — напрямую. Гражданское общество гораздо шире зарегистрированных НПО.",
+    "en": "About 2.1 billion people (34.5% of working-age people) volunteer each month: 11.7% through organisations and 25% directly. Civil society is far broader than registered NGOs."
+   },
+   "kind": "official",
+   "src": [
+    {
+     "title": "ILOSTAT: 2.1 billion people volunteer monthly",
+     "url": "https://ilostat.ilo.org/blog/new-global-estimates-reveal-that-2-1-billion-people-volunteer-monthly/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ru": "Новое поколение протеста",
+    "en": "A new generation of protest"
+   },
+   "text": {
+    "ru": "Доклад CIVICUS 2026 года отмечает волну протестов под руководством поколения Z: в Непале и Болгарии они привели к падению правительств. Много людей впервые выходят на улицы.",
+    "en": "CIVICUS’s 2026 report notes a wave of Gen Z-led protest: in Nepal and Bulgaria it brought down governments. Many people are protesting for the first time."
+   },
+   "kind": "ngo",
+   "src": [
+    {
+     "title": "CIVICUS State of Civil Society Report 2026",
+     "url": "https://civicus.org/index.php/media-resources/news/8163-global-elites-threaten-democracy-but-a-new-generation-is-fighting-back"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "y": 1863,
+   "title": {
+    "ru": "В Женеве основан Международный комитет Красного Креста",
+    "en": "The International Committee of the Red Cross is founded in Geneva"
+   },
+   "src": {
+    "title": "ICRC: History",
+    "url": "https://www.icrc.org/en/who-we-are/history"
+   },
+   "major": true
+  },
+  {
+   "y": 1864,
+   "title": {
+    "ru": "Правительства принимают первую Женевскую конвенцию",
+    "en": "Governments adopt the first Geneva Convention"
+   },
+   "src": {
+    "title": "ICRC: History",
+    "url": "https://www.icrc.org/en/who-we-are/history"
+   },
+   "major": false
+  },
+  {
+   "y": 1910,
+   "title": {
+    "ru": "137 организаций и 13 правительств создают Союз международных ассоциаций",
+    "en": "137 civil society bodies and 13 governments create the Union of International Associations"
+   },
+   "src": {
+    "title": "Union of International Associations: History",
+    "url": "https://uia.org/history"
+   },
+   "major": true
+  },
+  {
+   "y": 1914,
+   "title": {
+    "ru": "В мире более 500 международных ассоциаций",
+    "en": "More than 500 international associations exist"
+   },
+   "src": {
+    "title": "Union of International Associations: History",
+    "url": "https://uia.org/history"
+   },
+   "major": false
+  },
+  {
+   "y": 1946,
+   "title": {
+    "ru": "ЭКОСОС ООН вводит консультативный статус для НПО и создаёт Комитет по НПО",
+    "en": "UN ECOSOC introduces consultative status for NGOs and sets up the Committee on NGOs"
+   },
+   "src": {
+    "title": "Willetts, Consultative status for NGOs at the UN",
+    "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/CONSSTAT.HTM"
+   },
+   "major": true
+  },
+  {
+   "y": 1948,
+   "title": {
+    "ru": "Всеобщая декларация прав человека: статья 20 о свободе собраний и объединений",
+    "en": "Universal Declaration of Human Rights: Article 20 on freedom of assembly and association"
+   },
+   "src": {
+    "title": "UN: Universal Declaration of Human Rights",
+    "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+   },
+   "major": true
+  },
+  {
+   "y": 1950,
+   "title": {
+    "ru": "Резолюция ЭКОСОС 288B(X) на 18 лет становится уставом консультативного статуса",
+    "en": "ECOSOC resolution 288B(X) becomes the statute for consultative status for 18 years"
+   },
+   "src": {
+    "title": "Willetts, Consultative status for NGOs at the UN",
+    "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/CONSSTAT.HTM"
+   },
+   "major": false
+  },
+  {
+   "y": 1966,
+   "title": {
+    "ru": "Принят Международный пакт о гражданских и политических правах (статья 22 — свобода объединений)",
+    "en": "The International Covenant on Civil and Political Rights is adopted (Article 22 on freedom of association)"
+   },
+   "src": {
+    "title": "UN Audiovisual Library: ICCPR",
+    "url": "https://legal.un.org/avl/ha/iccpr/iccpr.html"
+   },
+   "major": true
+  },
+  {
+   "y": 1968,
+   "title": {
+    "ru": "Резолюция ЭКОСОС 1296 вводит категории I, II и «Реестр» и отчёты раз в четыре года",
+    "en": "ECOSOC resolution 1296 introduces Categories I and II, the Roster and quadrennial reports"
+   },
+   "src": {
+    "title": "Willetts, Consultative status for NGOs at the UN",
+    "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/CONSSTAT.HTM"
+   },
+   "major": false
+  },
+  {
+   "y": 1992,
+   "title": {
+    "ru": "Саммит Земли в Рио: параллельный Глобальный форум НПО беспрецедентного масштаба",
+    "en": "The Rio Earth Summit, with a parallel Global Forum of NGOs of unprecedented size"
+   },
+   "src": {
+    "title": "UN: Earth Summit 1992",
+    "url": "https://www.un.org/en/node/89028"
+   },
+   "major": true
+  },
+  {
+   "y": 1996,
+   "title": {
+    "ru": "Резолюция ЭКОСОС 1996/31 открывает статус национальным НПО; это действующая рамка",
+    "en": "ECOSOC resolution 1996/31 opens status to national NGOs; it is the current framework"
+   },
+   "src": {
+    "title": "Willetts, Consultative status for NGOs at the UN",
+    "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/CONSSTAT.HTM"
+   },
+   "major": true
+  },
+  {
+   "y": 1998,
+   "title": {
+    "ru": "Генассамблея ООН принимает Декларацию о правозащитниках",
+    "en": "The UN General Assembly adopts the Declaration on Human Rights Defenders"
+   },
+   "src": {
+    "title": "UN Digital Library: A/RES/53/144",
+    "url": "https://digitallibrary.un.org/record/265855"
+   },
+   "major": true
+  },
+  {
+   "y": 1999,
+   "title": {
+    "ru": "Исследование Джонса Хопкинса: некоммерческий сектор 22 стран — 1,1 трлн долларов, «восьмая экономика мира»",
+    "en": "Johns Hopkins study: the non-profit sector of 22 countries is USD 1.1 trillion, the world’s “eighth largest economy”"
+   },
+   "src": {
+    "title": "Salamon et al., Global Civil Society (1999)",
+    "url": "https://ssc.wisc.edu/soc/faculty/pages/wright/Social%20Economy%20PDFs/GLOBAL%20CIVIL%20SOCIETY%20--%20Chapter1.pdf"
+   },
+   "major": false
+  },
+  {
+   "y": 2001,
+   "title": {
+    "ru": "В Порту-Алегри проходит первый Всемирный социальный форум",
+    "en": "The first World Social Forum meets in Porto Alegre"
+   },
+   "src": {
+    "title": "SAGE Encyclopedia of Global Studies: World Social Forum",
+    "url": "https://sk.sagepub.com/ency/edvol/embed/globalstudies/chpt/world-social-forum"
+   },
+   "major": true
+  },
+  {
+   "y": 2006,
+   "title": {
+    "ru": "Совет ООН по правам человека вводит Универсальный периодический обзор",
+    "en": "The UN Human Rights Council creates the Universal Periodic Review"
+   },
+   "src": {
+    "title": "Human Rights Watch, 7 Nov 2025",
+    "url": "https://www.hrw.org/news/2025/11/07/us-skips-un-periodic-rights-review"
+   },
+   "major": false
+  },
+  {
+   "y": 2010,
+   "title": {
+    "ru": "Учреждён мандат Спецдокладчика ООН по праву на мирные собрания и объединения",
+    "en": "The mandate of the UN Special Rapporteur on freedom of peaceful assembly and association is created"
+   },
+   "src": {
+    "title": "UN Digital Library: A/HRC/RES/15/21",
+    "url": "https://digitallibrary.un.org/record/692666"
+   },
+   "major": true
+  },
+  {
+   "y": 2012,
+   "title": {
+    "ru": "Россия принимает закон об «иностранных агентах» — шаблон для других стран",
+    "en": "Russia adopts its “foreign agents” law, a template for others"
+   },
+   "src": {
+    "title": "CIVICUS: Cutting civil society’s lifeline",
+    "url": "https://publications.civicus.org/?p=8922"
+   },
+   "major": true
+  },
+  {
+   "y": 2014,
+   "title": {
+    "ru": "Carnegie публикует доклад «Сужающееся пространство»",
+    "en": "Carnegie publishes “Closing Space”"
+   },
+   "src": {
+    "title": "Carnegie: Closing Space (2014)",
+    "url": "https://carnegieendowment.org/research/2014/02/closing-space-democracy-and-human-rights-support-under-fire"
+   },
+   "major": false
+  },
+  {
+   "y": 2015,
+   "title": {
+    "ru": "Цель устойчивого развития 16: инклюзивное принятие решений и защита основных свобод",
+    "en": "Sustainable Development Goal 16: inclusive decision-making and protection of fundamental freedoms"
+   },
+   "src": {
+    "title": "UN DESA: SDG 16",
+    "url": "https://sdgs.un.org/goals/goal16"
+   },
+   "major": true
+  },
+  {
+   "y": 2016,
+   "title": {
+    "ru": "Китай принимает закон об иностранных НПО: регистрация в полиции",
+    "en": "China adopts its Overseas NGO Law, with registration through the police"
+   },
+   "src": {
+    "title": "Human Rights Watch, 28 Apr 2016",
+    "url": "https://www.hrw.org/news/2016/04/28/china-new-law-escalates-repression-groups"
+   },
+   "major": false
+  },
+  {
+   "y": 2020,
+   "title": {
+    "ru": "Пандемия: ICNL фиксирует более 400 чрезвычайных мер против свобод в 164 странах",
+    "en": "The pandemic: ICNL tracks over 400 emergency measures affecting freedoms in 164 countries"
+   },
+   "src": {
+    "title": "ICNL: Tracking civic space during a global pandemic",
+    "url": "https://www.icnl.org/post/features/tracking-civic-space-during-a-global-pandemic"
+   },
+   "major": false
+  },
+  {
+   "y": 2022,
+   "title": {
+    "ru": "ОЭСР публикует первый обзор защиты гражданского пространства в 52 странах",
+    "en": "The OECD publishes its first review of civic space protection in 52 countries"
+   },
+   "src": {
+    "title": "OECD: The Protection and Promotion of Civic Space",
+    "url": "https://www.oecd.org/en/publications/the-protection-and-promotion-of-civic-space_d234e975-en.html"
+   },
+   "major": false
+  },
+  {
+   "y": 2024,
+   "title": {
+    "ru": "Грузия и Кыргызстан принимают законы по образцу российского",
+    "en": "Georgia and Kyrgyzstan adopt laws modelled on Russia’s"
+   },
+   "src": {
+    "title": "ICNL: Foreign Influence Registration Laws and Civil Society",
+    "url": "https://www.icnl.org/wp-content/uploads/foreign-influence-report_Jan_2025_update.pdf"
+   },
+   "major": false
+  },
+  {
+   "y": 2025,
+   "title": {
+    "ru": "Указ 14199: США не будут участвовать в Совете ООН по правам человека",
+    "en": "Executive Order 14199: the US will not participate in the UN Human Rights Council"
+   },
+   "src": {
+    "title": "GovInfo: Executive Order 14199",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500222/html/DCPD-202500222.htm"
+   },
+   "major": false
+  },
+  {
+   "y": 2025,
+   "title": {
+    "ru": "1 июля USAID прекращает реализацию помощи; 83% программ отменены ещё в марте",
+    "en": "On 1 July USAID stops implementing aid; 83% of its programmes were cancelled in March"
+   },
+   "src": {
+    "title": "Kyiv Independent, 1 Jul 2025",
+    "url": "https://kyivindependent.com/usaid-officially-ends-operation-programs-moved-under-state-department/"
+   },
+   "major": true
+  },
+  {
+   "y": 2025,
+   "title": {
+    "ru": "Официальная помощь развитию падает на 23,1% — рекорд за всю историю",
+    "en": "Official development aid falls 23.1%, the largest drop on record"
+   },
+   "src": {
+    "title": "OECD: International aid fell sharply in 2025",
+    "url": "https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"
+   },
+   "major": false
+  },
+  {
+   "y": 2025,
+   "title": {
+    "ru": "США впервые в истории пропускают свой Универсальный периодический обзор",
+    "en": "The US becomes the first state ever to skip its Universal Periodic Review"
+   },
+   "src": {
+    "title": "Human Rights Watch, 7 Nov 2025",
+    "url": "https://www.hrw.org/news/2025/11/07/us-skips-un-periodic-rights-review"
+   },
+   "major": false
+  },
+  {
+   "y": 2026,
+   "title": {
+    "ru": "V-Dem: 74% людей живут в автократиях, средний уровень демократии вернулся к 1978 году",
+    "en": "V-Dem: 74% of people live in autocracies; the average level of democracy is back to 1978"
+   },
+   "src": {
+    "title": "V-Dem press release, 2026",
+    "url": "https://v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/"
+   },
+   "major": false
+  }
+ ],
+ "outlook": [
+  {
+   "horizon": "2026–2028",
+   "title": {
+    "ru": "Денег станет ещё меньше",
+    "en": "Even less money"
+   },
+   "text": {
+    "ru": "ОЭСР прогнозирует, что в 2026 году помощь упадёт ещё на 6,9% — до минимума с 2014 года, а к 2028-му будет на 9,9% ниже уровня 2025 года. Помощь сектору «государство и гражданское общество» сокращается на 39,8% за 2024–2026 годы.",
+    "en": "The OECD projects aid to fall another 6.9% in 2026, to its lowest since 2014, and to be 9.9% below 2025 by 2028. Aid to “government and civil society” falls 39.8% over 2024–2026."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "ОЭСР",
+    "en": "OECD"
+   },
+   "lens": [
+    "thirdsector",
+    "transnational"
+   ],
+   "src": [
+    {
+     "title": "OECD: ODA projections for 2026 and the near term",
+     "url": "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+    }
+   ]
+  },
+  {
+   "horizon": "2030",
+   "title": {
+    "ru": "Четыре будущих гражданского пространства",
+    "en": "Four futures of civic space"
+   },
+   "text": {
+    "ru": "Сценарии ОЭСР: пространство рушится под цифровой слежкой; расцветает благодаря защите прав онлайн и офлайн; меняется — движения ведут активизм, а НКО уходят в услуги; распадается на «микропространства» разной открытости.",
+    "en": "OECD scenarios: civic space collapses under digital surveillance; flourishes as rights are protected online and offline; transforms itself as movements lead activism and NGOs retreat to services; or breaks apart into micro-spaces of differing openness."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "ОЭСР, 2020",
+    "en": "OECD, 2020"
+   },
+   "lens": [],
+   "src": [
+    {
+     "title": "OECD: Digital Transformation and the Futures of Civic Space to 2030",
+     "url": "https://www.oecd.org/dac/digital-transformation-and-the-futures-of-civic-space-to-2030-79b34d37-en.htm"
+    }
+   ]
+  },
+  {
+   "horizon": "2031–2046",
+   "title": {
+    "ru": "От «пустыни» до «ресурсной революции»",
+    "en": "From “The Desert” to a “Resourced Revolution”"
+   },
+   "text": {
+    "ru": "Международный центр гражданского общества строит сценарии по двум осям — централизация власти и обеспеченность ресурсами: от «Пустыни» (2031), где выживает урезанное гражданское общество, до децентрализованной и обеспеченной системы к середине 2030-х.",
+    "en": "The International Civil Society Centre builds scenarios on two axes — centralisation of power and resources: from “The Desert” (2031), with a restricted, survivalist civil society, to a decentralised, well-resourced ecosystem by the mid-2030s."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "International Civil Society Centre, 2026",
+    "en": "International Civil Society Centre, 2026"
+   },
+   "lens": [
+    "thirdsector",
+    "movement"
+   ],
+   "src": [
+    {
+     "title": "International Civil Society Centre: The Futures of Localisation (2026)",
+     "url": "https://icscentre.org/wp-content/uploads/2026/03/2026-01-The-Futures-of-Localisation_Scenarios-for-Civil-Society-in-2046.pdf"
+    }
+   ]
+  },
+  {
+   "horizon": "2035",
+   "title": {
+    "ru": "Меньше государственных денег, больше уличной мобилизации",
+    "en": "Less state money, more street mobilization"
+   },
+   "text": {
+    "ru": "ECNL ожидает сокращения государственной помощи, перехода к частным партнёрам и краткосрочным «большим ставкам» филантропии, ослабления традиционных каналов влияния вроде ООН и роста роли местной адвокации и массовой мобилизации.",
+    "en": "ECNL expects shrinking government aid, a shift to private partners and time-bound philanthropic “big bets”, weaker traditional channels such as the UN, and a growing role for local advocacy and public mobilization."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "ECNL, 2025",
+    "en": "ECNL, 2025"
+   },
+   "lens": [
+    "movement",
+    "thirdsector",
+    "tocqueville"
+   ],
+   "src": [
+    {
+     "title": "ECNL: Future of Civil Societies (2025)",
+     "url": "https://ecnl.org/sites/default/files/2025-06/ECNL%20Future%20of%20Civil%20Societies%202025%20June%202025_0.pdf"
+    }
+   ]
+  },
+  {
+   "horizon": "2030",
+   "title": {
+    "ru": "От «Безумного Макса» до «приватизированного мира»",
+    "en": "From “Mad Max” to a “Privatized World”"
+   },
+   "text": {
+    "ru": "Сценарии Всемирного экономического форума: конфликты и жёсткий контроль; размытые границы между государством, бизнесом и обществом; хаос и дефицит доверия при спросе на местное участие; мир, где услуги дают корпорации.",
+    "en": "World Economic Forum scenarios: conflict and tight control; blurred lines between state, business and society; turbulence and low trust with latent demand for local engagement; a world where corporations provide social services."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "Всемирный экономический форум",
+    "en": "World Economic Forum"
+   },
+   "lens": [
+    "corporatist",
+    "thirdsector",
+    "tocqueville"
+   ],
+   "src": [
+    {
+     "title": "WEF: 4 scenarios for the future of civil society",
+     "url": "https://www.weforum.org/stories/2015/08/4-scenarios-for-the-future-of-civil-society/"
+    }
+   ]
+  },
+  {
+   "horizon": "2026+",
+   "title": {
+    "ru": "Поддержка демократии ослабнет надолго",
+    "en": "Democracy support will stay weak"
+   },
+   "text": {
+    "ru": "Carnegie ожидает «вялое» будущее международной поддержки демократии и гражданского общества: ослабленной, без лидера и более избирательной. Франция, Германия, Нидерланды и Швеция сократили такую помощь с начала 2025 года.",
+    "en": "Carnegie expects a “tepid” future for international support of democracy and civil society: weakened, leaderless and more selective. France, Germany, the Netherlands and Sweden have cut such aid since early 2025."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "Carnegie Endowment, 2026",
+    "en": "Carnegie Endowment, 2026"
+   },
+   "lens": [
+    "transnational",
+    "dissident"
+   ],
+   "src": [
+    {
+     "title": "Carnegie: Post-U.S. International Democracy Support (2026)",
+     "url": "https://carnegieendowment.org/research/2026/06/post-us-international-democracy-support-aspiration-in-search-of-substance"
+    }
+   ]
+  },
+  {
+   "horizon": "2030",
+   "title": {
+    "ru": "Под угрозой цели устойчивого развития",
+    "en": "The 2030 Agenda at risk"
+   },
+   "text": {
+    "ru": "Спецдокладчик ООН предупреждает, что ограничения свобод и обвал помощи угрожают целям устойчивого развития, миру и климатической справедливости, и призывает перестроить помощь на основе участия.",
+    "en": "The UN Special Rapporteur warns that restrictions on freedoms and the aid collapse threaten the Sustainable Development Goals, peace and climate justice, and calls for a participatory redesign of aid."
+   },
+   "kind": "attributed",
+   "by": {
+    "ru": "Спецдокладчик ООН Джина Ромеро",
+    "en": "UN Special Rapporteur Gina Romero"
+   },
+   "lens": [
+    "transnational",
+    "thirdsector",
+    "movement"
+   ],
+   "src": [
+    {
+     "title": "UN Special Rapporteur, Oct 2025 (UN release)",
+     "url": "https://www.scoop.co.nz/stories/WO2510/S00198/global-aid-dismantling-poses-existential-threat-to-collective-action-and-human-solidarity-un-expert.htm"
+    }
+   ]
+  },
+  {
+   "horizon": "2025+",
+   "title": {
+    "ru": "Новые законы об «иностранных агентах»",
+    "en": "More “foreign agent” laws"
+   },
+   "text": {
+    "ru": "CIVICUS пишет, что принятие таких законов ускоряется и «ещё десятки стран» их рассматривают. Это удар прежде всего по правозащитникам и транснациональным сетям.",
+    "en": "CIVICUS says the adoption of such laws is accelerating and “dozens more countries” are considering them — a blow above all to rights defenders and transnational networks."
+   },
+   "kind": "attributed",
+   "by": "CIVICUS",
+   "lens": [
+    "dissident",
+    "transnational",
+    "gongo"
+   ],
+   "src": [
+    {
+     "title": "CIVICUS: Cutting civil society’s lifeline",
+     "url": "https://publications.civicus.org/?p=8922"
+    }
+   ]
+  },
+  {
+   "horizon": "2030–2035",
+   "title": {
+    "ru": "Около 8 300 НПО при ЭКОСОС к 2030 году",
+    "en": "About 8,300 ECOSOC NGOs by 2030"
+   },
+   "text": {
+    "ru": "Если число НПО с консультативным статусом будет расти темпом 2019–2024 годов (около 4,25% в год), к 2030 году их станет около 8 300, к 2035-му — около 10 200. Это простое продление ряда, а не прогноз.",
+    "en": "If the number of NGOs in consultative status keeps growing at the 2019–2024 pace (about 4.25% a year), there will be about 8,300 by 2030 and about 10,200 by 2035. A simple extension of the series, not a forecast."
+   },
+   "kind": "extrapolation",
+   "by": {
+    "ru": "Наш расчёт по данным Уиллеттса и ДЭСВ ООН",
+    "en": "Our calculation from Willetts and UN DESA data"
+   },
+   "lens": [
+    "transnational"
+   ],
+   "src": [
+    {
+     "title": "Willetts, NGOs in consultative status with ECOSOC, 1945–2020",
+     "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/NGO-GRPH.HTM"
+    },
+    {
+     "title": "UN DESA Voice, Feb 2025",
+     "url": "https://desapublications.un.org/un-desa-voice/more-from-undesa/february-2025/amplifying-voices-civil-society"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "UN DESA Voice, Feb 2025",
+   "url": "https://desapublications.un.org/un-desa-voice/more-from-undesa/february-2025/amplifying-voices-civil-society"
+  },
+  {
+   "title": "Willetts, NGOs in consultative status with ECOSOC, 1945–2020",
+   "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/NGO-GRPH.HTM"
+  },
+  {
+   "title": "Willetts, Consultative status for NGOs at the UN",
+   "url": "https://www.staff.city.ac.uk/p.willetts/NGOS/CONSSTAT.HTM"
+  },
+  {
+   "title": "ILOSTAT: 2.1 billion people volunteer monthly",
+   "url": "https://ilostat.ilo.org/blog/new-global-estimates-reveal-that-2-1-billion-people-volunteer-monthly/"
+  },
+  {
+   "title": "OECD: International aid fell sharply in 2025",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"
+  },
+  {
+   "title": "OECD: ODA projections for 2026 and the near term",
+   "url": "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+  },
+  {
+   "title": "OECD: Aid for Civil Society Organisations, 2025",
+   "url": "https://one.oecd.org/document/DCD(2025)4/en/pdf"
+  },
+  {
+   "title": "OECD DAC: Enabling Civil Society, 2026 report",
+   "url": "https://one.oecd.org/document/DCD/DAC(2026)12/FINAL/en/pdf"
+  },
+  {
+   "title": "OECD: Digital Transformation and the Futures of Civic Space to 2030",
+   "url": "https://www.oecd.org/dac/digital-transformation-and-the-futures-of-civic-space-to-2030-79b34d37-en.htm"
+  },
+  {
+   "title": "UN Special Rapporteur, Oct 2025 (UN release)",
+   "url": "https://www.scoop.co.nz/stories/WO2510/S00198/global-aid-dismantling-poses-existential-threat-to-collective-action-and-human-solidarity-un-expert.htm"
+  },
+  {
+   "title": "V-Dem Democracy Report 2026",
+   "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
+  },
+  {
+   "title": "CIVICUS Monitor 2025: In Numbers",
+   "url": "https://monitor.civicus.org/globalfindings_2025/innumbers/"
+  },
+  {
+   "title": "CIVICUS Monitor 2025 press release",
+   "url": "https://monitor.civicus.org/press_release/2025/global-press-realease/"
+  },
+  {
+   "title": "CIVICUS: Cutting civil society’s lifeline",
+   "url": "https://publications.civicus.org/?p=8922"
+  },
+  {
+   "title": "CIVICUS State of Civil Society Report 2026",
+   "url": "https://civicus.org/index.php/media-resources/news/8163-global-elites-threaten-democracy-but-a-new-generation-is-fighting-back"
+  },
+  {
+   "title": "ICNL: Foreign Influence Registration Laws and Civil Society",
+   "url": "https://www.icnl.org/wp-content/uploads/foreign-influence-report_Jan_2025_update.pdf"
+  },
+  {
+   "title": "Rutzen, The Global Assault on Nonprofits (2015)",
+   "url": "https://gijn.org/stories/the-global-assault-on-nonprofits/"
+  },
+  {
+   "title": "Dupuy, Ron & Prakash, World Development (2016)",
+   "url": "https://ideas.repec.org/a/eee/wdevel/v84y2016icp299-311.html"
+  },
+  {
+   "title": "Salamon et al., Global Civil Society (1999)",
+   "url": "https://ssc.wisc.edu/soc/faculty/pages/wright/Social%20Economy%20PDFs/GLOBAL%20CIVIL%20SOCIETY%20--%20Chapter1.pdf"
+  },
+  {
+   "title": "UN: Universal Declaration of Human Rights",
+   "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+  },
+  {
+   "title": "UN Audiovisual Library: ICCPR",
+   "url": "https://legal.un.org/avl/ha/iccpr/iccpr.html"
+  },
+  {
+   "title": "UN Digital Library: A/RES/53/144",
+   "url": "https://digitallibrary.un.org/record/265855"
+  },
+  {
+   "title": "Carnegie: Closing Space (2014)",
+   "url": "https://carnegieendowment.org/research/2014/02/closing-space-democracy-and-human-rights-support-under-fire"
+  },
+  {
+   "title": "Carnegie: Post-U.S. International Democracy Support (2026)",
+   "url": "https://carnegieendowment.org/research/2026/06/post-us-international-democracy-support-aspiration-in-search-of-substance"
+  },
+  {
+   "title": "International Civil Society Centre: The Futures of Localisation (2026)",
+   "url": "https://icscentre.org/wp-content/uploads/2026/03/2026-01-The-Futures-of-Localisation_Scenarios-for-Civil-Society-in-2046.pdf"
+  },
+  {
+   "title": "ECNL: Future of Civil Societies (2025)",
+   "url": "https://ecnl.org/sites/default/files/2025-06/ECNL%20Future%20of%20Civil%20Societies%202025%20June%202025_0.pdf"
+  },
+  {
+   "title": "WEF: 4 scenarios for the future of civil society",
+   "url": "https://www.weforum.org/stories/2015/08/4-scenarios-for-the-future-of-civil-society/"
+  },
+  {
+   "title": "EESC: The Future Evolution of Civil Society in the EU by 2030",
+   "url": "https://www.eesc.europa.eu/en/node/59187"
+  }
+ ],
+ "context": [
+  {
+   "y": 1863,
+   "title": {
+    "ru": "1 января 1863 года Линкольн издаёт Прокламацию об освобождении рабов",
+    "en": "Abraham Lincoln issues the Emancipation Proclamation on 1 January 1863"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/topic/Emancipation-Proclamation"
+   }
+  },
+  {
+   "y": 1895,
+   "title": {
+    "ru": "8 ноября 1895 года Вильгельм Рентген открывает икс-лучи",
+    "en": "Wilhelm Röntgen discovers X-rays on 8 November 1895"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays"
+   }
+  },
+  {
+   "y": 1897,
+   "title": {
+    "ru": "29–31 августа 1897 года в Базеле проходит Первый сионистский конгресс",
+    "en": "The First Zionist Congress meets in Basel on 29–31 August 1897"
+   },
+   "src": {
+    "title": "IsraelEd",
+    "url": "https://israeled.org/timeline/the-first-world-zionist-congress/"
+   }
+  },
+  {
+   "y": 1909,
+   "title": {
+    "ru": "25 июля 1909 года Луи Блерио впервые перелетает Ла-Манш",
+    "en": "Louis Blériot makes the first flight across the English Channel on 25 July 1909"
+   },
+   "src": {
+    "title": "Smithsonian National Air and Space Museum",
+    "url": "https://www.airandspace.si.edu/stories/editorial/bleriots-cross-channel-flight"
+   }
+  },
+  {
+   "y": 1912,
+   "title": {
+    "ru": "1 января 1912 года Сунь Ятсен вступает в должность временного президента Китайской Республики",
+    "en": "On 1 January 1912 Sun Yat-sen takes office as Provisional President of the Republic of China"
+   },
+   "src": {
+    "title": "UNL Confucius Institute",
+    "url": "https://confuciusinstitute.unl.edu/Week%205.2%20-%20Sun%20Yat-sen%20-%20Inaugural%20Address%20of%20the%20Provisional%20President%28January%201%2C%201912%29.pdf"
+   }
+  },
+  {
+   "y": 1919,
+   "title": {
+    "ru": "28 июня 1919 года подписан Версальский договор",
+    "en": "The Treaty of Versailles is signed on 28 June 1919"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/event/Treaty-of-Versailles-1919"
+   }
+  },
+  {
+   "y": 1926,
+   "title": {
+    "ru": "25 декабря 1926 года Хирохито восходит на японский престол",
+    "en": "Hirohito ascends the Japanese throne on 25 December 1926"
+   },
+   "src": {
+    "title": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/hirohito-becomes-emperor-japan"
+   }
+  },
+  {
+   "y": 1942,
+   "title": {
+    "ru": "20 января 1942 года на Ванзейской конференции нацисты планируют уничтожение евреев Европы",
+    "en": "On 20 January 1942 Nazi officials at the Wannsee Conference plan the murder of Europe’s Jews"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/event/Wannsee-Conference"
+   }
+  },
+  {
+   "y": 1945,
+   "title": {
+    "ru": "24 октября 1945 года официально начинает существовать ООН",
+    "en": "The United Nations officially comes into existence on 24 October 1945"
+   },
+   "src": {
+    "title": "United Nations",
+    "url": "https://www.un.org/en/about-us/history-of-the-un"
+   }
+  },
+  {
+   "y": 1949,
+   "title": {
+    "ru": "1 октября 1949 года Мао Цзэдун провозглашает КНР",
+    "en": "Mao Zedong proclaims the People’s Republic of China on 1 October 1949"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/october-1/mao-zedong-proclaims-peoples-republic-of-china"
+   }
+  },
+  {
+   "y": 1960,
+   "title": {
+    "ru": "1 февраля 1960 года в Сингапуре создан Совет по жилищному строительству (HDB)",
+    "en": "Singapore’s Housing and Development Board is established on 1 February 1960"
+   },
+   "src": {
+    "title": "NLB Infopedia",
+    "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1589_2009-10-26.html"
+   }
+  },
+  {
+   "y": 1961,
+   "title": {
+    "ru": "12 апреля 1961 года Юрий Гагарин становится первым человеком в космосе",
+    "en": "Yuri Gagarin becomes the first human in space on 12 April 1961"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/april-12/first-man-in-space"
+   }
+  },
+  {
+   "y": 1961,
+   "title": {
+    "ru": "В ночь на 13 августа 1961 года возведена Берлинская стена",
+    "en": "The Berlin Wall is first erected on the night of 12–13 August 1961"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/topic/Berlin-Wall"
+   }
+  },
+  {
+   "y": 1971,
+   "title": {
+    "ru": "25 октября 1971 года Генассамблея ООН передаёт место Китая КНР (резолюция 2758)",
+    "en": "On 25 October 1971 the UN General Assembly gives China’s seat to the PRC (Resolution 2758)"
+   },
+   "src": {
+    "title": "USC US-China Institute",
+    "url": "https://china.usc.edu/sites/default/files/article/attachments/1971-UN-China-seating.pdf"
+   }
+  },
+  {
+   "y": 1972,
+   "title": {
+    "ru": "21 февраля 1972 года Никсон прилетает в Китай",
+    "en": "Nixon arrives in China on 21 February 1972"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/february-21/nixon-arrives-in-china-for-talks"
+   }
+  },
+  {
+   "y": 1973,
+   "title": {
+    "ru": "17 октября 1973 года ОПЕК вводит нефтяное эмбарго",
+    "en": "OPEC enacts its oil embargo on 17 October 1973"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/october-17/opec-enacts-oil-embargo"
+   }
+  },
+  {
+   "y": 1977,
+   "title": {
+    "ru": "12 сентября 1977 года в полицейском заключении умирает Стив Бико",
+    "en": "Steve Biko dies in South African police detention on 12 September 1977"
+   },
+   "src": {
+    "title": "JURIST",
+    "url": "https://www.jurist.org/thisday/2009/09/12/anti-apartheid-activist-stephen-biko-died-in-police-custody/"
+   }
+  },
+  {
+   "y": 1980,
+   "title": {
+    "ru": "22 сентября 1980 года начинается ирано-иракская война",
+    "en": "The Iran–Iraq War begins on 22 September 1980"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/event/Iran-Iraq-War"
+   }
+  },
+  {
+   "y": 1985,
+   "title": {
+    "ru": "22 сентября 1985 года подписано соглашение «Плаза»",
+    "en": "The Plaza Accord is signed on 22 September 1985"
+   },
+   "src": {
+    "title": "Belfer Center",
+    "url": "https://www.belfercenter.org/publication/september-22-30th-anniversary-plaza-accord"
+   }
+  },
+  {
+   "y": 1989,
+   "title": {
+    "ru": "9 ноября 1989 года пала Берлинская стена",
+    "en": "The Berlin Wall falls on 9 November 1989"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://britannica.com/question/When-did-the-Berlin-Wall-fall"
+   }
+  },
+  {
+   "y": 1990,
+   "title": {
+    "ru": "11 февраля 1990 года освобождён Нельсон Мандела",
+    "en": "Nelson Mandela is released on 11 February 1990"
+   },
+   "src": {
+    "title": "South African History Online",
+    "url": "https://sahistory.org.za/article/congress-south-african-trade-unions-cosatu"
+   }
+  },
+  {
+   "y": 1993,
+   "title": {
+    "ru": "28 января 1993 года принята первая Конституция Казахстана; 15 ноября введён тенге",
+    "en": "Kazakhstan adopts its first Constitution on 28 January 1993; the tenge is introduced on 15 November"
+   },
+   "src": {
+    "title": "gov.kz",
+    "url": "https://www.gov.kz/memleket/entities/kostanai-usunkol-audany-akimat/press/news/details/287577?lang=en"
+   }
+  },
+  {
+   "y": 1994,
+   "title": {
+    "ru": "23 марта 1994 года Грузия присоединяется к программе НАТО «Партнёрство ради мира»",
+    "en": "Georgia joins NATO’s Partnership for Peace on 23 March 1994"
+   },
+   "src": {
+    "title": "Ministry of Foreign Affairs of Georgia",
+    "url": "https://nato.mfa.gov.ge/en/nato-chronology"
+   }
+  },
+  {
+   "y": 1994,
+   "title": {
+    "ru": "8 июля 1994 года умирает Ким Ир Сен",
+    "en": "Kim Il-sung dies on 8 July 1994"
+   },
+   "src": {
+    "title": "HISTORY.com",
+    "url": "https://www.history.com/this-day-in-history/july-8/north-koreas-great-leader-dies"
+   }
+  },
+  {
+   "y": 1998,
+   "title": {
+    "ru": "В мае 1998 года новая столица Казахстана Акмола переименована в Астану",
+    "en": "In May 1998 Kazakhstan’s new capital Aqmola is renamed Astana"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://britannica.com/place/Kazakhstan/Independent-Kazakhstan"
+   }
+  },
+  {
+   "y": 1998,
+   "title": {
+    "ru": "30 ноября 1998 года умирает активист Саймон Нколи",
+    "en": "Gay rights and AIDS activist Simon Nkoli dies on 30 November 1998"
+   },
+   "src": {
+    "title": "South African History Online",
+    "url": "https://www.sahistory.org.za/dated-event/birth-treatment-action-campaign"
+   }
+  },
+  {
+   "y": 1999,
+   "title": {
+    "ru": "31 декабря 1999 года Ельцин уходит в отставку, Путин становится исполняющим обязанности президента",
+    "en": "Yeltsin resigns on 31 December 1999 and Putin becomes acting president"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/place/Russia/The-Putin-presidency"
+   }
+  },
+  {
+   "y": 2000,
+   "title": {
+    "ru": "В марте 2000 года Путин побеждает на выборах президента",
+    "en": "Putin wins the presidential election in March 2000"
+   },
+   "src": {
+    "title": "Britannica",
+    "url": "https://www.britannica.com/place/Russia/The-Putin-presidency"
+   }
+  },
+  {
+   "y": 2003,
+   "title": {
+    "ru": "23 ноября 2003 года после протестов в Грузии уходит в отставку Шеварднадзе",
+    "en": "Shevardnadze resigns in Georgia on 23 November 2003 after mass protests"
+   },
+   "src": {
+    "title": "JAMnews",
+    "url": "https://jam-news.net/34-years-since-georgia-restored-independence-timeline-of-key-events-1991-2025/"
+   }
+  },
+  {
+   "y": 2005,
+   "title": {
+    "ru": "24 марта 2005 года в Кыргызстане свергнут президент Акаев",
+    "en": "Kyrgyz President Akayev is overthrown on 24 March 2005"
+   },
+   "src": {
+    "title": "The New Humanitarian",
+    "url": "https://www.thenewhumanitarian.org/q-and/2005/10/04/interview-chair-coalition-ngos-democracy-and-civil-society"
+   }
+  },
+  {
+   "y": 2018,
+   "title": {
+    "ru": "8 октября 2018 года правительства одобряют доклад МГЭИК о глобальном потеплении на 1,5 °C",
+    "en": "On 8 October 2018 governments approve the IPCC summary on global warming of 1.5°C"
+   },
+   "src": {
+    "title": "IPCC",
+    "url": "https://www.ipcc.ch/2018/10/08/summary-for-policymakers-of-ipcc-special-report-on-global-warming-of-1-5c-approved-by-governments/"
+   }
+  }
+ ]
+}
