@@ -446,3 +446,14 @@ p { margin: 0 0 0.9em; max-width: var(--measure); }
 .tips { max-width: var(--measure); padding-left: 1.2rem; }
 .tips li { margin-bottom: 0.5rem; }
 .method p { color: var(--ink-soft); }
+
+/* reading lists */
+.readings { margin-top: 2rem; max-width: 60rem; }
+.readings h3 { margin-bottom: 0.6rem; }
+.readings ul, .readings-list { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: 0.6rem; max-width: 60rem; }
+.readings li, .readings-list li { border-left: 3px solid var(--olive); padding: 0.1rem 0 0.1rem 0.8rem; }
+.readings .cite, .readings-list .cite { display: block; font-size: 0.95rem; }
+.readings small, .readings-list small { color: var(--ink-soft); font-size: 0.85rem; }
+.readings .note, .readings-all .note { font-size: 0.85rem; color: var(--ink-soft); }
+.readings-all h3 { margin: 1.2rem 0 0.6rem; }
+.lens-box .ex + .ex { margin-top: 0.3rem; }

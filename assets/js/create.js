@@ -420,21 +420,17 @@
     window.scrollTo(0, 0);
   }
 
-  function drawEnv() {
+  /* the country's environment, organized by the Lecture 14 factors; null when V-Dem does not cover it */
+  function envHtml(iso, lens, field, opts = {}) {
     const { D, esc } = H();
-    const el = document.getElementById('env');
-    const c = D.byIso[state.iso];
-    const env = D.env.countries[state.iso] || {};
-    const go = document.getElementById('go');
-    if (env.ccsi == null) {
-      el.innerHTML = `<div class="empty">${T(`V-Dem не измеряет ${esc(I18N.L(c.name))}, поэтому честно описать среду мы не можем. Выберите другую страну.`, `V-Dem does not cover ${esc(I18N.L(c.name))}, so we cannot describe its environment honestly. Pick another country.`)}</div>`;
-      go.disabled = true; return;
-    }
-    go.disabled = false;
+    const c = D.byIso[iso];
+    const env = D.env.countries[iso] || {};
+    if (!c || env.ccsi == null) return null;
+    lens = lens || 'tocqueville'; field = field || 'social';
     const E = norm(env);
-    const cl = climate(E, state.lens, state.field);
+    const cl = climate(E, lens, field);
     const [vtxt, vcls] = verdict(cl.c);
-    const lz = I18N.LENSES[state.lens][I18N.lang];
+    const lz = I18N.LENSES[lens][I18N.lang];
     const cso = c.cso && c.cso.n != null ? c.cso : null;
     const density = cso && env.pop ? (cso.n / env.pop) * 10000 : null;
     const model = c.l14 && I18N.MODELS[c.l14];
@@ -452,21 +448,22 @@
       </div>`;
     const idx = (label, v, txt, extra, lect) => gauge(label, v ?? 0, 1, `${txt} (${v == null ? '—' : fmt2(v)} ${T('из', 'of')} 1)`, extra, lect);
 
-    const spark = sparkline(env.ccsiSeries || []);
-    const sameType = D.orgs.filter((o) => o.iso3 === state.iso);
-    el.innerHTML = `
-      <div class="env-head">
-        <div>
-          <p class="env-kicker">${T('Среда, в которую вы попадаете', 'The environment you are entering')}</p>
-          <h2>${esc(I18N.L(c.name))}, 2025</h2>
-          <p>${T('Режим по классификации V-Dem', 'Regime, V-Dem classification')}: <b>${REGIMES[I18N.lang][env.regime] || '—'}</b>. ${T('Индекс гражданского общества', 'Core civil society index')}: <b>${fmt2(env.ccsi)}</b> — ${T(`выше, чем у ${pct(env.ccsiPct)}% стран`, `higher than ${pct(env.ccsiPct)}% of countries`)}.</p>
-        </div>
-        <div class="climate ${vcls}">
-          <p>${T(`Среда для типа «${esc(lz.short)}» в сфере «${esc(FIELDS[state.field].ru.toLowerCase())}»`, `Climate for the type “${esc(lz.short)}” working on ${esc(FIELDS[state.field].en.toLowerCase())}`)}</p>
+    const climateBox = opts.climate ? `<div class="climate ${vcls}">
+          <p>${T(`Среда для типа «${esc(lz.short)}» в сфере «${esc(FIELDS[field].ru.toLowerCase())}»`, `Climate for the type “${esc(lz.short)}” working on ${esc(FIELDS[field].en.toLowerCase())}`)}</p>
           <b>${pct(cl.c)}<span>/100</span></b>
           <strong>${vtxt}</strong>
           <small>${cl.plus.length ? T('Помогает', 'Helps') + ': ' + cl.plus.map((x) => FACTOR_NAME[x.k][I18N.lang === 'ru' ? 0 : 1]).join(', ') + '. ' : ''}${cl.minus.length ? T('Мешает', 'Hurts') + ': ' + cl.minus.map((x) => FACTOR_NAME[x.k][I18N.lang === 'ru' ? 2 : 3]).join(', ') + '.' : ''}</small>
+        </div>` : '';
+    const spark = sparkline(env.ccsiSeries || []);
+    const sameType = D.orgs.filter((o) => o.iso3 === iso);
+    return `
+      <div class="env-head">
+        <div>
+          <p class="env-kicker">${opts.kicker || T('Среда, в которую вы попадаете', 'The environment you are entering')}</p>
+          <h2>${opts.title || esc(I18N.L(c.name)) + ', 2025'}</h2>
+          <p>${T('Режим по классификации V-Dem', 'Regime, V-Dem classification')}: <b>${REGIMES[I18N.lang][env.regime] || '—'}</b>. ${T('Индекс гражданского общества', 'Core civil society index')}: <b>${fmt2(env.ccsi)}</b> — ${env.ccsiPct >= 0.995 ? T('один из самых высоких в мире', 'among the highest in the world') : T(`выше, чем у ${pct(env.ccsiPct)}% стран`, `higher than ${pct(env.ccsiPct)}% of countries`)}.</p>
         </div>
+        ${climateBox}
       </div>
       <div class="env-trend">
         <div><h3>${T('Тенденция', 'Trend')}</h3><p>${T('Индекс гражданского общества V-Dem, 2000–2025', 'V-Dem core civil society index, 2000–2025')}</p></div>
@@ -510,8 +507,22 @@
           ${model ? `<p class="note"><b>${T('Модель по лекции 14', 'Lecture 14 model')}: ${esc(model[I18N.lang][0])}.</b> ${esc(model[I18N.lang][1])}</p>` : ''}
         </section>
       </div>
-      ${sameType.length ? `<div class="env-real"><h3>${T('Реальные организации этой страны в каталоге', 'Real organizations from this country in the catalog')}</h3><div class="cards row">${sameType.map(H().card).join('')}</div></div>` : ''}
+      ${opts.catalog && sameType.length ? `<div class="env-real"><h3>${T('Реальные организации этой страны в каталоге', 'Real organizations from this country in the catalog')}</h3><div class="cards row">${sameType.map(H().card).join('')}</div></div>` : ''}
       <p class="src-line">${T('Источники', 'Sources')}: <a href="${D.env.meta.vdem.url}" target="_blank" rel="noopener">${esc(D.env.meta.vdem.title)}</a>; <a href="${D.env.meta.gdp.url}" target="_blank" rel="noopener">${esc(D.env.meta.gdp.title)}</a>.</p>`;
+  }
+
+  function drawEnv() {
+    const { D, esc } = H();
+    const el = document.getElementById('env');
+    const go = document.getElementById('go');
+    const html = envHtml(state.iso, state.lens, state.field, { climate: true, catalog: true });
+    if (!html) {
+      const c = D.byIso[state.iso];
+      el.innerHTML = `<div class="empty">${T(`V-Dem не измеряет ${esc(I18N.L(c.name))}, поэтому честно описать среду мы не можем. Выберите другую страну.`, `V-Dem does not cover ${esc(I18N.L(c.name))}, so we cannot describe its environment honestly. Pick another country.`)}</div>`;
+      go.disabled = true; return;
+    }
+    go.disabled = false;
+    el.innerHTML = html;
   }
 
   function sparkline(series) {
@@ -635,5 +646,5 @@
     return out.slice(0, 5);
   }
 
-  global.CreateView = { render, _simulate: simulate, _norm: norm };
+  global.CreateView = { render, envHtml, _simulate: simulate, _norm: norm };
 })(window);

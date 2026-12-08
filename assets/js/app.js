@@ -383,6 +383,39 @@
     </article>`;
   }
 
+
+  /* Reading list from Lecture 14 (sources slides 40–41). The short notes say what each work is about. */
+  const READINGS = {
+    adloff: { s: 'Adloff (2019)', g: 'A', cite: 'Adloff, F. (2019). Civil Society: Theory and Practice. Polity Press.', ru: 'Теории гражданского общества и их применение на практике.', en: 'Theories of civil society and how they apply in practice.' },
+    edwards: { s: 'Edwards (2024)', g: 'A', cite: 'Edwards, M. (Ed.). (2024). The Oxford Handbook of Civil Society (2nd ed.). Oxford University Press.', ru: 'Справочник: подходы к гражданскому обществу, его формы и споры о нём.', en: 'A handbook of approaches to civil society, its forms and debates.' },
+    putnam2000: { s: 'Putnam (2000)', g: 'A', cite: 'Putnam, R. D. (2000). Bowling Alone: The Collapse and Revival of American Community. Simon & Schuster.', ru: 'Спад участия в ассоциациях в США и понятие социального капитала.', en: 'The decline of associational life in the US and the idea of social capital.' },
+    putnam1994: { s: 'Putnam et al. (1994)', g: 'A', cite: 'Putnam, R. D., Leonardi, R., & Nanetti, R. Y. (1994). Making Democracy Work: Civic Traditions in Modern Italy. Princeton University Press.', ru: 'Гражданские традиции и качество региональной власти в Италии.', en: 'Civic traditions and the quality of regional government in Italy.' },
+    tocqueville: { s: 'Tocqueville (1835–1840)', g: 'A', cite: 'Tocqueville, A. de (2000 [1835–1840]). Democracy in America. University of Chicago Press.', ru: 'Добровольные ассоциации как школа демократии.', en: 'Voluntary associations as a school of democracy.' },
+    ekiert: { s: 'Ekiert & Foa (2017)', g: 'B', cite: 'Ekiert, G., & Foa, R. S. (2017). The weakness of post-communist civil society revisited. European Journal of Political Research, 56(1), 3–23.', ru: 'Пересмотр тезиса о слабости посткоммунистического гражданского общества: страны сильно различаются.', en: 'Revisits the claim that post-communist civil society is weak: countries differ a great deal.' },
+    glasius: { s: 'Glasius et al. (2004)', g: 'B', cite: 'Glasius, M., Lewis, D., & Seckinelgin, H. (Eds.). (2004). Exploring Civil Society: Political and Cultural Contexts. Routledge.', ru: 'Гражданское общество в разных политических и культурных контекстах.', en: 'Civil society across political and cultural contexts.' },
+    scholte: { s: 'Scholte (2011)', g: 'B', cite: 'Scholte, J. A. (Ed.). (2011). Building Global Democracy? Civil Society and Accountable Global Governance. Cambridge University Press.', ru: 'Гражданское общество и подотчётность глобального управления.', en: 'Civil society and accountable global governance.' },
+    youngs: { s: 'Youngs (2015)', g: 'B', cite: 'Youngs, R. (2015). The Puzzle of Non-Western Democracy. Carnegie Endowment for International Peace.', ru: 'Демократия и гражданское участие за пределами западной модели.', en: 'Democracy and civic participation beyond the Western template.' },
+    kim: { s: 'Kim & Jeong (2017)', g: 'C', cite: 'Kim, S., & Jeong, J. H. (2017). Historical development of civil society in Korea since 1987. Journal of International and Area Studies, 24(2), 1–14.', ru: 'Развитие гражданского общества Южной Кореи после демократизации 1987 года.', en: 'South Korean civil society after the 1987 democratization.' },
+    willis: { s: 'Willis (2019)', g: 'C', cite: 'Willis, C. N. (2019). Democratization and civil society development through the perspectives of Gramsci and Tocqueville in South Korea and Japan. Asian Journal of Comparative Politics.', ru: 'Южная Корея и Япония через призму Грамши и Токвиля.', en: 'South Korea and Japan through the lenses of Gramsci and Tocqueville.' }
+  };
+  const READ_GROUPS = { A: ['Теоретические основы', 'Theoretical foundations'], B: ['Сравнительный анализ и посткоммунистическое развитие', 'Comparative civil society and post-communist development'], C: ['Гражданское общество в Азии', 'Asian civil society'] };
+  const LENS_READ = { tocqueville: ['tocqueville', 'putnam2000', 'putnam1994'], gramsci: ['willis', 'glasius'], corporatist: ['adloff', 'edwards'], thirdsector: ['edwards', 'putnam2000'], dissident: ['ekiert', 'glasius'], gongo: ['youngs', 'glasius'], movement: ['kim', 'edwards'], transnational: ['scholte'] };
+  const POSTCOMMUNIST = ['ALB', 'BIH', 'BGR', 'HRV', 'CZE', 'EST', 'HUN', 'LVA', 'LTU', 'MNE', 'MKD', 'POL', 'ROU', 'SRB', 'SVK', 'SVN', 'MNG'];
+  function readingsFor(c) {
+    const ids = [];
+    if (c.iso3 === 'USA') ids.push('tocqueville', 'putnam2000');
+    if (c.iso3 === 'ITA') ids.push('putnam1994');
+    if (c.iso3 === 'KOR') ids.push('kim', 'willis');
+    if (c.iso3 === 'JPN') ids.push('willis');
+    if (c.bloc === 'postsoviet' || POSTCOMMUNIST.includes(c.iso3)) ids.push('ekiert');
+    if (!['europe', 'nao'].includes(c.bloc)) ids.push('youngs', 'glasius');
+    ids.push('edwards', 'adloff');
+    return [...new Set(ids)].slice(0, 5);
+  }
+  const readItem = (id) => { const r = READINGS[id]; return `<li><span class="cite">${esc(r.cite)}</span> <small>${esc(r[I18N.lang])}</small></li>`; };
+  const readBlock = (ids, title) => `<div class="readings"><h3>${esc(title || (I18N.lang === 'ru' ? 'Что почитать' : 'Further reading'))}</h3><ul>${ids.map(readItem).join('')}</ul><p class="note">${I18N.lang === 'ru' ? 'Из списка литературы курса (лекция 14).' : 'From the course reading list (Lecture 14).'}</p></div>`;
+  const readAll = () => Object.keys(READ_GROUPS).map((g) => `<h3>${esc(READ_GROUPS[g][I18N.lang === 'ru' ? 0 : 1])}</h3><ul class="readings-list">${Object.keys(READINGS).filter((k) => READINGS[k].g === g).map(readItem).join('')}</ul>`).join('');
+
   function viewCountry(iso) {
     const c = D.byIso[iso];
     if (!c) { location.hash = '#/'; return; }
@@ -392,6 +425,8 @@
     const via = cs && cs.via === 'quoted' ? (I18N.lang === 'ru' ? 'Цифра официального органа, но найдена в пересказе СМИ, НКО или исследователей; первоисточник онлайн не найден.' : 'A figure from an official body, found only as quoted by the media, NGOs or researchers; the original was not found online.')
       : cs && cs.via === 'intergov' ? (I18N.lang === 'ru' ? 'Цифра правительства, приведённая в межправительственном отчёте.' : 'A government figure cited in an intergovernmental report.') : '';
     const partial = (cs && cs.partial) || [];
+    const envInner = window.CreateView ? CreateView.envHtml(iso, null, null, { kicker: I18N.lang === 'ru' ? 'Среда для гражданского общества' : 'The environment for civil society', title: I18N.lang === 'ru' ? 'Показатели 2025 года' : 'Indicators for 2025' }) : null;
+    const envBlock = envInner ? `<section class="env">${envInner}</section>` : `<section class="section" style="padding-bottom:0"><p class="note">${I18N.lang === 'ru' ? 'V-Dem не измеряет эту страну, поэтому показателей среды здесь нет.' : 'V-Dem does not cover this country, so there are no environment indicators here.'}</p></section>`;
     app.innerHTML = `
       <section class="country-hero">
         <div id="shape"></div>
@@ -414,9 +449,11 @@
         ${c.upr ? `<p style="margin-top:1.4rem"><strong>${esc(t('countryUPR'))}:</strong> ${esc(uprStatus(c.upr.status))}. ${['national', 'compilation', 'stakeholders'].filter((k) => c.upr[k]).map((k) => `<a href="https://docs.un.org/en/${esc(c.upr[k])}" target="_blank" rel="noopener">${esc(c.upr[k])}</a>`).join(', ')}</p>` : ''}
         ${cs && cs.series && cs.series.length > 2 ? `<div class="chart-box" style="margin-top:1.6rem;max-width:720px"><h3>${I18N.lang === 'ru' ? 'Динамика официальной цифры' : 'The official figure over time'}</h3><div id="cseries"></div></div>` : ''}
       </section>
-      <section class="section" style="padding-top:0">
+      ${envBlock}
+      <section class="section">
         <div class="section-head"><h2>${esc(t('countryOrgs'))}</h2></div>
         ${orgs.length ? `<div class="cards">${orgs.map(card).join('')}</div>` : `<div class="empty">${esc(t('countryNoOrgs'))} <button class="linkbtn" type="button" id="rnd">${esc(t('ctaRandom'))}</button></div>`}
+        ${readBlock(readingsFor(c))}
       </section>`;
     WorldMap.shape(document.getElementById('shape'), D.topo, c.num);
     if (cs && cs.series && cs.series.length > 2) {
@@ -482,7 +519,7 @@
       <section class="section" style="padding-top:0.6rem">
         <div class="lens-grid">${Object.keys(I18N.LENSES).map((k) => {
           const lz = I18N.LENSES[k]; const e = ex(k);
-          return `<div class="lens-box on${lz.light ? ' light' : ''}" style="background:linear-gradient(160deg, ${lz.c[0]}, ${lz.c[1]})"><h3>${esc(lz[I18N.lang].name)}</h3><p>${esc(lz[I18N.lang].text)}</p>${e.length ? `<p class="ex">${esc(t('theoryExamples'))}: ${e.map((o) => `<a href="#/life/${esc(o.id)}">${esc(L(o.name))}</a>`).join(', ')}</p>` : ''}</div>`;
+          return `<div class="lens-box on${lz.light ? ' light' : ''}" style="background:linear-gradient(160deg, ${lz.c[0]}, ${lz.c[1]})"><h3>${esc(lz[I18N.lang].name)}</h3><p>${esc(lz[I18N.lang].text)}</p>${e.length ? `<p class="ex">${esc(t('theoryExamples'))}: ${e.map((o) => `<a href="#/life/${esc(o.id)}">${esc(L(o.name))}</a>`).join(', ')}</p>` : ''}${(LENS_READ[k] || []).length ? `<p class="ex">${I18N.lang === 'ru' ? 'Читать' : 'Read'}: ${LENS_READ[k].map((id) => esc(READINGS[id].s)).join('; ')}</p>` : ''}</div>`;
         }).join('')}</div>
       </section>
       <section class="band sage">
@@ -491,6 +528,11 @@
           const m = I18N.MODELS[k]; const cs = l14.filter((c) => c.l14 === k);
           return `<div><dt>${esc(m[I18N.lang][0])}</dt><dd>${esc(m[I18N.lang][1])}${cs.length ? `<br><small>${cs.map((c) => `<a href="#/country/${c.iso3}">${esc(L(c.name))}</a>`).join(', ')}</small>` : ''}</dd></div>`;
         }).join('')}</dl>
+      </section>
+      <section class="section readings-all">
+        <h2>${I18N.lang === 'ru' ? 'Литература' : 'Reading list'}</h2>
+        <p class="note">${I18N.lang === 'ru' ? 'Список литературы лекции 14 курса.' : 'The Lecture 14 reading list.'}</p>
+        ${readAll()}
       </section>`;
     window.scrollTo(0, 0);
   }
@@ -557,7 +599,8 @@
     const src = D.world.sources || [];
     app.innerHTML = `<header class="page-head"><h1>${esc(t('aboutTitle'))}</h1></header>
       <section class="prose">${ABOUT[I18N.lang]}
-      ${src.length ? `<h2>${esc(t('lifeSources'))}</h2><ol class="sources">${src.map((s) => `<li>${link(s)}</li>`).join('')}</ol>` : ''}</section>`;
+      ${src.length ? `<h2>${esc(t('lifeSources'))}</h2><ol class="sources">${src.map((s) => `<li>${link(s)}</li>`).join('')}</ol>` : ''}
+      <h2>${I18N.lang === 'ru' ? 'Литература' : 'Reading list'}</h2>${readAll()}</section>`;
     window.scrollTo(0, 0);
   }
 
