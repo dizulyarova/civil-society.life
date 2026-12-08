@@ -244,7 +244,34 @@
    "stakeholders": "A/HRC/WG.6/42/ARG/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 108784,
+   "approx": false,
+   "year": "07.2023",
+   "what": {
+    "ru": "гражданские ассоциации, простые ассоциации и фонды, зарегистрированные как действующие налогоплательщики (AFIP)",
+    "en": "civil associations, simple associations and foundations registered as active taxpayers (AFIP)"
+   },
+   "src": "Comité de Coordinación ALA/CFT/CFP (Argentina), Evaluación del Riesgo de Financiamiento del Terrorismo para el Sector de OSFL en Argentina (2023), Table 4 — data of AFIP's active taxpayer base, July 2023",
+   "url": "https://www.argentina.gob.ar/sites/default/files/esr_ft_osl.pdf",
+   "via": "official",
+   "note": {
+    "ru": "По реестру налогоплательщиков AFIP на 17 мая 2023 года — 92 188 ассоциаций (90 993 гражданские и 1 195 простых ассоциаций) и 16 596 фондов. Отдельно в Национальном реестре культов зарегистрированы 25 782 религиозные организации (август 2023 года); они в общую цифру не входят.",
+    "en": "AFIP's taxpayer register as of 17 May 2023 listed 92,188 associations (90,993 civil and 1,195 simple associations) and 16,596 foundations. Separately, 25,782 religious entities were registered in the National Register of Worship (August 2023); they are not included in the total."
+   },
+   "partial": [
+    {
+     "n": 25782,
+     "what": {
+      "ru": "религиозные организации в Национальном реестре культов",
+      "en": "religious entities in the National Register of Worship"
+     },
+     "year": "08.2023",
+     "src": "Comité de Coordinación ALA/CFT/CFP (Argentina), Evaluación del Riesgo de Financiamiento del Terrorismo para el Sector de OSFL en Argentina (2023), Table 4",
+     "url": "https://www.argentina.gob.ar/sites/default/files/esr_ft_osl.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "ARM",
@@ -405,7 +432,22 @@
    "stakeholders": "A/HRC/WG.6/43/BHS/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 1090,
+   "approx": false,
+   "year": "04.2022",
+   "what": {
+    "ru": "НКО, зарегистрированные по Закону о некоммерческих организациях",
+    "en": "NPOs registered under the Non-Profit Organisations Act"
+   },
+   "src": "CFATF paper of 20 September 2022, as quoted by The Tribune (28 November 2022)",
+   "url": "https://www.tribune242.com/news/2022/nov/28/ngos-cleared-terrorism-high-risks-150m-turnover",
+   "via": "quoted",
+   "note": {
+    "ru": "Цитата из документа CFATF: «по состоянию на апрель 2022 года на Багамах было зарегистрировано в общей сложности 1 090 НКО».",
+    "en": "CFATF wording: “As of April 2022, there were a total of 1,090 registered NPOs in The Bahamas.”"
+   }
+  }
  },
  {
   "iso3": "BHR",
@@ -469,16 +511,20 @@
   },
   "srVisit": null,
   "cso": {
-   "n": null,
+   "n": 71591,
    "approx": false,
-   "year": "03.2024",
+   "year": "04.2026",
    "what": {
-    "ru": "общей цифры по местным НПО не найдено",
-    "en": "no total for local NGOs found"
+    "ru": "добровольные организации социального обеспечения, зарегистрированные Департаментом социальных услуг (из них 60 286 действующих)",
+    "en": "voluntary social welfare agencies registered by the Department of Social Services (60,286 of them active)"
    },
-   "src": "NGO Affairs Bureau",
-   "url": "https://ngoab.portal.gov.bd/sites/default/files/files/ngoab.portal.gov.bd/page/56c73679_86d0_425e_b60b_4576f1b0e75e/2024-04-04-06-33-b7544e2d00887aa54191ba1acf34b9db.pdf",
-   "via": "official",
+   "src": "Minister of Social Welfare, answer in Parliament, reported by United News of Bangladesh",
+   "url": "https://unb.com.bd/category/Bangladesh/60286-voluntary-social-welfare-agencies-operate-in-country-minister/183181",
+   "via": "quoted",
+   "note": {
+    "ru": "Регистрация по Ордонансу 1961 года о добровольных организациях социального обеспечения; 11 305 организаций не действуют. НПО с иностранным финансированием регистрируются отдельно в Бюро по делам НПО.",
+    "en": "Registered under the Voluntary Social Welfare Agencies (Registration and Control) Ordinance 1961; 11,305 are defunct. Foreign-funded NGOs register separately with the NGO Affairs Bureau."
+   },
    "partial": [
     {
      "n": 269,
@@ -554,7 +600,22 @@
    "stakeholders": "A/HRC/WG.6/50/BLR/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 1397,
+   "approx": false,
+   "year": "01.2025",
+   "what": {
+    "ru": "зарегистрированные общественные объединения (плюс 19 профсоюзов)",
+    "en": "registered public associations (plus 19 trade unions)"
+   },
+   "src": "Official website of the President of the Republic of Belarus",
+   "url": "https://president.gov.by/en/belarus/society/public-associations",
+   "via": "official",
+   "note": {
+    "ru": "Без учёта фондов, союзов (ассоциаций) и политических партий. После массовых ликвидаций 2021–2023 годов число объединений резко сократилось.",
+    "en": "Excludes foundations, unions (associations) and political parties. The number fell sharply after the mass liquidations of 2021–2023."
+   }
+  }
  },
  {
   "iso3": "BEL",
@@ -1496,7 +1557,22 @@
    "stakeholders": "A/HRC/WG.6/44/CUB/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 2251,
+   "approx": false,
+   "year": "11.2023",
+   "what": {
+    "ru": "ассоциации, зарегистрированные в соответствии с действующим законодательством",
+    "en": "associations registered under current legislation"
+   },
+   "src": "UN Human Rights Council, Report of the Working Group on the Universal Periodic Review: Cuba, A/HRC/55/17 (20 December 2023), para. 32 — statement by the Cuban delegation",
+   "url": "https://documents.un.org/doc/undoc/gen/g23/253/95/pdf/g2325395.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "Цифру привела кубинская делегация на обзоре 15 ноября 2023 года; реестр (Реестр ассоциаций Министерства юстиции) в документе прямо не назван.",
+    "en": "Figure given by the Cuban delegation at the review on 15 November 2023; the document does not name the register (the Ministry of Justice Register of Associations)."
+   }
+  }
  },
  {
   "iso3": "CYP",
@@ -1520,7 +1596,22 @@
    "stakeholders": "A/HRC/WG.6/46/CYP/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 4929,
+   "approx": false,
+   "year": "12.2018",
+   "what": {
+    "ru": "общества (societies), зарегистрированные по Закону об обществах и учреждениях",
+    "en": "societies registered under the Law on Societies and Institutions"
+   },
+   "src": "MONEYVAL, Mutual Evaluation Report of Cyprus, MONEYVAL(2019)27, Table 2 (registered legal persons as of 31 December 2018)",
+   "url": "https://www.amlc.nl/wp-content/uploads/2022/02/Moneyval-Mutual-Evaluation-Report-Cyprus-2019.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "Кроме того, в таблице 3 указаны 406 учреждений (institutions); в строке «федерации и ассоциации» — 0. Ссылка ведёт на копию отчёта MONEYVAL на сайте нидерландского AMLC.",
+    "en": "Table 3 also lists 406 institutions; the “federations and associations” row shows 0. The link is a copy of the MONEYVAL report hosted by the Dutch AMLC."
+   }
+  }
  },
  {
   "iso3": "CZE",
@@ -1804,7 +1895,22 @@
    "stakeholders": "A/HRC/WG.6/41/ECU/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 66979,
+   "approx": false,
+   "year": "",
+   "what": {
+    "ru": "социальные организации в Единой системе информации о социальных организациях (SUIOS, sociedadcivil.gob.ec)",
+    "en": "social organizations in the Unified Information System of Social Organizations (SUIOS, sociedadcivil.gob.ec)"
+   },
+   "src": "SUIOS registry figure as cited by ICNL Civic Freedom Monitor: Ecuador (page updated 5 May 2026)",
+   "url": "https://www.icnl.org/resources/civic-freedom-monitor/ecuador",
+   "via": "quoted",
+   "note": {
+    "ru": "Дата подсчёта не указана; страница ICNL обновлена 5 мая 2026 года, но цифра может быть более ранней.",
+    "en": "The date of the count is not stated; the ICNL page was updated on 5 May 2026, but the figure may be older."
+   }
+  }
  },
  {
   "iso3": "EGY",
@@ -1935,7 +2041,44 @@
    "stakeholders": "A/HRC/WG.6/52/EST/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 45404,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "некоммерческие объединения (44 727) и фонды (677)",
+    "en": "non-profit associations (44,727) and foundations (677)"
+   },
+   "src": "Statistics Estonia, Economic units (tables ER007/ER041)",
+   "url": "https://stat.ee/en/find-statistics/statistics-theme/economy/economic-units",
+   "via": "official",
+   "note": {
+    "ru": "Сумма двух показателей Департамента статистики Эстонии (статистический профиль экономических единиц); охватывает все некоммерческие объединения и фонды, а не только организации гражданского общества.",
+    "en": "Sum of two Statistics Estonia figures (statistical profile of economic units); covers all non-profit associations and foundations, not only civil society organizations."
+   },
+   "series": [
+    {
+     "y": 2021,
+     "n": 42823
+    },
+    {
+     "y": 2022,
+     "n": 43850
+    },
+    {
+     "y": 2023,
+     "n": 44970
+    },
+    {
+     "y": 2024,
+     "n": 44715
+    },
+    {
+     "y": 2025,
+     "n": 45404
+    }
+   ]
+  }
  },
  {
   "iso3": "SWZ",
@@ -2103,7 +2246,22 @@
    "stakeholders": "A/HRC/WG.6/43/FRA/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 1300000,
+   "approx": true,
+   "year": "2018",
+   "what": {
+    "ru": "действующие ассоциации (170 тыс. с наёмными работниками и 1,1 млн без них)",
+    "en": "active associations (170,000 employers and 1.1 million without employees)"
+   },
+   "src": "INSEE, Insee Première No. 1857 (May 2021)",
+   "url": "https://www.insee.fr/fr/statistiques/5365639",
+   "via": "official",
+   "note": {
+    "ru": "Оценка национального статистического института по обследованию ассоциаций 2018 года; число записей в Национальном реестре ассоциаций (RNA) значительно больше, так как в нём остаются прекратившие деятельность ассоциации. Результаты обследования INSEE 2024 года нами не проверены.",
+    "en": "Estimate by the national statistics institute from its 2018 associations survey; the National Register of Associations (RNA) holds many more records because dormant associations stay on it. Results of INSEE’s 2024 survey were not checked."
+   }
+  }
  },
  {
   "iso3": "GAB",
@@ -2606,16 +2764,20 @@
   },
   "srVisit": null,
   "cso": {
-   "n": null,
-   "approx": false,
-   "year": "2024-25",
+   "n": 500000,
+   "approx": true,
+   "year": "2026",
    "what": {
-    "ru": "общей официальной цифры нет",
-    "en": "no official total"
+    "ru": "НПО, зарегистрированные на портале NGO Darpan («более 5 лакхов»)",
+    "en": "NGOs registered on the NGO Darpan portal (“more than 5 lakh”)"
    },
-   "src": "Press Information Bureau",
-   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026722928801.pdf",
+   "src": "NITI Aayog, Annual Report 2025–26 (Voluntary Action Cell)",
+   "url": "https://niti.gov.in/sites/default/files/2026-05/Annual%20Report%20of%20NITI%20Aayog%202025-26%20%28English%29.pdf",
    "via": "official",
+   "note": {
+    "ru": "Регистрация на портале обязательна лишь для получателей государственных грантов, поэтому это не полный реестр всех обществ, трастов и некоммерческих компаний Индии.",
+    "en": "Sign-up is required mainly for organizations seeking government grants, so this is not a complete register of all Indian societies, trusts and non-profit companies."
+   },
    "partial": [
     {
      "n": 16200,
@@ -2799,7 +2961,22 @@
    "stakeholders": "A/HRC/WG.6/43/ISR/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 40000,
+   "approx": true,
+   "year": "2018",
+   "what": {
+    "ru": "зарегистрированные общественные объединения (амутот)",
+    "en": "registered public associations (amutot)"
+   },
+   "src": "FATF, Mutual Evaluation Report of Israel (December 2018), Table 4 — data of the Israel Corporations Authority and the Israel Tax Authority",
+   "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/MER-Israel-2018.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "В той же таблице — 1 200 благотворительных (общественно полезных) компаний. Дата, на которую дана цифра, в таблице не указана; отчёт принят в декабре 2018 года.",
+    "en": "The same table lists 1,200 charitable (public benefit) companies. The table gives no as-of date; the report was adopted in December 2018."
+   }
+  }
  },
  {
   "iso3": "ITA",
@@ -2858,7 +3035,22 @@
    "stakeholders": "A/HRC/WG.6/50/JAM/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 1200,
+   "approx": true,
+   "year": "12.2023",
+   "what": {
+    "ru": "более 1 200 организаций, зарегистрированных в Департаменте кооперативов и дружеских обществ (регистратор благотворительных организаций)",
+    "en": "more than 1,200 bodies registered with the Department of Co-operatives and Friendly Societies (charity registrar)"
+   },
+   "src": "Department of Co-operatives and Friendly Societies risk assessment, as reported by The Gleaner (24 December 2023)",
+   "url": "https://past.jamaica-gleaner.com/article/business/20231224/charity-registration-all",
+   "via": "quoted",
+   "note": {
+    "ru": "Из них около 40 признаны «группой риска». Газета не уточняет, все ли эти организации — благотворительные. Новых регистраций было 198 в 2016 году, 116 в 2020-м и 91 в 2021-м.",
+    "en": "About 40 of them were deemed “at risk”. The article does not say whether all these bodies are charities. New registrations numbered 198 in 2016, 116 in 2020 and 91 in 2021."
+   }
+  }
  },
  {
   "iso3": "JPN",
@@ -3497,7 +3689,44 @@
    "stakeholders": "A/HRC/WG.6/43/LIE/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "12.2025",
+   "what": {
+    "ru": "только объединения (Vereine) и фонды, внесённые в торговый реестр",
+    "en": "only associations (Vereine) and foundations entered in the commercial register"
+   },
+   "src": "Government of Liechtenstein, Rechenschaftsbericht 2025 (commercial register statistics)",
+   "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-justiz/handelsregister/pdf-allgemein/handelsregister-statistik.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Общего числа организаций гражданского общества нет. Кроме внесённых в реестр, есть 7 145 не внесённых фондов (31.12.2025), в основном частных; они не учтены.",
+    "en": "No total of civil society organizations exists. Besides the registered ones there are 7,145 non-registered foundations (31.12.2025), mostly private; they are not counted here."
+   },
+   "partial": [
+    {
+     "n": 356,
+     "what": {
+      "ru": "объединения (Vereine) в торговом реестре (348 на 31.12.2024)",
+      "en": "associations (Vereine) in the commercial register (348 on 31.12.2024)"
+     },
+     "year": "12.2025",
+     "src": "Rechenschaftsbericht 2025, commercial register statistics",
+     "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-justiz/handelsregister/pdf-allgemein/handelsregister-statistik.pdf"
+    },
+    {
+     "n": 1791,
+     "what": {
+      "ru": "внесённые в реестр фонды (1 780 на 31.12.2024)",
+      "en": "registered foundations (1,780 on 31.12.2024)"
+     },
+     "year": "12.2025",
+     "src": "Rechenschaftsbericht 2025, commercial register statistics",
+     "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-justiz/handelsregister/pdf-allgemein/handelsregister-statistik.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "LTU",
@@ -3584,7 +3813,64 @@
    "stakeholders": "A/HRC/WG.6/48/MDG/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2017",
+   "what": {
+    "ru": "общей цифры нет: оценщики ESAAMLG не смогли получить точных данных о числе ассоциаций",
+    "en": "no total: ESAAMLG assessors could not obtain accurate data on the number of associations"
+   },
+   "src": "ESAAMLG, Mutual Evaluation Report of Madagascar (September 2018), Chapter 1",
+   "url": "https://www.esaamlg.org/reports/Madagascar%20MER.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "Цифры относятся ко времени выездной миссии (30 января – 8 февраля 2017 года); реестр-источник в отчёте не назван.",
+    "en": "Figures refer to the on-site visit (30 January – 8 February 2017); the report does not name the registry they come from."
+   },
+   "partial": [
+    {
+     "n": 700,
+     "what": {
+      "ru": "около 700 разрешённых неправительственных организаций (НПО)",
+      "en": "about 700 authorised non-governmental organisations (NGOs)"
+     },
+     "year": "2017",
+     "src": "ESAAMLG, Mutual Evaluation Report of Madagascar (September 2018), Chapter 1",
+     "url": "https://www.esaamlg.org/reports/Madagascar%20MER.pdf"
+    },
+    {
+     "n": 359,
+     "what": {
+      "ru": "иностранные ассоциации",
+      "en": "foreign associations"
+     },
+     "year": "2017",
+     "src": "ESAAMLG, Mutual Evaluation Report of Madagascar (September 2018), Chapter 1",
+     "url": "https://www.esaamlg.org/reports/Madagascar%20MER.pdf"
+    },
+    {
+     "n": 285,
+     "what": {
+      "ru": "культурные ассоциации",
+      "en": "cultural associations"
+     },
+     "year": "2017",
+     "src": "ESAAMLG, Mutual Evaluation Report of Madagascar (September 2018), Chapter 1",
+     "url": "https://www.esaamlg.org/reports/Madagascar%20MER.pdf"
+    },
+    {
+     "n": 8,
+     "what": {
+      "ru": "фонды",
+      "en": "foundations"
+     },
+     "year": "2017",
+     "src": "ESAAMLG, Mutual Evaluation Report of Madagascar (September 2018), Chapter 1",
+     "url": "https://www.esaamlg.org/reports/Madagascar%20MER.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "MWI",
@@ -3643,7 +3929,22 @@
    "stakeholders": "A/HRC/WG.6/45/MYS/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 95694,
+   "approx": false,
+   "year": "05.2024",
+   "what": {
+    "ru": "зарегистрированные НПО без учёта политических (85 023 головные организации и 10 671 отделение)",
+    "en": "registered NGOs excluding political ones (85,023 main organizations and 10,671 branches)"
+   },
+   "src": "Registry of Societies (Federal Territories registrar Mohammad Akhir Abdul Rahman), quoted by New Straits Times",
+   "url": "https://www.nst.com.my/amp/news/nation/2024/05/1055959/95694-ngos-registered-malaysia-excluding-political-ngos",
+   "via": "quoted",
+   "note": {
+    "ru": "Дата отсчёта в статье не указана; дата взята из адреса публикации (май 2024). По словам генерального директора ROS, в 2019–2026 годах регистрация была аннулирована у 21 013 организаций.",
+    "en": "The article gives no reference date; the date is taken from the article URL (May 2024). The ROS director-general said 21,013 organizations had their registration revoked in 2019–2026."
+   }
+  }
  },
  {
   "iso3": "MDV",
@@ -3817,7 +4118,22 @@
    "stakeholders": "A/HRC/WG.6/45/MUS/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 9978,
+   "approx": false,
+   "year": "12.2025",
+   "what": {
+    "ru": "ассоциации, зарегистрированные у Регистратора ассоциаций",
+    "en": "associations registered with the Registrar of Associations"
+   },
+   "src": "Ministry of Financial Services and Economic Planning, Second Terrorist Financing Risk Assessment of NPOs – Public Report (February 2026), Table 6",
+   "url": "https://www.bom.mu/sites/default/files/Second%20Terrorist%20Financing%20Risk%20Assessment%20of%20NPOs%20-%20Public%20Report.pdf",
+   "via": "official",
+   "note": {
+    "ru": "По тому же отчёту определению НКО ФАТФ отвечают 10 207 организаций: 9 396 ассоциаций, 331 вакф, 199 благотворительных фондов, 198 компаний с ответственностью, ограниченной гарантией, и 83 благотворительных траста. Всего зарегистрировано 539 вакфов, 199 благотворительных фондов, 353 компании с гарантией и 83 благотворительных траста. Данные на декабрь 2025 года (вакфы — ноябрь 2025 года, трасты — апрель 2025 года).",
+    "en": "The same report counts 10,207 entities meeting the FATF definition of an NPO: 9,396 associations, 331 waqfs, 199 charitable foundations, 198 companies limited by guarantee and 83 charitable trusts. In total 539 waqfs, 199 charitable foundations, 353 companies limited by guarantee and 83 charitable trusts are registered. Data as of December 2025 (waqfs November 2025, charitable trusts April 2025)."
+   }
+  }
  },
  {
   "iso3": "MEX",
@@ -4036,7 +4352,44 @@
    "stakeholders": "A/HRC/WG.6/41/MAR/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 116836,
+   "approx": false,
+   "year": "2014",
+   "what": {
+    "ru": "ассоциации по данным Министерства внутренних дел (документ «Le tissu associatif au Maroc»)",
+    "en": "associations according to the Ministry of the Interior (document “Le tissu associatif au Maroc”)"
+   },
+   "src": "Ministry of the Interior, “Le tissu associatif au Maroc”, as reported by Le Matin (28 December 2014)",
+   "url": "https://lematin.ma/journal/2014/l-etude-confirme-la-dynamique-insufflee-aux-ong-locales_le-ministere-de-l-interieur-dresse-la-cartographie-du-tissu-associatif/214799.html",
+   "via": "quoted",
+   "note": {
+    "ru": "По данным министерства, число ассоциаций выросло примерно с 4 000 в начале 1990-х годов. Более поздняя цифра — правительственная оценка около 220 000 ассоциаций (апрель 2020 года, по ICNL) — не основана на реестре. Статус общественной пользы имеют 257 ассоциаций (генеральный секретарь правительства, 5 ноября 2025 года); более 17 000 ассоциаций получили государственное финансирование в 2024 году.",
+    "en": "According to the ministry, the number of associations rose from about 4,000 in the early 1990s. A later figure — a government estimate of about 220,000 associations (April 2020, per ICNL) — is not register-based. 257 associations hold public-utility status (Secretary General of the Government, 5 November 2025); more than 17,000 associations received public funding in 2024."
+   },
+   "partial": [
+    {
+     "n": 257,
+     "what": {
+      "ru": "ассоциации, признанные общественно полезными",
+      "en": "associations recognised as being of public utility"
+     },
+     "year": "11.2025",
+     "src": "Secretary General of the Government Mohamed Hajoui, budget presentation to Parliament, 5 November 2025, as reported by Le Matin",
+     "url": "https://lematin.ma/nation/le-sgg-repense-sa-gouvernance-des-associations-et-des-professions-liberales/312091"
+    },
+    {
+     "n": 17000,
+     "what": {
+      "ru": "более 17 000 ассоциаций, получивших государственное финансирование в 2024 году",
+      "en": "more than 17,000 associations that received public funding in 2024"
+     },
+     "year": "2024",
+     "src": "Annual report on State–association partnership 2024 (ministry in charge of relations with Parliament), as reported by Hespress FR (April 2026)",
+     "url": "https://fr.hespress.com/470596-le-financement-public-des-associations-a-plus-de-56-mmdh-en-2024.html"
+    }
+   ]
+  }
  },
  {
   "iso3": "MOZ",
@@ -4458,7 +4811,22 @@
    "stakeholders": "A/HRC/WG.6/47/NOR/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 73024,
+   "approx": false,
+   "year": "12.2026",
+   "what": {
+    "ru": "организации, зарегистрированные в Реестре добровольных организаций (Frivillighetsregisteret)",
+    "en": "organizations registered in the Register of Non-Profit Organisations (Frivillighetsregisteret)"
+   },
+   "src": "Brønnøysund Register Centre, open Central Coordinating Register API (filter registrertIFrivillighetsregisteret=true)",
+   "url": "https://data.brreg.no/enhetsregisteret/api/enheter?registrertIFrivillighetsregisteret=true&size=1",
+   "via": "official",
+   "note": {
+    "ru": "Число получено нами напрямую из официального открытого API Брённёйсундского регистрационного центра (поле totalElements) в декабре 2026 года; для сравнения, без фильтра API возвращает 1 181 884 единицы Центрального реестра. Регистрация в Frivillighetsregisteret добровольна, поэтому многие мелкие объединения в нём не значатся.",
+    "en": "Count read by us directly from the Brønnøysund Register Centre's official open API (totalElements) in December 2026; for comparison, the same API without the filter returns 1,181,884 units of the Central Coordinating Register. Registration in Frivillighetsregisteret is voluntary, so many small associations are not in it."
+   }
+  }
  },
  {
   "iso3": "OMN",
@@ -4624,7 +4992,30 @@
    "stakeholders": "A/HRC/WG.6/52/PRY/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "2021",
+   "what": {
+    "ru": "общей цифры нет; известно лишь число НКО — субъектов обязательной отчётности по ПОД/ФТ",
+    "en": "no total; only the number of NPOs that are AML/CFT reporting entities is known"
+   },
+   "src": "GAFILAT, Informe de Evaluación Mutua de Paraguay (2022), para. 94",
+   "url": "https://www.pj.gov.py/descargar/ID1-148_informe_de_evaluacion_mutua_de_paraguay_2022.pdf",
+   "via": "intergov",
+   "partial": [
+    {
+     "n": 4848,
+     "what": {
+      "ru": "НКО в числе субъектов обязательной отчётности по ПОД/ФТ",
+      "en": "NPOs among AML/CFT reporting entities (sujetos obligados)"
+     },
+     "year": "2021",
+     "src": "GAFILAT, Informe de Evaluación Mutua de Paraguay (2022), para. 94 (on-site visit Aug–Sep 2021)",
+     "url": "https://www.pj.gov.py/descargar/ID1-148_informe_de_evaluacion_mutua_de_paraguay_2022.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "PER",
@@ -4649,26 +5040,40 @@
   },
   "srVisit": "May 2023 (Voule) — A/HRC/56/50/Add.1",
   "cso": {
-   "n": null,
+   "n": 39219,
    "approx": false,
-   "year": "30.04.2024",
+   "year": "2020",
    "what": {
-    "ru": "общей цифры по ассоциациям и фондам нет",
-    "en": "no total for associations and foundations"
+    "ru": "действующие некоммерческие организации по реестру налоговой службы SUNAT",
+    "en": "active non-profit organisations in the SUNAT tax register"
    },
-   "src": "APCI",
-   "url": "https://www.congreso.gob.pe/Docs/comisiones2023/RREE/files/ppt_apci.pdf",
+   "src": "SBS / UIF-Perú, Evaluación Sectorial de Exposición a los Riesgos de LA/FT del Sector de las OSFL en el Perú (2022), section 7.2.1",
+   "url": "https://fatfplatform.org/assets/ESR-Sector-OSFL-2022.pdf",
    "via": "official",
+   "note": {
+    "ru": "В реестре SUNARP зарегистрировано более 300 000 НКО, но сведения о прекращении деятельности не обновляются. APCI в 2020 году учитывало 2 549 действующих организаций (1 554 НПО развития, 168 иностранных НПО и 827 частных учреждений, получающих помощь), CONSUF — 238 действующих фондов. Документ размещён на платформе fatfplatform.org.",
+    "en": "SUNARP lists more than 300,000 registered NPOs, but it is not updated when they cease to operate. In 2020 APCI recorded 2,549 active entities (1,554 development NGOs, 168 foreign NGOs and 827 private aid-receiving institutions) and CONSUF 238 active foundations. The document is hosted on fatfplatform.org."
+   },
    "partial": [
     {
-     "n": 1873,
+     "n": 2549,
      "what": {
-      "ru": "перуанские НПО развития в реестре агентства международного сотрудничества (плюс 176 иностранных НПО и 1 009 получателей пожертвований)",
-      "en": "Peruvian development NGOs in the international cooperation agency’s register (plus 176 foreign NGOs and 1,009 donation recipients)"
+      "ru": "организации в реестрах APCI (НПО развития, иностранные НПО, частные учреждения-получатели помощи)",
+      "en": "entities in APCI registers (development NGOs, foreign NGOs, private aid-receiving institutions)"
      },
-     "year": "30.04.2024",
-     "src": "Peruvian Agency for International Cooperation (APCI), presentation to Congress",
-     "url": "https://www.congreso.gob.pe/Docs/comisiones2023/RREE/files/ppt_apci.pdf"
+     "year": "2020",
+     "src": "SBS / UIF-Perú, Evaluación Sectorial de Exposición a los Riesgos de LA/FT del Sector de las OSFL en el Perú (2022), section 7.2.1",
+     "url": "https://fatfplatform.org/assets/ESR-Sector-OSFL-2022.pdf"
+    },
+    {
+     "n": 238,
+     "what": {
+      "ru": "действующие фонды в реестре CONSUF",
+      "en": "active foundations in the CONSUF register"
+     },
+     "year": "2020",
+     "src": "SBS / UIF-Perú, Evaluación Sectorial de Exposición a los Riesgos de LA/FT del Sector de las OSFL en el Perú (2022), section 7.2.1",
+     "url": "https://fatfplatform.org/assets/ESR-Sector-OSFL-2022.pdf"
     }
    ]
   }
@@ -4695,7 +5100,22 @@
    "stakeholders": "A/HRC/WG.6/41/PHL/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 172088,
+   "approx": false,
+   "year": "05.2023",
+   "what": {
+    "ru": "действующие некоммерческие корпорации без акционерного капитала (non-stock), зарегистрированные в SEC",
+    "en": "active non-stock corporations registered with the SEC"
+   },
+   "src": "Securities and Exchange Commission, Cumulative Number of Registered Firms as of 31 December 2022 (active firms as of 4 May 2023, preliminary)",
+   "url": "https://www.sec.gov.ph/wp-content/uploads/2023/06/2023_Cumulative-Number-of-Registered-Firms-as-of-31-December-2022.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Предварительные данные на 4 мая 2023 года. Non-stock корпорации включают не только НКО, но и, например, ассоциации домовладельцев, религиозные и образовательные организации.",
+    "en": "Preliminary data as of 4 May 2023. Non-stock corporations include not only NGOs but also, e.g., homeowners’ associations, religious and educational bodies."
+   }
+  }
  },
  {
   "iso3": "POL",
@@ -4820,7 +5240,52 @@
    "stakeholders": "A/HRC/WG.6/42/KOR/3"
   },
   "srVisit": "2016 (Kiai)",
-  "cso": null
+  "cso": {
+   "n": 15458,
+   "approx": false,
+   "year": "12.2021",
+   "what": {
+    "ru": "зарегистрированные некоммерческие частные организации (1 733 — в центральных ведомствах, 13 725 — в провинциях и городах)",
+    "en": "registered non-profit private organizations (1,733 with central agencies, 13,725 with provinces and metropolitan cities)"
+   },
+   "src": "Ministry of the Interior and Safety, via e-National Index (index.go.kr), indicator 2856",
+   "url": "https://www.index.go.kr/potal/main/EachDtlPageDetail.do?idx_cd=2856",
+   "via": "official",
+   "note": {
+    "ru": "Учитываются только организации, зарегистрированные по Закону о поддержке некоммерческих частных организаций (не все НКО). По данным индикатора, число менялось так: 2022 +0,7 %, 2023 −10,8 % (исключение организаций по итогам общенациональной проверки), 2024 +0,3 %, 2025 +0,6 %; абсолютные значения после 2021 года нами не проверены.",
+    "en": "Counts only organizations registered under the Non-Profit Private Organizations Support Act (not all non-profits). The indicator reports annual change of +0.7% (2022), −10.8% (2023, deregistrations after a nationwide check), +0.3% (2024) and +0.6% (2025); absolute values after 2021 were not verified."
+   },
+   "series": [
+    {
+     "y": 2015,
+     "n": 12894
+    },
+    {
+     "y": 2016,
+     "n": 13464
+    },
+    {
+     "y": 2017,
+     "n": 13933
+    },
+    {
+     "y": 2018,
+     "n": 14275
+    },
+    {
+     "y": 2019,
+     "n": 14699
+    },
+    {
+     "y": 2020,
+     "n": 15051
+    },
+    {
+     "y": 2021,
+     "n": 15458
+    }
+   ]
+  }
  },
  {
   "iso3": "MDA",
@@ -4844,7 +5309,34 @@
    "stakeholders": "A/HRC/WG.6/40/MDA/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "12.2026",
+   "what": {
+    "ru": "только некоммерческие организации со статусом общественной пользы",
+    "en": "only non-commercial organizations with public utility status"
+   },
+   "src": "Public Services Agency of Moldova (asp.gov.md), list of non-commercial organizations with public utility status as of 07.12.2026",
+   "url": "https://www.asp.gov.md/sites/default/files/date-deschise/lista-on/ListaON.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Общего числа зарегистрированных некоммерческих организаций в открытых источниках Агентства публичных услуг мы не нашли.",
+    "en": "We found no total of registered non-commercial organizations in the Public Services Agency’s open sources."
+   },
+   "partial": [
+    {
+     "n": 170,
+     "what": {
+      "ru": "организации со статусом общественной пользы (по номеру последней строки списка)",
+      "en": "organizations with public utility status (last row number of the list)"
+     },
+     "year": "12.2026",
+     "src": "Public Services Agency, Lista organizaţiilor necomerciale cu statut de utilitate publică (07.12.2026)",
+     "url": "https://www.asp.gov.md/sites/default/files/date-deschise/lista-on/ListaON.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "ROU",
@@ -4868,7 +5360,22 @@
    "stakeholders": "A/HRC/WG.6/43/ROU/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 130247,
+   "approx": false,
+   "year": "09.2026",
+   "what": {
+    "ru": "организации со статусом «зарегистрирована» в Национальном реестре НПО Минюста (всего за всё время внесено 141 204)",
+    "en": "organizations with “registered” status in the Ministry of Justice National NGO Register (141,204 ever entered)"
+   },
+   "src": "Ministry of Justice National NGO Register portal, figures reported by InfoCons",
+   "url": "https://infocons.ro/infocons-141-204-ong-uri-in-registrul-national-al-ong-urilor-lansat-online-de-ministerul-justitiei/",
+   "via": "quoted",
+   "note": {
+    "ru": "121 281 ассоциация, 18 084 фонда, 1 559 федераций; 6 627 исключены, 2 357 в ликвидации, 1 973 распущены. Портал реестра запущен 11 сентября 2026 года; данные опубликованы потребительской НПО InfoCons, а не самим министерством.",
+    "en": "121,281 associations, 18,084 foundations, 1,559 federations; 6,627 struck off, 2,357 in liquidation, 1,973 dissolved. The register portal opened on 11 September 2026; figures were published by the consumer NGO InfoCons, not by the ministry itself."
+   }
+  }
  },
  {
   "iso3": "RUS",
@@ -4943,7 +5450,44 @@
    "stakeholders": "A/HRC/WG.6/51/RWA/3"
   },
   "srVisit": "2014 (Kiai)",
-  "cso": null
+  "cso": {
+   "n": 1487,
+   "approx": false,
+   "year": "2025",
+   "what": {
+    "ru": "местные (национальные) НПО, выявленные Советом по управлению Руанды (RGB)",
+    "en": "local (national) NGOs identified by the Rwanda Governance Board (RGB)"
+   },
+   "src": "Rwanda Governance Board, 2025 assessment, as reported by KT Press (November 2026)",
+   "url": "https://ktpress.rw/2026/11/international-ngos-in-rwanda-receive-over-us230-million-annually-is-the-impact-visible",
+   "via": "quoted",
+   "note": {
+    "ru": "Та же оценка RGB насчитала 226 международных НПО и 76 фондов; данных о религиозных организациях за 2025 год в статье нет. По данным RGB на июнь 2021 года (приводит ICNL), были зарегистрированы 2 085 национальных НПО, 206 международных НПО, 576 религиозных организаций и 5 фондов.",
+    "en": "The same RGB assessment counted 226 international NGOs and 76 foundations; the article gives no 2025 figure for faith-based organisations. RGB data for June 2021 (cited by ICNL) listed 2,085 registered national NGOs, 206 international NGOs, 576 faith-based organisations and 5 foundations."
+   },
+   "partial": [
+    {
+     "n": 226,
+     "what": {
+      "ru": "международные НПО",
+      "en": "international NGOs"
+     },
+     "year": "2025",
+     "src": "Rwanda Governance Board, 2025 assessment, as reported by KT Press",
+     "url": "https://ktpress.rw/2026/11/international-ngos-in-rwanda-receive-over-us230-million-annually-is-the-impact-visible"
+    },
+    {
+     "n": 576,
+     "what": {
+      "ru": "зарегистрированные религиозные организации",
+      "en": "registered faith-based organisations"
+     },
+     "year": "06.2021",
+     "src": "Rwanda Governance Board data, as cited by ICNL Civic Freedom Monitor: Rwanda",
+     "url": "https://www.icnl.org/resources/civic-freedom-monitor/rwanda"
+    }
+   ]
+  }
  },
  {
   "iso3": "KNA",
@@ -5328,7 +5872,54 @@
    "stakeholders": "A/HRC/WG.6/46/SVK/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": null,
+   "approx": false,
+   "year": "12.2018",
+   "what": {
+    "ru": "только фонды, неинвестиционные фонды и некоммерческие организации, оказывающие общеполезные услуги",
+    "en": "foundations, non-investment funds and public-benefit non-profit organizations only"
+   },
+   "src": "MONEYVAL, 5th round Mutual Evaluation Report of the Slovak Republic (2020), Table 5",
+   "url": "https://www.minv.sk/swift_data/source/policia/fsj_biro/moneyval/MONEYVAL(2020)21_5th Round_MER Slovakia.pdf.pdf",
+   "via": "intergov",
+   "note": {
+    "ru": "Общего числа нет: гражданские объединения (občianske združenia) — самая многочисленная форма — в таблице не учтены, а сводной статистики Реестра неправительственных некоммерческих организаций (с 2021 года) мы не нашли.",
+    "en": "No total: civic associations (občianske združenia), the most numerous form, are not in the table, and we found no summary statistics for the Register of Non-Governmental Non-Profit Organisations (since 2021)."
+   },
+   "partial": [
+    {
+     "n": 1454,
+     "what": {
+      "ru": "фонды",
+      "en": "foundations"
+     },
+     "year": "12.2018",
+     "src": "MONEYVAL MER Slovakia 2020, Table 5",
+     "url": "https://www.minv.sk/swift_data/source/policia/fsj_biro/moneyval/MONEYVAL(2020)21_5th Round_MER Slovakia.pdf.pdf"
+    },
+    {
+     "n": 584,
+     "what": {
+      "ru": "неинвестиционные фонды",
+      "en": "non-investment funds"
+     },
+     "year": "12.2018",
+     "src": "MONEYVAL MER Slovakia 2020, Table 5",
+     "url": "https://www.minv.sk/swift_data/source/policia/fsj_biro/moneyval/MONEYVAL(2020)21_5th Round_MER Slovakia.pdf.pdf"
+    },
+    {
+     "n": 3250,
+     "what": {
+      "ru": "некоммерческие организации, оказывающие общеполезные услуги",
+      "en": "non-profit organizations providing generally beneficial services"
+     },
+     "year": "12.2018",
+     "src": "MONEYVAL MER Slovakia 2020, Table 5",
+     "url": "https://www.minv.sk/swift_data/source/policia/fsj_biro/moneyval/MONEYVAL(2020)21_5th Round_MER Slovakia.pdf.pdf"
+    }
+   ]
+  }
  },
  {
   "iso3": "SVN",
@@ -5795,7 +6386,22 @@
    "stakeholders": "A/HRC/WG.6/53/THA/3"
   },
   "srVisit": null,
-  "cso": null
+  "cso": {
+   "n": 76685,
+   "approx": false,
+   "year": "2013",
+   "what": {
+    "ru": "частные некоммерческие организации (в том числе 44 398 религиозных и 24 090 организаций социальной помощи)",
+    "en": "private non-profit organizations (including 44,398 religious organizations and 24,090 social welfare organizations)"
+   },
+   "src": "National Statistical Office of Thailand, The 2013 Non-Profit Organization Survey (published 2014), Table 1",
+   "url": "https://catalogapi.nso.go.th/api/doc/department/D10/SD10_04/SD10_04_120_3.pdf",
+   "via": "official",
+   "note": {
+    "ru": "Обследование проведено в мае–июле 2013 года (данные за 2012 год). Кроме религиозных организаций и организаций социальной помощи, учтены 3 405 похоронных ассоциаций взаимопомощи, 2 123 торговые ассоциации и палаты, 1 748 объединений работодателей и профсоюзов, 763 образовательные организации, 83 иностранные организации и 57 политических партий. Более свежих официальных данных мы не нашли.",
+    "en": "Survey conducted in May–July 2013 (data for 2012). Besides religious and social welfare bodies it counts 3,405 cremation welfare associations, 2,123 trade associations and chambers, 1,748 employer associations and trade unions, 763 education organizations, 83 foreign organizations and 57 political parties. We found no more recent official figure."
+   }
+  }
  },
  {
   "iso3": "TLS",
