@@ -371,7 +371,7 @@
     app.innerHTML = `
       <header class="page-head create-head">
         <h1>${T('Создайте своё гражданское общество', 'Create your own civil society')}</h1>
-        <p>${T('Выберите страну, тип организации, дело, деньги и стратегию. Сначала вы увидите реальную среду страны по факторам из лекции 14, затем проживёте десять лет жизни организации — с 2027 по 2036 год.', 'Choose a country, a type of organization, a cause, money and a strategy. First you see the country’s real environment through the factors from Lecture 14, then you live ten years of the organization’s life, from 2027 to 2036.')}</p>
+        <p>${T('Выберите страну, тип организации, дело, деньги и стратегию. Сначала вы увидите реальную среду страны, затем проживёте десять лет жизни организации — с 2027 по 2036 год.', 'Choose a country, a type of organization, a cause, money and a strategy. First you see the country’s real environment, then you live ten years of the organization’s life, from 2027 to 2036.')}</p>
       </header>
       <form class="builder" id="builder" onsubmit="return false">
         <fieldset class="step">
