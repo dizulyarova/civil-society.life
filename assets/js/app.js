@@ -5,7 +5,7 @@
 (function () {
   const { t, L } = I18N;
   const app = document.getElementById('app');
-  const D = { countries: [], byIso: {}, byNum: {}, orgs: [], byId: {}, world: {}, topo: null };
+  const D = { countries: [], byIso: {}, byNum: {}, orgs: [], byId: {}, world: {}, topo: null, env: { countries: {}, meta: {} } };
   let bornFromRoll = null; // id of the org the roll landed on, to greet the reader
   const catalogState = { q: '', region: '', lens: '', era: '', status: '', sort: 'year' };
 
@@ -83,8 +83,9 @@
             <p class="lead">${esc(t('heroLead'))}</p>
             <div class="cta">
               <button class="btn btn-main" type="button" id="go-random">${esc(t('ctaRandom'))}</button>
-              <a class="btn btn-ghost" href="#map-section" id="go-map">${esc(t('ctaCountry'))}</a>
+              <a class="btn btn-ghost" href="#/create/KAZ">${esc(t('ctaCreate'))}</a>
             </div>
+            <p class="hero-or"><a href="#map-section" id="go-map">${esc(t('ctaCountry'))}</a></p>
             <p class="hero-foot">${esc(t('heroFootnote'))}</p>
           </div>
         </div>
@@ -93,9 +94,9 @@
       <section class="map-wrap" id="map-section" aria-labelledby="map-title">
         <div class="map-head">
           <h2 id="map-title">${esc(t('mapTitle'))}</h2>
-          <label class="sr" for="country-select">${esc(t('ctaCountry'))}</label>
+          <label class="sr" for="country-select">${esc(t('mapSelect'))}</label>
           <select id="country-select" class="country-select">
-            <option value="">${esc(t('ctaCountry'))}…</option>
+            <option value="">${esc(t('mapSelect'))}…</option>
             ${D.countries.slice().sort((a, b) => L(a.name).localeCompare(L(b.name), I18N.lang)).map((c) => `<option value="${c.iso3}">${esc(L(c.name))}${c.cso && c.cso.n != null ? ` — ${I18N.num(c.cso.n)}` : ''}</option>`).join('')}
           </select>
         </div>
@@ -296,6 +297,7 @@
         <div class="life-actions">
           <button class="btn btn-main" type="button" id="again">${esc(t('rollAgain'))}</button>
           ${c ? `<a class="btn btn-ghost" href="#/country/${c.iso3}">${esc(L(c.name))}</a>` : ''}
+          ${c ? `<a class="btn btn-ghost" href="#/create/${c.iso3}?lens=${esc((o.lens || [])[0] || 'tocqueville')}">${esc(t('ctaCreateSimilar'))}</a>` : ''}
         </div>
         <div class="life-crowd">${Faces.crowd(o.id, nFaces).join('')}</div>
         <p class="life-crowd-note">${per ? `${esc(t('peopleNote'))} ${I18N.num(per)} ${esc(t('peopleNote2'))}` : ''}</p>
@@ -403,6 +405,7 @@
             <p class="what">${esc(L(cs.what))}${cs.year ? `, ${esc(cs.year)}` : ''}</p>
             <small>${esc(t('countrySource'))}: ${cs.url ? `<a href="${esc(cs.url)}" target="_blank" rel="noopener">${esc(cs.src || cs.url)}</a>` : esc(cs.src || '')}${L(cs.note) ? `. ${esc(L(cs.note))}` : ''}${via ? ` ${esc(via)}` : ''}</small>`
           : `<p class="none">${esc(t('countryNoOfficial'))}</p><small>${esc(t('countryNoOfficialText'))}</small>`}
+          <p style="margin-top:1.2rem"><a class="btn btn-main" href="#/create/${c.iso3}">${esc(t('ctaCreateHere'))}</a></p>
           ${partial.length ? `<div style="margin-top:1rem"><p class="what">${I18N.lang === 'ru' ? 'Частичные официальные цифры (не вся страна или не все виды организаций):' : 'Partial official figures (not the whole country or not all kinds of organization):'}</p>${partial.map((p) => `<small style="display:block">${I18N.num(p.n)}: ${esc(L(p.what))}${p.year ? `, ${esc(p.year)}` : ''}. ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src || p.url)}</a>` : esc(p.src || '')}</small>`).join('')}</div>` : ''}
         </div>
       </section>
@@ -512,8 +515,14 @@
         <li>Тренды взяты из данных ООН, ОЭСР, Всемирного банка и крупных исследовательских проектов (V-Dem, CIVICUS Monitor, Johns Hopkins). У каждого утверждения есть ссылка.</li>
         <li>Прогнозы разделены на «вывод источника» (сценарии и прогнозы, опубликованные организациями) и «нашу экстраполяцию» (простое продление ряда). Экстраполяция — не предсказание.</li>
       </ul>
+      <h2>«Создать гражданское общество»</h2>
+      <ul>
+        <li>Среда страны — реальные данные: индикаторы V-Dem v16 за 2025 год (свобода объединений, выборы, суды, местная власть, коррупция, контроль над НКО, репрессии, собрания, цензура, консультации, участие людей в НКО, участие женщин, свобода религиозных организаций, массовая мобилизация, индекс гражданского общества 2000–2025) и ВВП на душу населения по данным Всемирного банка. Факторы сгруппированы по лекции 14: институты, экономика, культура и социальный капитал.</li>
+        <li>Жизнь организации в 2027–2036 годах — вероятностная модель. Шансы каждого события мы рассчитываем из этих индикаторов и выбора пользователя (тип, сфера, деньги, стратегия). Веса — наши допущения, а не прогноз V-Dem. Модель показывает логику среды, а не судьбу конкретной организации.</li>
+        <li>Рядом с событиями модели показаны реальные случаи из каталога с источниками.</li>
+      </ul>
       <h2>Данные</h2>
-      <p>Все данные лежат в открытом виде в папке <code>data/</code> репозитория: <code>countries.json</code>, <code>orgs.json</code>, <code>world.json</code>. Показатели WGI — Всемирный банк, выпуск 2025 года. Документы УПО — сайт ООН.</p>`,
+      <p>Все данные лежат в открытом виде в папке <code>data/</code> репозитория: <code>countries.json</code>, <code>orgs.json</code>, <code>world.json</code>, <code>env.json</code>. Показатели WGI — Всемирный банк, выпуск 2025 года. Документы УПО — сайт ООН.</p>`,
     en: `
       <h2>Numbers on the map</h2>
       <ul>
@@ -533,8 +542,14 @@
         <li>Trends come from the UN, OECD, World Bank and major research projects (V-Dem, CIVICUS Monitor, Johns Hopkins). Every claim has a link.</li>
         <li>Forecasts are split into the “source’s conclusion” (scenarios and projections published by organizations) and “our extrapolation” (a simple extension of a series). An extrapolation is not a prediction.</li>
       </ul>
+      <h2>“Create a civil society”</h2>
+      <ul>
+        <li>The country environment is real data: V-Dem v16 indicators for 2025 (freedom of association, elections, courts, local government, corruption, control over CSOs, repression, assembly, censorship, consultation, people’s involvement in CSOs, women’s participation, freedom of religious organizations, mass mobilization, the core civil society index 2000–2025) and World Bank GDP per capita. The factors are grouped as in Lecture 14: institutions, economy, culture and social capital.</li>
+        <li>The organization’s life in 2027–2036 is a probabilistic model. The odds of each event come from these indicators and the visitor’s choices (type, cause, money, strategy). The weights are our assumptions, not a V-Dem forecast. The model shows the logic of an environment, not the fate of any real organization.</li>
+        <li>Real cases from the catalog, with sources, are shown next to the modelled events.</li>
+      </ul>
       <h2>Data</h2>
-      <p>All data is open in the repository’s <code>data/</code> folder: <code>countries.json</code>, <code>orgs.json</code>, <code>world.json</code>. WGI indicators are from the World Bank’s 2025 release. UPR documents are from the UN.</p>`
+      <p>All data is open in the repository’s <code>data/</code> folder: <code>countries.json</code>, <code>orgs.json</code>, <code>world.json</code>, <code>env.json</code>. WGI indicators are from the World Bank’s 2025 release. UPR documents are from the UN.</p>`
   };
 
   function viewAbout() {
@@ -573,6 +588,7 @@
     else if (name === 'world') viewWorld();
     else if (name === 'theory') viewTheory();
     else if (name === 'about') viewAbout();
+    else if (name === 'create') CreateView.render(app, h.slice('create/'.length) || '');
     else if (name === 'random') { viewHome(); roll(); }
     else viewHome();
     if (name && name !== 'random') app.focus({ preventScroll: true });
@@ -580,16 +596,19 @@
 
   async function load() {
     const get = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
-    const [countries, orgs, world, topo] = await Promise.all([
+    const [countries, orgs, world, env, topo] = await Promise.all([
       get('data/countries.json').catch(() => get('data/countries.base.json')),
       get('data/orgs.json').catch(() => []),
       get('data/world.json').catch(() => ({})),
+      get('data/env.json').catch(() => ({ countries: {}, meta: {} })),
       get('data/world-50m.json')
     ]);
-    D.countries = countries; D.orgs = orgs; D.world = world; D.topo = topo;
+    D.countries = countries; D.orgs = orgs; D.world = world; D.env = env; D.topo = topo;
     countries.forEach((c) => { D.byIso[c.iso3] = c; D.byNum[c.num] = c; });
     orgs.forEach((o) => { D.byId[o.id] = o; });
   }
+
+  window.CSL = { D, card, esc, link, roll };
 
   document.getElementById('lang').addEventListener('click', () => {
     I18N.set(I18N.lang === 'ru' ? 'en' : 'ru');
