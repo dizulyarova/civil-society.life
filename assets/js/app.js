@@ -384,7 +384,7 @@
   }
 
 
-  /* Reading list from Lecture 14 (sources slides 40–41). The short notes say what each work is about. */
+  /* Course reading list. The short notes say what each work is about. */
   const READINGS = {
     adloff: { s: 'Adloff (2019)', g: 'A', cite: 'Adloff, F. (2019). Civil Society: Theory and Practice. Polity Press.', ru: 'Теории гражданского общества и их применение на практике.', en: 'Theories of civil society and how they apply in practice.' },
     edwards: { s: 'Edwards (2024)', g: 'A', cite: 'Edwards, M. (Ed.). (2024). The Oxford Handbook of Civil Society (2nd ed.). Oxford University Press.', ru: 'Справочник: подходы к гражданскому обществу, его формы и споры о нём.', en: 'A handbook of approaches to civil society, its forms and debates.' },
@@ -413,7 +413,7 @@
     return [...new Set(ids)].slice(0, 5);
   }
   const readItem = (id) => { const r = READINGS[id]; return `<li><span class="cite">${esc(r.cite)}</span> <small>${esc(r[I18N.lang])}</small></li>`; };
-  const readBlock = (ids, title) => `<div class="readings"><h3>${esc(title || (I18N.lang === 'ru' ? 'Что почитать' : 'Further reading'))}</h3><ul>${ids.map(readItem).join('')}</ul><p class="note">${I18N.lang === 'ru' ? 'Из списка литературы курса (лекция 14).' : 'From the course reading list (Lecture 14).'}</p></div>`;
+  const readBlock = (ids, title) => `<div class="readings"><h3>${esc(title || (I18N.lang === 'ru' ? 'Что почитать' : 'Further reading'))}</h3><ul>${ids.map(readItem).join('')}</ul><p class="note">${I18N.lang === 'ru' ? 'Из списка литературы курса.' : 'From the course reading list.'}</p></div>`;
   const readAll = () => Object.keys(READ_GROUPS).map((g) => `<h3>${esc(READ_GROUPS[g][I18N.lang === 'ru' ? 0 : 1])}</h3><ul class="readings-list">${Object.keys(READINGS).filter((k) => READINGS[k].g === g).map(readItem).join('')}</ul>`).join('');
 
   function viewCountry(iso) {
@@ -531,7 +531,7 @@
       </section>
       <section class="section readings-all">
         <h2>${I18N.lang === 'ru' ? 'Литература' : 'Reading list'}</h2>
-        <p class="note">${I18N.lang === 'ru' ? 'Список литературы лекции 14 курса.' : 'The Lecture 14 reading list.'}</p>
+        <p class="note">${I18N.lang === 'ru' ? 'Список литературы курса.' : 'The course reading list.'}</p>
         ${readAll()}
       </section>`;
     window.scrollTo(0, 0);
@@ -549,7 +549,7 @@
       <h2>Каталог организаций</h2>
       <ul>
         <li>В каталоге только реальные организации и движения. Год основания, участники, бюджет и события подтверждены ссылками на первоисточники, официальные документы или авторитетные исследования.</li>
-        <li>Тип по теории и модель отношений с государством — это наша аналитическая разметка по материалам курса (лекции 3, 5 и 14), а не самоописание организаций.</li>
+        <li>Тип по теории и модель отношений с государством — это наша аналитическая разметка по материалам курса, а не самоописание организаций.</li>
         <li>Персонажи нарисованы условно и не изображают реальных людей.</li>
       </ul>
       <h2>Тренды и прогноз</h2>
@@ -559,7 +559,7 @@
       </ul>
       <h2>«Создать гражданское общество»</h2>
       <ul>
-        <li>Среда страны — реальные данные: индикаторы V-Dem v16 за 2025 год (свобода объединений, выборы, суды, местная власть, коррупция, контроль над НКО, репрессии, собрания, цензура, консультации, участие людей в НКО, участие женщин, свобода религиозных организаций, массовая мобилизация, индекс гражданского общества 2000–2025) и ВВП на душу населения по данным Всемирного банка. Факторы сгруппированы по лекции 14: институты, экономика, культура и социальный капитал.</li>
+        <li>Среда страны — реальные данные: индикаторы V-Dem v16 за 2025 год (свобода объединений, выборы, суды, местная власть, коррупция, контроль над НКО, репрессии, собрания, цензура, консультации, участие людей в НКО, участие женщин, свобода религиозных организаций, массовая мобилизация, индекс гражданского общества 2000–2025) и ВВП на душу населения по данным Всемирного банка. Факторы сгруппированы так: институты, экономика, культура и социальный капитал.</li>
         <li>Жизнь организации в 2027–2036 годах — вероятностная модель. Шансы каждого события мы рассчитываем из этих индикаторов и выбора пользователя (тип, сфера, деньги, стратегия). Веса — наши допущения, а не прогноз V-Dem. Модель показывает логику среды, а не судьбу конкретной организации.</li>
         <li>Рядом с событиями модели показаны реальные случаи из каталога с источниками.</li>
       </ul>
@@ -576,7 +576,7 @@
       <h2>The catalog</h2>
       <ul>
         <li>The catalog lists only real organizations and movements. Founding years, membership, budgets and events are backed by links to primary sources, official documents or authoritative research.</li>
-        <li>The theoretical type and the relationship model are our analytical tagging based on the course material (Lectures 3, 5 and 14), not the organizations’ self-descriptions.</li>
+        <li>The theoretical type and the relationship model are our analytical tagging based on the course material, not the organizations’ self-descriptions.</li>
         <li>The characters are illustrative and do not depict real people.</li>
       </ul>
       <h2>Trends and outlook</h2>
@@ -586,7 +586,7 @@
       </ul>
       <h2>“Create a civil society”</h2>
       <ul>
-        <li>The country environment is real data: V-Dem v16 indicators for 2025 (freedom of association, elections, courts, local government, corruption, control over CSOs, repression, assembly, censorship, consultation, people’s involvement in CSOs, women’s participation, freedom of religious organizations, mass mobilization, the core civil society index 2000–2025) and World Bank GDP per capita. The factors are grouped as in Lecture 14: institutions, economy, culture and social capital.</li>
+        <li>The country environment is real data: V-Dem v16 indicators for 2025 (freedom of association, elections, courts, local government, corruption, control over CSOs, repression, assembly, censorship, consultation, people’s involvement in CSOs, women’s participation, freedom of religious organizations, mass mobilization, the core civil society index 2000–2025) and World Bank GDP per capita. The factors are grouped into institutions, economy, culture and social capital.</li>
         <li>The organization’s life in 2027–2036 is a probabilistic model. The odds of each event come from these indicators and the visitor’s choices (type, cause, money, strategy). The weights are our assumptions, not a V-Dem forecast. The model shows the logic of an environment, not the fate of any real organization.</li>
         <li>Real cases from the catalog, with sources, are shown next to the modelled events.</li>
       </ul>

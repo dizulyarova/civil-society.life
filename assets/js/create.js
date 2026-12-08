@@ -1,6 +1,6 @@
 /* "Create your own civil society": the visitor picks a country, a type, a cause, money and a
    strategy. The page first shows the real environment of that country, organized by the factors
-   from Lecture 14 (institutions, civic space, economy, culture and social capital), using V-Dem v16
+   from the course (institutions, civic space, economy, culture and social capital), using V-Dem v16
    (2025) and World Bank data. Then it simulates ten years of the organization's life (2027–2036).
    The environment is data; the yearly events are a probabilistic model built on that data, and the
    page says so. Real precedents from the catalog are shown next to simulated events. */
@@ -222,7 +222,7 @@
       const stratInf = strat === 'cooperate' ? (E.cons > 0.4 ? 1.1 : 0.6) : strat === 'critical' ? 1 : (E.asm > 0.6 && E.elect > 0.5 ? 1.25 : 0.45);
       const pInf = (0.1 + 0.45 * E.cons + 0.25 * E.elect + 0.2 * E.jucon) * stratInf * (0.4 + 0.6 * b) * (m > 500 ? 1.2 : 1) * (gongo ? 0.8 : 1);
       if (rnd() < pInf * 0.5) { inf = clamp(inf + 0.12); add(y, 'policyWin', 'good'); n++; }
-      // 8. co-optation drift (Lecture 14, slide 32)
+      // 8. co-optation drift
       if (sh.state >= 0.6 && E.elect < 0.5) a = clamp(a - 0.03);
       if (!cooptSaid && a < 0.35 && !gongo) { cooptSaid = true; add(y, 'coopt', 'mid'); n++; }
       // 9. capacity
@@ -263,7 +263,7 @@
       particip: `V-Dem 2025: ${T('участие в НКО', 'participation in CSOs')} — ${scaleTxt('particip', env.particip)}`,
       court: `V-Dem 2025: ${T('высший суд решает так, как хочет власть', 'the high court rules as the government wishes')} — ${scaleTxt('court', env.court)}`,
       aid: T('ОЭСР: официальная помощь развитию в 2025 году упала на 23,1% — крупнейшее падение в истории', 'OECD: official development aid fell 23.1% in 2025, the largest drop on record'),
-      slide32: T('Лекция 14: организации, зависящие от госконтрактов, с трудом критикуют тех, кто их финансирует', 'Lecture 14: organizations living on government contracts find it hard to criticize their funders'),
+      slide32: T('Организации, зависящие от госконтрактов, с трудом критикуют тех, кто их финансирует', 'Organizations living on government contracts find it hard to criticize their funders'),
       gdp: env.gdppc ? T(`ВВП на душу населения: ${I18N.num(env.gdppc)} $ (Всемирный банк, ${env.gdpYear})`, `GDP per capita: $${I18N.num(env.gdppc)} (World Bank, ${env.gdpYear})`) : ''
     };
     const X = {
@@ -420,7 +420,7 @@
     window.scrollTo(0, 0);
   }
 
-  /* the country's environment, organized by the Lecture 14 factors; null when V-Dem does not cover it */
+  /* the country's environment, organized by factor groups; null when V-Dem does not cover it */
   function envHtml(iso, lens, field, opts = {}) {
     const { D, esc } = H();
     const c = D.byIso[iso];
@@ -473,7 +473,6 @@
       <div class="env-grid">
         <section class="factor">
           <h3>${T('Институты и автономия', 'Institutions and autonomy')}</h3>
-          <p class="lect">${T('Лекция 14, слайд 30', 'Lecture 14, slide 30')}</p>
           ${idx(T('Свобода объединений', 'Freedom of association'), env.assoc, T('конституционные гарантии на практике', 'constitutional guarantees in practice'), arrow(env.assoc, env.assoc2015))}
           ${idx(T('Честные выборы', 'Free and fair elections'), env.elect, T('политическая конкуренция', 'political competition'))}
           ${gauge(T('Независимость высшего суда', 'High court independence'), env.court, 4, T('по важным для власти делам решает так, как хочет власть', 'in cases that matter to the government, rules as it wishes') + ': ' + scaleTxt('court', env.court))}
@@ -482,7 +481,6 @@
         </section>
         <section class="factor">
           <h3>${T('Гражданское пространство сейчас', 'Civic space now')}</h3>
-          <p class="lect">${T('Лекция 14, слайды 30 и 35–36', 'Lecture 14, slides 30 and 35–36')}</p>
           ${gauge(T('Свобода создавать НКО', 'Freedom to set up CSOs'), env.entry, 4, T('контроль государства', 'state control') + ': ' + scaleTxt('entry', env.entry))}
           ${gauge(T('Отсутствие репрессий против НКО', 'Absence of repression of CSOs'), env.repress, 4, T('репрессии', 'repression') + ': ' + scaleTxt('repress', env.repress), arrow(env.repress, env.repress2015, 4))}
           ${gauge(T('Свобода мирных собраний', 'Freedom of peaceful assembly'), env.assembly, 4, scaleTxt('assembly', env.assembly))}
@@ -491,7 +489,6 @@
         </section>
         <section class="factor">
           <h3>${T('Экономика и деньги', 'Economy and money')}</h3>
-          <p class="lect">${T('Лекция 14, слайды 31–32', 'Lecture 14, slides 31–32')}</p>
           <div class="stat"><b>${env.gdppc ? '$' + I18N.num(env.gdppc) : '—'}</b><span>${T('ВВП на душу населения', 'GDP per capita')}, ${env.gdpYear || ''} (${T('Всемирный банк', 'World Bank')})</span></div>
           <div class="stat"><b>${cso ? (cso.approx ? '≈ ' : '') + I18N.num(cso.n) : '—'}</b><span>${cso ? esc(I18N.L(cso.what)) + (cso.year ? ', ' + esc(cso.year) : '') : T('официальной цифры по НКО нет', 'no official CSO figure')}</span></div>
           ${density ? `<div class="stat"><b>${fmt1(density)}</b><span>${T('зарегистрированных организаций на 10 000 жителей', 'registered organizations per 10,000 people')}</span></div>` : ''}
@@ -499,12 +496,11 @@
         </section>
         <section class="factor">
           <h3>${T('Культура и социальный капитал', 'Culture and social capital')}</h3>
-          <p class="lect">${T('Лекция 14, слайды 33–34', 'Lecture 14, slides 33–34')}</p>
           ${gauge(T('Вовлечённость людей в НКО', 'People’s involvement in CSOs'), env.particip, 3, scaleTxt('particip', env.particip))}
           ${gauge(T('Участие женщин в НКО', 'Women’s participation in CSOs'), env.women, 4, T('женщинам мешают участвовать', 'women are prevented from taking part') + ': ' + scaleTxt('women', env.women))}
           ${gauge(T('Свобода религиозных организаций', 'Freedom of religious organizations'), env.relig, 4, T('репрессии', 'repression') + ': ' + scaleTxt('relig', env.relig))}
           ${gauge(T('Массовая мобилизация в 2025 году', 'Mass mobilization in 2025'), env.mobil, 4, T('протестов и акций', 'protest events') + ': ' + scaleTxt('mobil', env.mobil))}
-          ${model ? `<p class="note"><b>${T('Модель по лекции 14', 'Lecture 14 model')}: ${esc(model[I18N.lang][0])}.</b> ${esc(model[I18N.lang][1])}</p>` : ''}
+          ${model ? `<p class="note"><b>${T('Модель отношений', 'Relationship model')}: ${esc(model[I18N.lang][0])}.</b> ${esc(model[I18N.lang][1])}</p>` : ''}
         </section>
       </div>
       ${opts.catalog && sameType.length ? `<div class="env-real"><h3>${T('Реальные организации этой страны в каталоге', 'Real organizations from this country in the catalog')}</h3><div class="cards row">${sameType.map(H().card).join('')}</div></div>` : ''}
@@ -594,7 +590,7 @@
             <span>${T('Участников и сторонников', 'Members and supporters')}: <b>${I18N.num(life.m)}</b></span>
           </div>
           <h3>${T('Насколько она эффективна', 'How effective it is')}</h3>
-          <p class="note">${T('Шесть измерений из лекции 14 (слайд 37), модельная оценка 0–100', 'Six dimensions from Lecture 14 (slide 37), modelled score 0–100')}</p>
+          <p class="note">${T('Шесть измерений, модельная оценка 0–100', 'Six dimensions, modelled score 0–100')}</p>
           <div class="dims">${Object.keys(DIMS).map((k) => `<div class="dim"><span>${DIMS[k][I18N.lang === 'ru' ? 0 : 1]}<small>${DIMS[k][I18N.lang === 'ru' ? 2 : 3]}</small></span><div class="bar"><i style="width:${pct(life.dims[k])}%"></i></div><b>${pct(life.dims[k])}</b></div>`).join('')}</div>
         </aside>
       </div>
@@ -616,7 +612,7 @@
       </section>
       <section class="section method">
         <h2>${T('Как это устроено', 'How it works')}</h2>
-        <p>${T('Среда — реальные данные: V-Dem v16 (оценки за 2025 год) и Всемирный банк. Каждое событие в жизни организации — случайный исход с вероятностью, которую мы рассчитали из этих индикаторов, вашей сферы, типа, источников денег и стратегии. Например, риск давления растёт, когда V-Dem фиксирует репрессии против НКО, когда сфера политически чувствительна и когда деньги иностранные. Шанс попасть в консультативный совет растёт там, где власть советуется с НКО. Веса — наши допущения по материалам лекции 14, а не прогноз V-Dem. Поэтому игра показывает логику среды, а не судьбу конкретной организации.', 'The environment is real data: V-Dem v16 (2025 estimates) and the World Bank. Every event in the organization’s life is a random outcome whose probability we compute from these indicators, your cause, type, money and strategy. For example, the risk of pressure rises where V-Dem records repression of CSOs, where the cause is politically sensitive and where the money is foreign. The chance of joining an advisory council rises where the government consults CSOs. The weights are our assumptions based on Lecture 14, not a V-Dem forecast. So the game shows the logic of an environment, not the fate of any real organization.')}</p>
+        <p>${T('Среда — реальные данные: V-Dem v16 (оценки за 2025 год) и Всемирный банк. Каждое событие в жизни организации — случайный исход с вероятностью, которую мы рассчитали из этих индикаторов, вашей сферы, типа, источников денег и стратегии. Например, риск давления растёт, когда V-Dem фиксирует репрессии против НКО, когда сфера политически чувствительна и когда деньги иностранные. Шанс попасть в консультативный совет растёт там, где власть советуется с НКО. Веса — наши допущения, а не прогноз V-Dem. Поэтому игра показывает логику среды, а не судьбу конкретной организации.', 'The environment is real data: V-Dem v16 (2025 estimates) and the World Bank. Every event in the organization’s life is a random outcome whose probability we compute from these indicators, your cause, type, money and strategy. For example, the risk of pressure rises where V-Dem records repression of CSOs, where the cause is politically sensitive and where the money is foreign. The chance of joining an advisory council rises where the government consults CSOs. The weights are our assumptions, not a V-Dem forecast. So the game shows the logic of an environment, not the fate of any real organization.')}</p>
         <p><a href="${esc(share)}">${T('Ссылка на эти настройки', 'Link to these settings')}</a></p>
       </section>`;
     el.querySelector('[data-again]').addEventListener('click', () => run(true));
@@ -634,13 +630,13 @@
   function advice(life, cfg, E) {
     const out = [];
     const sh = shares(cfg.funds);
-    if (cfg.funds.length < 2) out.push(T('Разнообразьте источники денег. Лекция 14 (слайд 32): устойчивость и независимость — не одно и то же, и устойчивее те, у кого несколько источников.', 'Diversify your money. Lecture 14 (slide 32): sustainability is not the same as independence, and organizations with several sources are more resilient.'));
+    if (cfg.funds.length < 2) out.push(T('Разнообразьте источники денег. Устойчивость и независимость — не одно и то же, и устойчивее те, у кого несколько источников.', 'Diversify your money. Sustainability is not the same as independence, and organizations with several sources are more resilient.'));
     if (sh.state >= 0.6) out.push(T('Госденьги дают стабильность, но снижают автономию. Держите долю бюджета от государства ниже половины и заранее договоритесь о праве на публичную критику.', 'Government money brings stability but costs autonomy. Keep the state’s share below half and agree on your right to public criticism up front.'));
     if (sh.foreign > 0 && E.rep < 0.6) out.push(T('В этой стране иностранное финансирование — повод для давления. Опора на местные пожертвования и членские взносы снижает риск.', 'In this country foreign funding invites pressure. Relying on local donations and membership dues lowers the risk.'));
     if (sh.foreign > 0) out.push(T('Донорские деньги в мире сокращаются (ОЭСР: −23,1% в 2025 году). Планируйте бюджет на случай, если грант не продлят.', 'Donor money is shrinking worldwide (OECD: −23.1% in 2025). Budget for the grant not being renewed.'));
     if (E.part < 0.5) out.push(T('Людей в НКО мало вовлечено. Начните с локальных дел и соседских связей: связующий социальный капитал (bridging) растёт из совместных практических задач.', 'Few people take part in CSOs here. Start with local, practical work: bridging social capital grows out of shared practical tasks.'));
     if (cfg.strat === 'protest' && E.asm < 0.6) out.push(T('Здесь собрания часто запрещают. Кампании онлайн, петиции и коалиции с другими организациями дают влияние при меньшем риске.', 'Assemblies are often banned here. Online campaigns, petitions and coalitions with other organizations bring influence at lower risk.'));
-    if (cfg.strat === 'cooperate' && E.elect < 0.5) out.push(T('Участие в советах не равно влиянию (лекция 14, слайд 23). Требуйте письменных ответов на ваши рекомендации.', 'A seat on a council is not the same as influence (Lecture 14, slide 23). Ask for written responses to your recommendations.'));
+    if (cfg.strat === 'cooperate' && E.elect < 0.5) out.push(T('Участие в советах не равно влиянию. Требуйте письменных ответов на ваши рекомендации.', 'A seat on a council is not the same as influence. Ask for written responses to your recommendations.'));
     if (E.jucon > 0.55) out.push(T('Суды здесь относительно независимы — стратегическая литигация может защитить вас лучше, чем публичная конфронтация.', 'Courts here are relatively independent: strategic litigation can protect you better than public confrontation.'));
     if (life.dims.represent < 0.4) out.push(T('Повышайте репрезентативность: членство, общие собрания, отчёт перед теми, ради кого вы работаете.', 'Raise representativeness: membership, general meetings, reporting to the people you work for.'));
     return out.slice(0, 5);

@@ -86,7 +86,7 @@
       countryNoOfficialText: 'Мы не нашли государственного реестра, статистики или межправительственного отчёта с общим числом организаций для этой страны. Оценки НКО и исследователей сюда сознательно не включены.',
       countryWhat: 'Что считается',
       countrySource: 'Источник',
-      countryModel: 'Модель по лекции 14',
+      countryModel: 'Модель отношений с государством',
       countryVA: 'Право голоса и подотчётность',
       countryGE: 'Эффективность государства',
       countryWgiNote: 'Всемирный банк, WGI (перцентиль 0–100, данные за 2024 год)',
@@ -206,7 +206,7 @@
       countryNoOfficialText: 'We found no government registry, statistic or intergovernmental report giving a total number of organizations for this country. Estimates by NGOs and researchers are deliberately left out.',
       countryWhat: 'What is counted',
       countrySource: 'Source',
-      countryModel: 'Model from Lecture 14',
+      countryModel: 'State–civil society model',
       countryVA: 'Voice and accountability',
       countryGE: 'Government effectiveness',
       countryWgiNote: 'World Bank WGI (percentile rank 0–100, 2024 data)',
@@ -298,7 +298,7 @@
     }
   };
 
-  /* Models of state–civil society relations (Lectures 5 and 14). */
+  /* Models of state–civil society relations. */
   const MODELS = {
     pluralism: { ru: ['Либерально-плюралистическая', 'Много конкурирующих организаций, влияние через лоббирование и адвокацию, высокая автономия.'], en: ['Liberal-pluralist', 'Many competing organizations, influence through lobbying and advocacy, high autonomy.'] },
     corporatist: { ru: ['Корпоратистская', 'Ограниченное число признанных организаций с институционализированным доступом к решениям.'], en: ['Corporatist', 'A limited number of recognized organizations with institutionalized access to decisions.'] },
